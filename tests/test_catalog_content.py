@@ -30,10 +30,21 @@ def test_declares_one_content_only_entry_point() -> None:
     )
 
 
+@pytest.mark.spec("SG-CONTENT-R001.4")
+def test_no_skill_graph_outside_skills_folder() -> None:
+    stray = sorted(
+        str(p.parent.relative_to(PKG))
+        for p in PKG.rglob("SKILL.md")
+        if SKILLS not in p.parents
+    )
+    assert not stray, f"skill graphs outside skills/: {stray}"
+
+
 @pytest.mark.spec("SG-CONTENT-R001.2")
 def test_every_skill_is_flat_and_named_by_folder() -> None:
     folders = _folders()
     assert folders
+    assert {p.name for p in SKILLS.iterdir() if p.is_dir()} == {f.name for f in folders}
     for folder in folders:
         head = (folder / "SKILL.md").read_text(encoding="utf-8").split("\n---", 1)[0]
         found = re.search(r"^name:\s*['\"]?([^'\"\n]+)", head, re.M)
