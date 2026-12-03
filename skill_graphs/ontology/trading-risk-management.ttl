@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management> a owl:Ontology ; rdfs:label "trading-risk-management" .
+
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#Overview> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Overview" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#P0RiskControls> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "P0 Risk Controls" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#RegimeDetectionConceptExAheHarnessEe11> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Regime Detection — CONCEPT:EX-AHE.harness.ee-11" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#MonitoringSchedule> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Monitoring Schedule" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#HumanInTheLoopOs51> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Human-in-the-Loop — OS-5.1" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#IntegrationPoints> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Integration Points" .

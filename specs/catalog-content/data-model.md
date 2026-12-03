@@ -11,4 +11,4 @@
 
 ## Ontology module
 
-`skill_graphs/ontology/<graph>.ttl` declares the ontology IRI `http://knuckles.team/kg/skillgraph/<graph>`. Each class is a subclass of a class of `http://knuckles.team/kg`. The file imports nothing.
+`skill_graphs/ontology/<graph>.ttl` declares the ontology IRI `https://knuckles-team.github.io/ontology/connector/skillgraph/<graph>`. Each class is a subclass of a class of `https://knuckles-team.github.io/ontology/core`. The file imports nothing.

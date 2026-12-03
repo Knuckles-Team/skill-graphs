@@ -1,0 +1,57 @@
+{
+  "schema": "skill-graph-sources/v1",
+  "name": "trading-data-sources",
+  "skill_graph_version": "1.0.0",
+  "built_at": "2026-12-03T18:39:05Z",
+  "builder_version": "1.7.0",
+  "kg_ontology": "trading-data-sources",
+  "concepts": [
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#Overview",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#RealTimeData",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#HistoricalDataConceptExAheHarnessEe7",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#AlternativeData",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#IntegrationPoints"
+  ],
+  "sources": [
+    {
+      "kind": "dir",
+      "uri": "trading-data-sources",
+      "options": {},
+      "extractor": "local-reader",
+      "fetched_at": "2026-12-03T18:39:05Z",
+      "content_hash": "sha256:15a672764507fcedfa2d25bebbb78951de90a9a1cd74c7926fabca3df648ba97",
+      "doc_count": 5
+    }
+  ],
+  "files": [
+    {
+      "path": "reference/d4b1ea57.md",
+      "sha256": "sha256:8a63e9fd72be04fd6a0b7054ff3bb6c579e76000010c7f03b98df79c3c14ceaf",
+      "bytes": 96
+    },
+    {
+      "path": "reference/847e7321.md",
+      "sha256": "sha256:54c15b480054a08eb7ccf9af491782afc09694ded4fedf5404a00df8dccdb6a0",
+      "bytes": 578
+    },
+    {
+      "path": "reference/da12df98.md",
+      "sha256": "sha256:ba1c51dd73f88f9d78f94e42a6424079fdcd7c8d8ab47841eefa18fa1f26455d",
+      "bytes": 586
+    },
+    {
+      "path": "reference/b24e97d4.md",
+      "sha256": "sha256:e0d67fc53e6c59cd66e70948eabf70cb97505e6af6e68d895914c2cb2e10c517",
+      "bytes": 465
+    },
+    {
+      "path": "reference/5b6101b8.md",
+      "sha256": "sha256:7cf46c0c7b61d54000046ff49506e1398a2246a33e3efc569287bb362740e8fe",
+      "bytes": 305
+    }
+  ],
+  "stats": {
+    "file_count": 5,
+    "source_count": 1
+  }
+}

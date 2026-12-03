@@ -1,0 +1,19 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution> a owl:Ontology ; rdfs:label "trading-execution" .
+
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#Overview> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Overview" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#ExchangeBackendProtocolConceptExAheHarnessEe> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Exchange Backend Protocol — CONCEPT:EX-AHE.harness.ee" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#BackendImplementations> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Backend Implementations" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#BackendRegistryFactory> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Backend Registry & Factory" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#OrderLifecycleConceptExAheHarnessEe8> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Order Lifecycle — CONCEPT:EX-AHE.harness.ee-8" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#DataClasses> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Data Classes" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#AddingANewBackend> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Adding a New Backend" .

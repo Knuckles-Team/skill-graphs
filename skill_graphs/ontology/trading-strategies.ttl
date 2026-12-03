@@ -1,0 +1,13 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies> a owl:Ontology ; rdfs:label "trading-strategies" .
+
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#Overview> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Overview" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#StrategyTypes> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Strategy Types" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#StrategyLifecycleConceptAuAheAssimilationTradingEcosy> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Strategy Lifecycle — CONCEPT:AU-AHE.assimilation.trading-ecosystem-spec" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#IntegrationPoints> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Integration Points" .

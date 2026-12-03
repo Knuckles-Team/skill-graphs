@@ -1,0 +1,82 @@
+{
+  "schema": "skill-graph-index/v1",
+  "name": "trading-execution",
+  "skill_graph_version": "1.0.0",
+  "concepts": [
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#Overview",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#ExchangeBackendProtocolConceptExAheHarnessEe",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#BackendImplementations",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#BackendRegistryFactory",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#OrderLifecycleConceptExAheHarnessEe8",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#DataClasses",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#AddingANewBackend"
+  ],
+  "source_url": "trading-execution",
+  "file_count": 7,
+  "groups": {
+    ".": 7
+  },
+  "sections": [
+    {
+      "path": "reference/d4b1ea57.md",
+      "title": "Overview",
+      "group": ".",
+      "url": "trading-execution",
+      "bytes": 71,
+      "headings": []
+    },
+    {
+      "path": "reference/ebebcf28.md",
+      "title": "Exchange Backend Protocol \u2014 CONCEPT:EX-AHE.harness.ee",
+      "group": ".",
+      "url": "trading-execution",
+      "bytes": 866,
+      "headings": []
+    },
+    {
+      "path": "reference/9bff703d.md",
+      "title": "Backend Implementations",
+      "group": ".",
+      "url": "trading-execution",
+      "bytes": 855,
+      "headings": [
+        "PaperBackend (Default) \u2014 CONCEPT:EX-AHE.harness.ee-2",
+        "AlpacaBackend \u2014 CONCEPT:EX-AHE.harness.ee-3",
+        "CCXTBackend \u2014 CONCEPT:EX-AHE.harness.ee-4",
+        "FreqtradeBackend \u2014 CONCEPT:EX-AHE.harness.ee-5"
+      ]
+    },
+    {
+      "path": "reference/d85d3a89.md",
+      "title": "Backend Registry & Factory",
+      "group": ".",
+      "url": "trading-execution",
+      "bytes": 405,
+      "headings": []
+    },
+    {
+      "path": "reference/07b287d7.md",
+      "title": "Order Lifecycle \u2014 CONCEPT:EX-AHE.harness.ee-8",
+      "group": ".",
+      "url": "trading-execution",
+      "bytes": 486,
+      "headings": []
+    },
+    {
+      "path": "reference/4faa2ebe.md",
+      "title": "Data Classes",
+      "group": ".",
+      "url": "trading-execution",
+      "bytes": 308,
+      "headings": []
+    },
+    {
+      "path": "reference/ef1a60d6.md",
+      "title": "Adding a New Backend",
+      "group": ".",
+      "url": "trading-execution",
+      "bytes": 397,
+      "headings": []
+    }
+  ]
+}

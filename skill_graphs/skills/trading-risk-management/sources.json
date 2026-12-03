@@ -1,0 +1,63 @@
+{
+  "schema": "skill-graph-sources/v1",
+  "name": "trading-risk-management",
+  "skill_graph_version": "1.0.0",
+  "built_at": "2026-12-03T18:39:06Z",
+  "builder_version": "1.7.0",
+  "kg_ontology": "trading-risk-management",
+  "concepts": [
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#Overview",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#P0RiskControls",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#RegimeDetectionConceptExAheHarnessEe11",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#MonitoringSchedule",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#HumanInTheLoopOs51",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#IntegrationPoints"
+  ],
+  "sources": [
+    {
+      "kind": "dir",
+      "uri": "trading-risk-management",
+      "options": {},
+      "extractor": "local-reader",
+      "fetched_at": "2026-12-03T18:39:06Z",
+      "content_hash": "sha256:7ffe6812f767e4525bccfc00e8ee64a68e5b212d7bec0cd26ff8be55a33948d3",
+      "doc_count": 6
+    }
+  ],
+  "files": [
+    {
+      "path": "reference/d4b1ea57.md",
+      "sha256": "sha256:0740c50f5cadbeeb2c547ebf108740decf93ca8a55c40bbbe53b6cd3c5067c9b",
+      "bytes": 102
+    },
+    {
+      "path": "reference/b027c4e4.md",
+      "sha256": "sha256:2d709ba33049325f1503c97fed6c4b55b592f43a5f98ca58f6d0a010336d13a9",
+      "bytes": 988
+    },
+    {
+      "path": "reference/c2bc5835.md",
+      "sha256": "sha256:505cd5e5eb589d9fb138f130d96991434e940d283d3e26d47177bcfe427d2000",
+      "bytes": 415
+    },
+    {
+      "path": "reference/6f716251.md",
+      "sha256": "sha256:4d80cf711ad4b3fe33e9608199de7b41f02c707e7a2bc94846e93b6ace4217d1",
+      "bytes": 363
+    },
+    {
+      "path": "reference/99b8c0fb.md",
+      "sha256": "sha256:bef76cfe3cafa3da7cf2049c2d909f415204582cf19dbd33bf44f408bfd0b6b9",
+      "bytes": 287
+    },
+    {
+      "path": "reference/5b6101b8.md",
+      "sha256": "sha256:f44fbee4c580656197f04fcc7c592c9447e7bea9edca3fcffc0f22e1061b6201",
+      "bytes": 290
+    }
+  ],
+  "stats": {
+    "file_count": 6,
+    "source_count": 1
+  }
+}

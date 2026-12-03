@@ -89,15 +89,6 @@ def test_gate_fails_on_missing_builder_fields_or_graph_type(
     assert gate.main() == 1
 
 
-def test_gate_ignores_legacy_graph_without_manifest(tmp_path, monkeypatch):
-    d = tmp_path / "skill_graphs" / "legacy-docs"
-    (d / "reference").mkdir(parents=True)
-    (d / "reference" / "a.md").write_text("# A\n", encoding="utf-8")
-    (d / "SKILL.md").write_text("---\nname: legacy-docs\n---\n# legacy\n", "utf-8")
-    monkeypatch.chdir(tmp_path)
-    assert gate.main() == 0  # legacy graphs are reported, never hard-failed
-
-
 @pytest.mark.spec("SG-CONTENT-R002.2")
 def test_gate_fails_on_nested_reference_file(tmp_path, monkeypatch):
     d = tmp_path / "skill_graphs" / "nested-docs"
@@ -176,3 +167,14 @@ def test_gate_fails_on_missing_index_path(tmp_path, monkeypatch):
     ij.write_text(json.dumps(data), encoding="utf-8")
     monkeypatch.chdir(tmp_path)
     assert gate.main() == 1
+
+
+@pytest.mark.spec("SG-CONTENT-R002.6")
+def test_gate_fails_on_graph_without_manifest(tmp_path, monkeypatch, capsys):
+    d = tmp_path / "skill_graphs" / "no-manifest-docs"
+    (d / "reference").mkdir(parents=True)
+    (d / "reference" / "a.md").write_text("# A\n", "utf-8")
+    (d / "SKILL.md").write_text("---\nname: no-manifest-docs\n---\n# x\n", "utf-8")
+    monkeypatch.chdir(tmp_path)
+    assert gate.main() == 1
+    assert "no-manifest-docs: has reference/ and no sources.json" in capsys.readouterr().out

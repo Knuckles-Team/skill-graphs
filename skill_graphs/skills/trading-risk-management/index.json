@@ -1,0 +1,75 @@
+{
+  "schema": "skill-graph-index/v1",
+  "name": "trading-risk-management",
+  "skill_graph_version": "1.0.0",
+  "concepts": [
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#Overview",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#P0RiskControls",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#RegimeDetectionConceptExAheHarnessEe11",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#MonitoringSchedule",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#HumanInTheLoopOs51",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-risk-management#IntegrationPoints"
+  ],
+  "source_url": "trading-risk-management",
+  "file_count": 6,
+  "groups": {
+    ".": 6
+  },
+  "sections": [
+    {
+      "path": "reference/d4b1ea57.md",
+      "title": "Overview",
+      "group": ".",
+      "url": "trading-risk-management",
+      "bytes": 102,
+      "headings": []
+    },
+    {
+      "path": "reference/b027c4e4.md",
+      "title": "P0 Risk Controls",
+      "group": ".",
+      "url": "trading-risk-management",
+      "bytes": 988,
+      "headings": [
+        "Circuit Breakers",
+        "Position Sizing \u2014 Kelly Criterion",
+        "Pre-Trade Validation"
+      ]
+    },
+    {
+      "path": "reference/c2bc5835.md",
+      "title": "Regime Detection \u2014 CONCEPT:EX-AHE.harness.ee-11",
+      "group": ".",
+      "url": "trading-risk-management",
+      "bytes": 415,
+      "headings": [
+        "Hidden Markov Model (HMM)",
+        "KS-Test Regime Shift"
+      ]
+    },
+    {
+      "path": "reference/6f716251.md",
+      "title": "Monitoring Schedule",
+      "group": ".",
+      "url": "trading-risk-management",
+      "bytes": 363,
+      "headings": []
+    },
+    {
+      "path": "reference/99b8c0fb.md",
+      "title": "Human-in-the-Loop \u2014 OS-5.1",
+      "group": ".",
+      "url": "trading-risk-management",
+      "bytes": 287,
+      "headings": []
+    },
+    {
+      "path": "reference/5b6101b8.md",
+      "title": "Integration Points",
+      "group": ".",
+      "url": "trading-risk-management",
+      "bytes": 290,
+      "headings": []
+    }
+  ]
+}

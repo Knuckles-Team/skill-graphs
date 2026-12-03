@@ -6,10 +6,8 @@ standardized contract: a parseable ``SKILL.md`` whose ``name`` matches the direc
 plus a ``sources.json`` provenance manifest (schema ``skill-graph-sources/v1``) whose
 declared ``file_count`` matches the actual ``reference/`` tree.
 
-A skill-graph is considered *managed* once it carries a ``sources.json`` (i.e. it was
-produced by the unified pipeline). Legacy graphs predating the contract have no
-``sources.json``; they are only **reported** (never hard-failed) so this gate does
-not force a mass rebuild — rebuild them via the unified pipeline to standardize.
+Every graph that has a ``reference/`` corpus must carry a ``sources.json``; a graph
+with a corpus and no manifest fails the gate.
 
 Also enforces the cross-platform ``reference/`` layout produced by
 ``scripts/flatten_reference.py``: files sit exactly one level under
@@ -33,6 +31,13 @@ SOURCE_KINDS = {
     "web", "pdf", "office", "dir", "url_reader", "rest", "database",
     "mcp_tool", "generated", "kg_query", "llms",
 }
+ONTOLOGY_BASE = "https://knuckles-team.github.io/ontology"
+CORE_BASE = f"{ONTOLOGY_BASE}/core"
+MODULE_BASE = f"{ONTOLOGY_BASE}/connector/skillgraph"
+_STATEMENT_END = re.compile(r"\s\.\s*(?:\n|$)")
+_SUBJECT = re.compile(r"^\s*<([^>]+)>\s+a\s+(owl:Ontology|owl:Class)\b")
+_SUBCLASS = re.compile(r"rdfs:subClassOf\s+((?:<[^>]+>\s*,?\s*)+)")
+_IRI = re.compile(r"<([^>]+)>")
 _FM_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n", re.DOTALL)
 
 
@@ -131,13 +136,89 @@ def validate_sources_paths_and_sha(d: Path) -> list[str]:
     return errors
 
 
+def _read_module(path: Path) -> tuple[str | None, dict[str, list[str]], list[str]]:
+    """Read one Turtle module in the form the builder writes.
+
+    Returns the ontology IRI, a map of each class IRI to its parent IRIs, and the
+    imported ontology IRIs.
+    """
+    text = path.read_text(encoding="utf-8")
+    ontology: str | None = None
+    classes: dict[str, list[str]] = {}
+    imports = [m for block in re.findall(r"owl:imports\s+((?:<[^>]+>\s*,?\s*)+)", text) for m in _IRI.findall(block)]
+    for statement in _STATEMENT_END.split(text.replace("\r\n", "\n") + "\n"):
+        lines = [ln for ln in statement.splitlines() if not ln.lstrip().startswith("@prefix")]
+        head = _SUBJECT.match("\n".join(lines))
+        if head is None:
+            continue
+        if head.group(2) == "owl:Ontology":
+            ontology = head.group(1)
+            continue
+        parents = [m for block in _SUBCLASS.findall(statement) for m in _IRI.findall(block)]
+        classes[head.group(1)] = parents
+    return ontology, classes, imports
+
+
+def _reaches_core(cls: str, classes: dict[str, list[str]], seen: frozenset[str] = frozenset()) -> bool:
+    if cls in seen:
+        return False
+    for parent in classes.get(cls, []):
+        if parent.startswith(CORE_BASE + "#") or _reaches_core(parent, classes, seen | {cls}):
+            return True
+    return False
+
+
+def validate_ontology_modules(root: Path) -> list[str]:
+    """Each ontology module is named by its graph, rolls up to the core and imports nothing."""
+    errors: list[str] = []
+    modules = root / "ontology"
+    if not modules.is_dir():
+        return errors
+    for path in sorted(modules.glob("*.ttl")):
+        try:
+            ontology, classes, imports = _read_module(path)
+        except (OSError, UnicodeDecodeError) as exc:
+            errors.append(f"{path.name}: unreadable: {type(exc).__name__}")
+            continue
+        expected = f"{MODULE_BASE}/{path.stem}"
+        if ontology != expected:
+            errors.append(f"{path.name}: ontology IRI '{ontology}' != {expected}")
+        if not (root / "skills" / path.stem / "SKILL.md").is_file():
+            errors.append(f"{path.name}: no graph named '{path.stem}'")
+        for imported in imports:
+            errors.append(f"{path.name}: imports '{imported}'; a module imports nothing")
+        for cls in classes:
+            if not _reaches_core(cls, classes):
+                errors.append(f"{path.name}: class '{cls}' has no rdfs:subClassOf path to the core {CORE_BASE}")
+    return errors
+
+
+def validate_manifest_layer(d: Path, root: Path) -> list[str]:
+    """``kg_ontology`` is a module file stem or null and ``concepts`` lists the module classes."""
+    try:
+        data = json.loads((d / "sources.json").read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return []
+    layer = data.get("kg_ontology")
+    concepts = data.get("concepts") or []
+    if layer is None:
+        return [f"{d.name}: concepts listed with no kg_ontology"] if concepts else []
+    module = root / "ontology" / f"{layer}.ttl"
+    if layer != d.name or not module.is_file():
+        return [f"{d.name}: kg_ontology '{layer}' is not the module of this graph"]
+    _, classes, _ = _read_module(module)
+    if set(concepts) != set(classes):
+        return [f"{d.name}: concepts do not match the classes of ontology/{module.name}"]
+    return []
+
+
 def main() -> int:
     root = Path.cwd() / "skill_graphs"
     if not root.is_dir():
         print("no skill_graphs/ directory; nothing to validate")
         return 0
     errors: list[str] = []
-    managed = legacy = 0
+    managed = 0
     for skill_md in sorted(root.rglob("SKILL.md")):
         d = skill_md.parent
         fm = parse_frontmatter(skill_md.read_text(encoding="utf-8"))
@@ -152,13 +233,15 @@ def main() -> int:
 
         if not (d / "sources.json").exists():
             if ref.is_dir():
-                legacy += 1
-            continue  # native/legacy graph — reported below, not failed
+                errors.append(f"{d.name}: has reference/ and no sources.json")
+            continue
         managed += 1
         md_files = sorted(ref.rglob("*.md")) if ref.is_dir() else []
         errors.extend(validate_managed(d, fm, md_files))
+        errors.extend(validate_manifest_layer(d, root))
+    errors.extend(validate_ontology_modules(root))
 
-    print(f"🧭 skill-graph contract: {managed} managed, {legacy} legacy (pre-contract)")
+    print(f"🧭 skill-graph contract: {managed} managed")
     if errors:
         print("\n❌ Skill-graph contract violations:")
         for i, e in enumerate(errors, 1):

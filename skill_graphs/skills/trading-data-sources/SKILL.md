@@ -2,63 +2,27 @@
 name: trading-data-sources
 skill_type: graph
 description: Reference catalog of market data sources and ingestion patterns for the trading ecosystem.
+skill_graph_version: 1.0.0
+source_types: [dir]
+built_at: 2026-12-03T18:39:05Z
+builder_version: 1.7.0
+file_count: 5
+index: index.json
+kg_ontology: trading-data-sources
 ---
 
-# Data Sources Skill-Graph — CONCEPT:EX-AHE.harness.ee-7
+# trading-data-sources
 
-Market data providers, feeds, and ingestion patterns supported by Emerald Exchange.
+> Reference catalog of market data sources and ingestion patterns for the trading ecosystem.
 
-## Real-Time Data
+Look a topic up in the table of contents, open the `reference/` file
+and quote it. `index.json` is the machine-readable map and
+`sources.json` records provenance.
 
-### Exchange Native (via backends)
-| Source | Tool | Assets | Latency |
-|--------|------|--------|---------|
-| Alpaca Data API | `emerald_market_data` | US Equities, Crypto | ~50ms |
-| CCXT Unified | `emerald_market_data` | 100+ crypto exchanges | ~100ms |
-| Freqtrade | `emerald_market_data` | Crypto (configurable) | ~200ms |
+## Table of Contents
 
-### Supplementary
-- **Yahoo Finance** (`yfinance`): Free historical equity/crypto/forex data
-- **AKShare** (`akshare`): Chinese market data via `quant-data-ingest` skill
-- **Alpha Vantage**: Free API for US equities, forex, crypto
-
-## Historical Data — CONCEPT:EX-AHE.harness.ee-7
-
-### Ingestion Patterns
-```python
-# Via emerald_market_data MCP tool
-emerald_market_data(action="historical", symbol="AAPL", period="1y", interval="1d")
-
-# Via quant-data-ingest skill (bulk)
-# Routes to timeseries memory backend for persistence
-```
-
-### Storage Backends
-| Backend | Use Case | Config Key |
-|---------|----------|------------|
-| In-Memory | Paper trading, fast backtest | Default |
-| Redis TimeSeries | Production time-series storage | `monitoring.redis_url` |
-| SQLite | Local persistent storage | `data.sqlite_path` |
-
-## Alternative Data
-
-### On-Chain (Crypto) — CONCEPT:EX-AHE.harness.ee-17
-- Whale alerts (large transfer detection)
-- Active address count
-- Exchange inflow/outflow
-- Funding rates (perpetual futures)
-
-### Sentiment
-- News sentiment via NLP pipeline (route to data-science-mcp)
-- Social media sentiment (Twitter/Reddit)
-- Fear & Greed Index
-
-### Research Papers
-- ArXiv quantitative finance papers via `scholarx-mcp`
-- Factor research via `research-scanner` skill
-
-## Integration Points
-- **Market Data MCP**: `emerald_market_data` — quotes, historical, streaming
-- **Crypto MCP**: `emerald_crypto` — on-chain, funding rates, arb scanning
-- **Bulk Ingest**: `quant-data-ingest` skill → timeseries memory
-- **Research**: `scholarx-mcp` → `knowledge-graph-ingest`
+- [Overview](reference/d4b1ea57.md)
+- [Real-Time Data](reference/847e7321.md)
+- [Historical Data — CONCEPT:EX-AHE.harness.ee-7](reference/da12df98.md)
+- [Alternative Data](reference/b24e97d4.md)
+- [Integration Points](reference/5b6101b8.md)

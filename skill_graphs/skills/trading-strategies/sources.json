@@ -1,0 +1,51 @@
+{
+  "schema": "skill-graph-sources/v1",
+  "name": "trading-strategies",
+  "skill_graph_version": "1.0.0",
+  "built_at": "2026-12-03T18:39:06Z",
+  "builder_version": "1.7.0",
+  "kg_ontology": "trading-strategies",
+  "concepts": [
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#Overview",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#StrategyTypes",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#StrategyLifecycleConceptAuAheAssimilationTradingEcosy",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#IntegrationPoints"
+  ],
+  "sources": [
+    {
+      "kind": "dir",
+      "uri": "trading-strategies",
+      "options": {},
+      "extractor": "local-reader",
+      "fetched_at": "2026-12-03T18:39:06Z",
+      "content_hash": "sha256:a4cac9dbe7005a822d05187152334151fe6b0c837b926f6a6aabde4b49f238b6",
+      "doc_count": 4
+    }
+  ],
+  "files": [
+    {
+      "path": "reference/d4b1ea57.md",
+      "sha256": "sha256:d42eb2e459d64fc66c289b311327e28171d460c0c951dad1ae730a7138e74f7a",
+      "bytes": 107
+    },
+    {
+      "path": "reference/c570d77f.md",
+      "sha256": "sha256:a1c90141ef8f34f1c82e548b2387aa64a29583fd4d4cef69b985db95d24ccd2d",
+      "bytes": 1186
+    },
+    {
+      "path": "reference/c990d260.md",
+      "sha256": "sha256:6c96a0a53b1c4f5d205daa6fa204254e83676feffcd034faca4c48914a474ccd",
+      "bytes": 393
+    },
+    {
+      "path": "reference/5b6101b8.md",
+      "sha256": "sha256:ca0f5d05dabf3b75095a726186cda3a277bb2865b25ca8ea195065ebece8096d",
+      "bytes": 273
+    }
+  ],
+  "stats": {
+    "file_count": 4,
+    "source_count": 1
+  }
+}

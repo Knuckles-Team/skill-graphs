@@ -1,0 +1,69 @@
+{
+  "schema": "skill-graph-sources/v1",
+  "name": "trading-execution",
+  "skill_graph_version": "1.0.0",
+  "built_at": "2026-12-03T18:39:06Z",
+  "builder_version": "1.7.0",
+  "kg_ontology": "trading-execution",
+  "concepts": [
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#Overview",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#ExchangeBackendProtocolConceptExAheHarnessEe",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#BackendImplementations",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#BackendRegistryFactory",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#OrderLifecycleConceptExAheHarnessEe8",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#DataClasses",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-execution#AddingANewBackend"
+  ],
+  "sources": [
+    {
+      "kind": "dir",
+      "uri": "trading-execution",
+      "options": {},
+      "extractor": "local-reader",
+      "fetched_at": "2026-12-03T18:39:06Z",
+      "content_hash": "sha256:3dcbc27d87ff26c1417b06100e3a39e2303c789fef07467041e11378dfc4cdab",
+      "doc_count": 7
+    }
+  ],
+  "files": [
+    {
+      "path": "reference/d4b1ea57.md",
+      "sha256": "sha256:0e5d513c4eabe0a2b1ed21ad9f50f76d54b91eb819e440ed2426ddae7bcb9107",
+      "bytes": 71
+    },
+    {
+      "path": "reference/ebebcf28.md",
+      "sha256": "sha256:385e7d2a8bccb9d91547bbae585c5c4dba62c8d42e3acd95de311f225cd022a2",
+      "bytes": 866
+    },
+    {
+      "path": "reference/9bff703d.md",
+      "sha256": "sha256:43ba3e3775c5b1d21b0ebaaaa0eda1007c20a80cf558e3d21a96d38043be4ae2",
+      "bytes": 855
+    },
+    {
+      "path": "reference/d85d3a89.md",
+      "sha256": "sha256:1617897899e992c6cd1acd6478c3811254ea401a99712a171963d6ee0fa54ffe",
+      "bytes": 405
+    },
+    {
+      "path": "reference/07b287d7.md",
+      "sha256": "sha256:735bea5d5254755204d98e7fadf53fd0058105cc1e479e15706612b794240a64",
+      "bytes": 486
+    },
+    {
+      "path": "reference/4faa2ebe.md",
+      "sha256": "sha256:d9d16f2a65f8a9bb5ce9de47e298a919aad56f8d188c2fff0d0c8186320a8463",
+      "bytes": 308
+    },
+    {
+      "path": "reference/ef1a60d6.md",
+      "sha256": "sha256:f45766e71c20582753c15c0e2a066fa3b4b91cb8f59a0154e09aef19e46ae94d",
+      "bytes": 397
+    }
+  ],
+  "stats": {
+    "file_count": 7,
+    "source_count": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "skill-graph-index/v1",
+  "name": "trading-strategies",
+  "skill_graph_version": "1.0.0",
+  "concepts": [
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#Overview",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#StrategyTypes",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#StrategyLifecycleConceptAuAheAssimilationTradingEcosy",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-strategies#IntegrationPoints"
+  ],
+  "source_url": "trading-strategies",
+  "file_count": 4,
+  "groups": {
+    ".": 4
+  },
+  "sections": [
+    {
+      "path": "reference/d4b1ea57.md",
+      "title": "Overview",
+      "group": ".",
+      "url": "trading-strategies",
+      "bytes": 107,
+      "headings": []
+    },
+    {
+      "path": "reference/c570d77f.md",
+      "title": "Strategy Types",
+      "group": ".",
+      "url": "trading-strategies",
+      "bytes": 1186,
+      "headings": [
+        "Momentum",
+        "Mean Reversion",
+        "Factor-Based",
+        "Machine Learning",
+        "Crypto-Native"
+      ]
+    },
+    {
+      "path": "reference/c990d260.md",
+      "title": "Strategy Lifecycle \u2014 CONCEPT:AU-AHE.assimilation.trading-ecosystem-spec",
+      "group": ".",
+      "url": "trading-strategies",
+      "bytes": 393,
+      "headings": []
+    },
+    {
+      "path": "reference/5b6101b8.md",
+      "title": "Integration Points",
+      "group": ".",
+      "url": "trading-strategies",
+      "bytes": 273,
+      "headings": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources> a owl:Ontology ; rdfs:label "trading-data-sources" .
+
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#Overview> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Overview" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#RealTimeData> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Real-Time Data" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#HistoricalDataConceptExAheHarnessEe7> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Historical Data — CONCEPT:EX-AHE.harness.ee-7" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#AlternativeData> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Alternative Data" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#IntegrationPoints> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Integration Points" .

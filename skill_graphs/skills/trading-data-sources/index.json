@@ -1,0 +1,69 @@
+{
+  "schema": "skill-graph-index/v1",
+  "name": "trading-data-sources",
+  "skill_graph_version": "1.0.0",
+  "concepts": [
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#Overview",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#RealTimeData",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#HistoricalDataConceptExAheHarnessEe7",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#AlternativeData",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/trading-data-sources#IntegrationPoints"
+  ],
+  "source_url": "trading-data-sources",
+  "file_count": 5,
+  "groups": {
+    ".": 5
+  },
+  "sections": [
+    {
+      "path": "reference/d4b1ea57.md",
+      "title": "Overview",
+      "group": ".",
+      "url": "trading-data-sources",
+      "bytes": 96,
+      "headings": []
+    },
+    {
+      "path": "reference/847e7321.md",
+      "title": "Real-Time Data",
+      "group": ".",
+      "url": "trading-data-sources",
+      "bytes": 578,
+      "headings": [
+        "Exchange Native (via backends)",
+        "Supplementary"
+      ]
+    },
+    {
+      "path": "reference/da12df98.md",
+      "title": "Historical Data \u2014 CONCEPT:EX-AHE.harness.ee-7",
+      "group": ".",
+      "url": "trading-data-sources",
+      "bytes": 586,
+      "headings": [
+        "Ingestion Patterns",
+        "Storage Backends"
+      ]
+    },
+    {
+      "path": "reference/b24e97d4.md",
+      "title": "Alternative Data",
+      "group": ".",
+      "url": "trading-data-sources",
+      "bytes": 465,
+      "headings": [
+        "On-Chain (Crypto) \u2014 CONCEPT:EX-AHE.harness.ee-17",
+        "Sentiment",
+        "Research Papers"
+      ]
+    },
+    {
+      "path": "reference/5b6101b8.md",
+      "title": "Integration Points",
+      "group": ".",
+      "url": "trading-data-sources",
+      "bytes": 305,
+      "headings": []
+    }
+  ]
+}
