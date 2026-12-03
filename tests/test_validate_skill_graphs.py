@@ -22,7 +22,7 @@ def _managed_graph(root: Path, name: str, file_count: int) -> Path:
     for i in range(file_count):
         (d / "reference" / f"f{i}.md").write_text(f"# F{i}\n", encoding="utf-8")
     (d / "SKILL.md").write_text(
-        f"---\nname: {name}\ndescription: x\nfile_count: {file_count}\n---\n# {name}\n",
+        f"---\nname: {name}\nskill_type: graph\ndescription: x\nfile_count: {file_count}\n---\n# {name}\n",
         encoding="utf-8",
     )
     (d / "sources.json").write_text(
@@ -30,6 +30,8 @@ def _managed_graph(root: Path, name: str, file_count: int) -> Path:
             {
                 "schema": "skill-graph-sources/v1",
                 "name": name,
+                "builder_version": "1.0.0",
+                "built_at": "2026-01-01T00:00:00Z",
                 "sources": [{"kind": "dir", "uri": "/x"}],
             }
         ),
@@ -59,6 +61,34 @@ def test_gate_fails_on_file_count_mismatch(tmp_path, monkeypatch):
     assert gate.main() == 1
 
 
+@pytest.mark.spec("SG-CONTENT-R002.7")
+def test_gate_fails_on_missing_builder_fields_or_graph_type(
+    tmp_path, monkeypatch, capsys
+):
+    d = _managed_graph(tmp_path, "widget-docs", 1)
+    monkeypatch.chdir(tmp_path)
+    assert gate.main() == 0
+    sj = d / "sources.json"
+    good = json.loads(sj.read_text())
+    for field in ("builder_version", "built_at"):
+        bad = {k: v for k, v in good.items() if k != field}
+        sj.write_text(json.dumps(bad), encoding="utf-8")
+        assert gate.main() == 1
+        assert f"widget-docs: sources.json missing '{field}'" in capsys.readouterr().out
+        sj.write_text(json.dumps({**good, field: ""}), encoding="utf-8")
+        assert gate.main() == 1
+    sj.write_text(json.dumps(good), encoding="utf-8")
+    md = d / "SKILL.md"
+    md.write_text(md.read_text().replace("skill_type: graph\n", ""), encoding="utf-8")
+    assert gate.main() == 1
+    assert "widget-docs: frontmatter 'skill_type' must be 'graph'" in capsys.readouterr().out
+    md.write_text(
+        md.read_text().replace("name: widget-docs\n", "name: widget-docs\nskill_type: skill\n"),
+        encoding="utf-8",
+    )
+    assert gate.main() == 1
+
+
 def test_gate_ignores_legacy_graph_without_manifest(tmp_path, monkeypatch):
     d = tmp_path / "skill_graphs" / "legacy-docs"
     (d / "reference").mkdir(parents=True)
@@ -85,7 +115,7 @@ def _managed_graph_with_manifests(root: Path, name: str) -> Path:
     (d / "reference" / "abcd1234.md").write_bytes(content)
     sha = hashlib.sha256(content).hexdigest()
     (d / "SKILL.md").write_text(
-        f"---\nname: {name}\ndescription: x\nfile_count: 1\n---\n# {name}\n",
+        f"---\nname: {name}\nskill_type: graph\ndescription: x\nfile_count: 1\n---\n# {name}\n",
         encoding="utf-8",
     )
     (d / "sources.json").write_text(
@@ -93,6 +123,8 @@ def _managed_graph_with_manifests(root: Path, name: str) -> Path:
             {
                 "schema": "skill-graph-sources/v1",
                 "name": name,
+                "builder_version": "1.0.0",
+                "built_at": "2026-01-01T00:00:00Z",
                 "sources": [{"kind": "dir", "uri": "/x"}],
                 "files": [{"path": "reference/abcd1234.md", "sha256": f"sha256:{sha}", "bytes": len(content)}],
             }
