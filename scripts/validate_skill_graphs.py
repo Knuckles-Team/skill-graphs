@@ -70,6 +70,11 @@ def validate_managed(d: Path, fm: dict, md_files: list[Path]) -> list[str]:
         return errors + [f"{d.name}: sources.json unreadable: {type(exc).__name__}"]
     if data.get("schema") != SOURCES_SCHEMA:
         errors.append(f"{d.name}: sources.json schema '{data.get('schema')}' != {SOURCES_SCHEMA}")
+    if fm.get("skill_type") != "graph":
+        errors.append(f"{d.name}: frontmatter 'skill_type' must be 'graph'")
+    for field in ("builder_version", "built_at"):
+        if not data.get(field):
+            errors.append(f"{d.name}: sources.json missing '{field}'")
     for src in data.get("sources", []):
         if src.get("kind") not in SOURCE_KINDS:
             errors.append(f"{d.name}: unknown source kind '{src.get('kind')}'")
@@ -157,7 +162,7 @@ def main() -> int:
     if errors:
         print("\n❌ Skill-graph contract violations:")
         for i, e in enumerate(errors, 1):
-            print(f"  [{i}] {type(e).__name__}")
+            print(f"  [{i}] {e}")
         return 1
     print("✅ All managed skill-graphs conform to the unified contract.")
     return 0
