@@ -22,3 +22,11 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. The task nu
 - [ ] T016 [US3] SG-CONTENT-R003.2 Add `validate_ontology_modules` to the gate.
 - [ ] T017 [US3] SG-CONTENT-R003.3 Align `kg_ontology` and `concepts` with the module.
 - [ ] T018 [US3] SG-CONTENT-R003.4 Prove the pack holds one skill and one ontology entry per layered graph.
+- [ ] T019 [US4] SG-CONTENT-R004 Enable a graph by flag (rollup).
+- [ ] T020 [P] [US4] SG-CONTENT-R004.1 Keep every graph disabled by default.
+- [ ] T021 [P] [US4] SG-CONTENT-R004.2 Enable one graph with its flag.
+- [ ] T022 [P] [US4] SG-CONTENT-R004.3 Let a default open all and a flag win.
+- [ ] T023 [P] [US4] SG-CONTENT-R004.4 List only folders that hold a `SKILL.md`.
+- [ ] T024 [US5] SG-CONTENT-R005 Release one version by one tag (rollup).
+- [ ] T025 [P] [US5] SG-CONTENT-R005.1 Keep the version equal across its files.
+- [ ] T026 [P] [US5] SG-CONTENT-R005.2 Publish only on a version tag.

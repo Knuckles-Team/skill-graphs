@@ -37,6 +37,24 @@ A maintainer adds the concept layer of a graph as an ontology module. Each class
 1. **Given** a module with a class that has no path to a core class, **When** the gate runs, **Then** it names the orphan class and fails.
 2. **Given** a layered graph, **When** the pack is built, **Then** it holds one skill entry and one ontology entry for that graph.
 
+### User Story 4 - Enable only the graphs a person wants (Priority: P2)
+
+A person installs the package. No graph loads until an environment flag turns it on, so the agent carries only the domains it needs.
+
+**Acceptance Scenarios**:
+
+1. **Given** no flag is set, **When** the host asks for graph paths, **Then** it gets an empty list.
+2. **Given** `REDIS_DOCS_ENABLE=true`, **When** the host asks for graph paths, **Then** it gets the one path of `redis-docs`.
+
+### User Story 5 - Release one version by one tag (Priority: P3)
+
+A maintainer bumps the version and pushes a tag. The version is equal in every file that carries it, and only the tag publishes.
+
+**Acceptance Scenarios**:
+
+1. **Given** the three version files differ, **When** the release test runs, **Then** it fails.
+2. **Given** a push to a branch, **When** the pipeline triggers are read, **Then** none publishes.
+
 ### Edge Cases
 
 - A graph of about ten thousand files must pack and pass the gate without a per-file network call.
@@ -48,6 +66,8 @@ A maintainer adds the concept layer of a graph as an ontology module. Each class
 - **FR-001**: The package is served as a content-only connector through the SDK convention. Rows: `SG-CONTENT-R001`, `SG-CONTENT-R001.1`, `SG-CONTENT-R001.2`, `SG-CONTENT-R001.3`, `SG-CONTENT-R001.4`.
 - **FR-002**: Every graph passes the contract gate and carries provenance. Rows: `SG-CONTENT-R002`, `SG-CONTENT-R002.1`, `SG-CONTENT-R002.2`, `SG-CONTENT-R002.3`, `SG-CONTENT-R002.4`, `SG-CONTENT-R002.5`, `SG-CONTENT-R002.6`, `SG-CONTENT-R002.7`.
 - **FR-003**: A graph may layer an ontology that rolls up to the engine core. Rows: `SG-CONTENT-R003`, `SG-CONTENT-R003.1`, `SG-CONTENT-R003.2`, `SG-CONTENT-R003.3`, `SG-CONTENT-R003.4`.
+- **FR-004**: A graph is discovered and enabled by an environment flag. Rows: `SG-CONTENT-R004`, `SG-CONTENT-R004.1`, `SG-CONTENT-R004.2`, `SG-CONTENT-R004.3`, `SG-CONTENT-R004.4`.
+- **FR-005**: A release is one version published by one tag. Rows: `SG-CONTENT-R005`, `SG-CONTENT-R005.1`, `SG-CONTENT-R005.2`.
 
 ## Success Criteria
 
@@ -58,6 +78,7 @@ A maintainer adds the concept layer of a graph as an ontology module. Each class
 ## Assumptions
 
 - The builder and the engine import are owned elsewhere. This spec states only the format and the layout they meet.
+- The package holds no exporter, importer, command line or query engine. The builder writes graphs, the SDK packs them and the engine imports them, so none of those is a row here.
 - A graph is public documentation. Private data never enters a graph.
 
 ## Why a new spec
@@ -75,3 +96,5 @@ In scope: the package layout, the graph file format, the contract gate and the o
 | FR-001 | `SG-CONTENT-R001` | Phase 1: Design | T-001 | |
 | FR-002 | `SG-CONTENT-R002` | Phase 1: Design | T-006 | |
 | FR-003 | `SG-CONTENT-R003` | Phase 1: Design | T-013 | |
+| FR-004 | `SG-CONTENT-R004` | Phase 1: Design | T-019 | |
+| FR-005 | `SG-CONTENT-R005` | Phase 1: Design | T-023 | |
