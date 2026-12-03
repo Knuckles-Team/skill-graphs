@@ -9,7 +9,7 @@ A graph is a skill that distills a body of knowledge. The SDK serves the folder 
 ## Technical Context
 
 - **Language/Version**: Python 3.14, floor 3.12
-- **Primary Dependencies**: `scion-sdk[mcp]>=0.6.5,<0.7.0`, fastmcp
+- **Primary Dependencies**: `scion-sdk[mcp]>=0.11.2,<0.12`, fastmcp
 - **Storage**: files under `skill_graphs/`
 - **Testing**: pytest, `tests/test_catalog_content.py`, `tests/test_validate_skill_graphs.py`
 - **Target Platform**: any operating system; paths stay within the portability limits
@@ -33,6 +33,8 @@ scripts/validate_skill_graphs.py                                           exist
 tests/test_catalog_content.py                                              existing
 tests/test_validate_skill_graphs.py                                        existing
 tests/test_skill_graph_ontology.py                                         new
+tests/test_graph_discovery.py                                              existing code, new test
+tests/test_release_contract.py                                             new
 ```
 
 ## Phase 0: Research
