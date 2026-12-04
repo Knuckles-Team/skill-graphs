@@ -14,10 +14,10 @@ dependencies = ["scion-sdk[mcp]>=0.11.2,<0.12"]
 [project.optional-dependencies]
 test = [
     "pytest-xdist>=3.8.0",
-    "pytest>=9.1.1",
-    "pytest-asyncio>=1.4.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
     "pytest-timeout>=2.4.0",
-    "build>=1.5.0"
+    "build>=1.6.1"
 ]
 
 # Content is found by convention under the package (`skill_graphs/skills/<name>/SKILL.md`);
