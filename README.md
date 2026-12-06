@@ -36,6 +36,7 @@ By default, all skill-graphs included in this package are **disabled**. You can 
 | `go-docs` | Go Documentation | `GO_DOCS_ENABLE=True` |
 | `huggingface-docs` | Hugging Face Documentation | `HUGGINGFACE_DOCS_ENABLE=True` |
 | `java-docs` | Java Documentation | `JAVA_DOCS_ENABLE=True` |
+| `jesus-christ-historical-evidence-docs` | Historical Evidence for Jesus of Nazareth — research dossier, scripture, extracanonical gospels, church fathers, ancient witnesses, Roman legal documents, archaeology, and the full 238-entry reference register | `JESUS_CHRIST_HISTORICAL_EVIDENCE_DOCS_ENABLE=True` |
 | `langchain-docs` | LangChain Documentation | `LANGCHAIN_DOCS_ENABLE=True` |
 | `laravel-docs` | Laravel Documentation | `LARAVEL_DOCS_ENABLE=True` |
 | `linux-docs` | Linux Documentation | `LINUX_DOCS_ENABLE=True` |
