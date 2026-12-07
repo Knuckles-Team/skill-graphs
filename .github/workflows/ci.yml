@@ -43,6 +43,11 @@ jobs:
           printf '%s' "$PROHIBITED_IDENTITY_CATALOG" > "$HOME/.config/arbora/governance/prohibited-identities.json"
         fi
         scripts/bootstrap.sh
+        # mermaid-validate (the npm-based @zabaca/mermaid-validate validator over
+        # markdown files) needs bun on PATH; the pre-mirror workflow installed it the
+        # same way. Repo-specific adaptation: universal-skills' mermaid hook is a
+        # python script and needs no bun.
+        npm install --global bun@1.4.4
 
   gates-all-files:
     # Main and nightly keep the whole-tree pre-commit run.
@@ -61,6 +66,11 @@ jobs:
           printf '%s' "$PROHIBITED_IDENTITY_CATALOG" > "$HOME/.config/arbora/governance/prohibited-identities.json"
         fi
         scripts/bootstrap.sh
+        # mermaid-validate (the npm-based @zabaca/mermaid-validate validator over
+        # markdown files) needs bun on PATH; the pre-mirror workflow installed it the
+        # same way. Repo-specific adaptation: universal-skills' mermaid hook is a
+        # python script and needs no bun.
+        npm install --global bun@1.4.4
       timeout-minutes: 60
 
   full:
