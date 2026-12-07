@@ -1,11 +1,12 @@
 name: CI
 
-# The fleet CI standard (pipelines reference/ci-standard.md). A pull request runs
-# the shared `gates` job (this repository's pre-commit gates and tests over the
-# diff). A push to main and the nightly schedule run the whole-tree gates, the
-# full suite and the Python 3.12 backward leg. The caller aggregate `CI required`
-# is the one required status check. This workflow never publishes: only a v* tag
-# publishes (pipeline.yml).
+# The fleet CI standard (pipelines reference/ci-standard.md), mirrored from
+# universal-skills. A pull request runs the shared `gates` job (this repository's
+# pre-commit gates over the diff) and the repository-specific jobs below; a push
+# to main and the nightly schedule run the shared full gates, the full suite and
+# the Python 3.12 backward leg. The caller aggregate `CI required` is the one
+# required status check. This workflow never publishes: only a v* tag publishes
+# (pipeline.yml, pages.yml).
 
 on:
   pull_request:
@@ -31,9 +32,20 @@ jobs:
     uses: Knuckles-Team/pipelines/.github/workflows/gates_pipeline.yml@main
     with:
       config: .pre-commit-config.yaml
-      setup-command: npm install --global bun@1.4.4
+      skip-hooks: ${{ github.event.pull_request.head.repo.fork && 'tracked-privacy' || '' }}
+      # The prohibited-identity catalog is operator-owned and never committed: it comes from the
+      # PROHIBITED_IDENTITY_CATALOG Actions variable. A fork pull request cannot read it.
+      # Inert in this repository until it adds the tracked-privacy hook; mirrored from
+      # universal-skills so adoption needs no workflow change.
+      setup-command: |
+        if [ -n "${PROHIBITED_IDENTITY_CATALOG:-}" ]; then
+          mkdir -p "$HOME/.config/arbora/governance"
+          printf '%s' "$PROHIBITED_IDENTITY_CATALOG" > "$HOME/.config/arbora/governance/prohibited-identities.json"
+        fi
+        scripts/bootstrap.sh
 
   gates-all-files:
+    # Main and nightly keep the whole-tree pre-commit run.
     if: github.event_name != 'pull_request'
     permissions:
       contents: read
@@ -41,7 +53,14 @@ jobs:
     with:
       config: .pre-commit-config.yaml
       all-files: true
-      setup-command: npm install --global bun@1.4.4
+      # The prohibited-identity catalog is operator-owned and never committed: it comes from the
+      # PROHIBITED_IDENTITY_CATALOG Actions variable. A fork pull request cannot read it.
+      setup-command: |
+        if [ -n "${PROHIBITED_IDENTITY_CATALOG:-}" ]; then
+          mkdir -p "$HOME/.config/arbora/governance"
+          printf '%s' "$PROHIBITED_IDENTITY_CATALOG" > "$HOME/.config/arbora/governance/prohibited-identities.json"
+        fi
+        scripts/bootstrap.sh
       timeout-minutes: 60
 
   full:
@@ -51,12 +70,38 @@ jobs:
     uses: Knuckles-Team/pipelines/.github/workflows/main_pipeline.yml@main
     with:
       backward-python: '3.12'
-      setup-command: uv sync --frozen --all-extras
+      setup-command: scripts/bootstrap.sh
+
+  backward-python:
+    # The one backward-support leg (pipelines reference/gate-standard.md
+    # "Python version"): the environment is 3.14, requires-python keeps a 3.12
+    # floor, so install the lock on 3.12 and import the package.
+    name: backward-python (3.12)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6
+        with:
+          python-version: '3.12'
+      - name: Install and import on the 3.12 floor
+        run: |
+          set -euo pipefail
+          uv sync --frozen --no-dev --python 3.12
+          uv run --frozen --no-sync python -c 'import sys, skill_graphs; print(sys.version)'
 
   ci-required:
     name: CI required
     if: always()
-    needs: [gates, gates-all-files, full]
+    needs:
+      - gates
+      - gates-all-files
+      - full
+      - backward-python
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
