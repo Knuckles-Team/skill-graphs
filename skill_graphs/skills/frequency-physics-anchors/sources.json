@@ -1,0 +1,128 @@
+{
+  "schema": "skill-graph-sources/v1",
+  "name": "frequency-physics-anchors",
+  "skill_graph_version": "1.0.0",
+  "built_at": "2026-12-07T03:27:46Z",
+  "builder_version": "science-curation/1.0.0",
+  "kg_ontology": null,
+  "concepts": [],
+  "sources": [
+    {
+      "kind": "generated",
+      "uri": "research-library:frequency-physics-curation/2026-12-06",
+      "options": {
+        "note": "Hand-curated refined rows from the compiler's research library (system of record); primary-source verification pass 2026-12-06. See reference/provenance.md."
+      },
+      "extractor": "manual-curation+primary-source-verification",
+      "fetched_at": "2026-12-07T03:27:46Z",
+      "content_hash": "sha256:810f0df73beb596c8827122f66f485d4a835e31a1e84f1bc29f5c6ef8139c899",
+      "doc_count": 20
+    }
+  ],
+  "files": [
+    {
+      "path": "reference/anchors--planck-einstein.md",
+      "sha256": "sha256:569535d395df0ce0895862f4d70e40a1dfcf470f9266904e7a2d280350aad82d",
+      "bytes": 798
+    },
+    {
+      "path": "reference/anchors--matter-oscillation.md",
+      "sha256": "sha256:190d5e22dcc98596a4f9e4f2624cc3015a336db269bbdf51ab0689b6b1e7adee",
+      "bytes": 852
+    },
+    {
+      "path": "reference/anchors--normal-modes.md",
+      "sha256": "sha256:70d1d046ac0acdbfa4b43561fa37a5db070bdfeccf4f1e9c9a75dbfac0b691ec",
+      "bytes": 1454
+    },
+    {
+      "path": "reference/anchors--plasma-frequency.md",
+      "sha256": "sha256:14408a13b8f51f3fae41dd0c9c0b7844f7dad4880e138a155af0f23e07d53879",
+      "bytes": 1173
+    },
+    {
+      "path": "reference/anchors--time-crystals.md",
+      "sha256": "sha256:c8640b88e4cc45029f6e48832471134383c1fb8b0a00668d39938174f8029460",
+      "bytes": 2589
+    },
+    {
+      "path": "reference/anchors--schumann-ladder.md",
+      "sha256": "sha256:dd7969a5c9c004c0e8975d32879570f5231879fdde479612364d9f5f57f03cdf",
+      "bytes": 1110
+    },
+    {
+      "path": "reference/anchors--acoustic-radiation-force.md",
+      "sha256": "sha256:7a56b3529cceb623945f9ca0617b72a8098432190b5517dadeb336edf51ac7ea",
+      "bytes": 1518
+    },
+    {
+      "path": "reference/anchors--vacuum-oscillator-bath.md",
+      "sha256": "sha256:bf3becbf466cbfa994c57a131aa4401834b95cb4267958e01fe5325b05222054",
+      "bytes": 1730
+    },
+    {
+      "path": "reference/anchors--octave-spiral-scaling.md",
+      "sha256": "sha256:faedec8081b040242c20b4c12d8f5db6aae0d3c3a83c4aef4176677565f06a42",
+      "bytes": 1617
+    },
+    {
+      "path": "reference/qet--proposal-lineage.md",
+      "sha256": "sha256:7bead8fa578035da024658f5c059a80de9d6d6224d51e68ac69fdd67049d854f",
+      "bytes": 1028
+    },
+    {
+      "path": "reference/qet--demonstration.md",
+      "sha256": "sha256:f33ae2fa1060e78719d44ef86ee97c77c0eace2dec57f0fcdb2b8fd904c14fed",
+      "bytes": 819
+    },
+    {
+      "path": "reference/qet--extension-and-review.md",
+      "sha256": "sha256:89212762dd603d621936a579cd5adaf04d525e24adc9722b891281ad3b7b17e5",
+      "bytes": 796
+    },
+    {
+      "path": "reference/layer-p--newlands-mod-8.md",
+      "sha256": "sha256:9b328ff61c6be7bc09556aec2423e3a90ae7afb084ba93396f0b445d11613b56",
+      "bytes": 1254
+    },
+    {
+      "path": "reference/layer-p--spiral-map.md",
+      "sha256": "sha256:0e40ef44552898fb4dc061901630505fdf6fbd4889fdf00b8e4340129563f9ab",
+      "bytes": 1199
+    },
+    {
+      "path": "reference/methodology--research-protocol.md",
+      "sha256": "sha256:63e0c813f5a29e0644773ab7fc8170437e9590da46be50c65e3da2816f8b79b9",
+      "bytes": 1896
+    },
+    {
+      "path": "reference/themes--cavitation-plasma.md",
+      "sha256": "sha256:986052f87a9e6e91a9ae8142bef56c475771265219400ad279631ad6e52ba686",
+      "bytes": 1709
+    },
+    {
+      "path": "reference/themes--casimir-scaling.md",
+      "sha256": "sha256:5a748de03234d33b34931e3ea80f472382bd5e4066d615802fef5c1c8f3955d5",
+      "bytes": 2445
+    },
+    {
+      "path": "reference/synthesis--unified-frequency-model.md",
+      "sha256": "sha256:fc3b01f6970d5bf39cc95b0758442eae29a9242ce6832176512a80ecfdd2cde8",
+      "bytes": 5239
+    },
+    {
+      "path": "reference/ledger--conservation-exclusions.md",
+      "sha256": "sha256:6e6f191022f1b47dadd9e5bf7ef38edfebb8463c3b7fdc524b181520d56e14f7",
+      "bytes": 1782
+    },
+    {
+      "path": "reference/provenance.md",
+      "sha256": "sha256:409b2b1ee74183f6bdefdfe29a702751bc0f9ea12fb3c9292322e6b035075856",
+      "bytes": 2597
+    }
+  ],
+  "stats": {
+    "file_count": 20,
+    "source_count": 1
+  }
+}

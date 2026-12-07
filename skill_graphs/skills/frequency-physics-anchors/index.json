@@ -1,0 +1,160 @@
+{
+  "schema": "skill-graph-index/v1",
+  "name": "frequency-physics-anchors",
+  "skill_graph_version": "1.0.0",
+  "concepts": [],
+  "source_url": "research-library:frequency-physics-curation/2026-12-06",
+  "file_count": 20,
+  "groups": {
+    "anchors": 9,
+    "layer-p": 2,
+    "ledger": 1,
+    "methodology": 1,
+    "provenance": 1,
+    "qet": 3,
+    "synthesis": 1,
+    "themes": 2
+  },
+  "sections": [
+    {
+      "path": "reference/anchors--planck-einstein.md",
+      "title": "Planck\u2013Einstein relation: E = h\u03bd",
+      "group": "anchors",
+      "bytes": 798,
+      "headings": []
+    },
+    {
+      "path": "reference/anchors--matter-oscillation.md",
+      "title": "Matter oscillates: the Compton / de Broglie frequency",
+      "group": "anchors",
+      "bytes": 852,
+      "headings": []
+    },
+    {
+      "path": "reference/anchors--normal-modes.md",
+      "title": "Normal modes, resonance transfer and Q",
+      "group": "anchors",
+      "bytes": 1454,
+      "headings": []
+    },
+    {
+      "path": "reference/anchors--plasma-frequency.md",
+      "title": "Plasma frequency",
+      "group": "anchors",
+      "bytes": 1173,
+      "headings": []
+    },
+    {
+      "path": "reference/anchors--time-crystals.md",
+      "title": "Time crystals",
+      "group": "anchors",
+      "bytes": 2589,
+      "headings": []
+    },
+    {
+      "path": "reference/anchors--schumann-ladder.md",
+      "title": "Schumann ladder: the planetary cavity modes",
+      "group": "anchors",
+      "bytes": 1110,
+      "headings": []
+    },
+    {
+      "path": "reference/anchors--acoustic-radiation-force.md",
+      "title": "Acoustic radiation force, levitation and the stress ceiling",
+      "group": "anchors",
+      "bytes": 1518,
+      "headings": []
+    },
+    {
+      "path": "reference/anchors--vacuum-oscillator-bath.md",
+      "title": "Vacuum as an oscillator bath \u2014 and the QET ledger bound",
+      "group": "anchors",
+      "bytes": 1730,
+      "headings": []
+    },
+    {
+      "path": "reference/anchors--octave-spiral-scaling.md",
+      "title": "Octave and spiral scaling",
+      "group": "anchors",
+      "bytes": 1617,
+      "headings": []
+    },
+    {
+      "path": "reference/qet--proposal-lineage.md",
+      "title": "Quantum energy teleportation: the proposal lineage",
+      "group": "qet",
+      "bytes": 1028,
+      "headings": []
+    },
+    {
+      "path": "reference/qet--demonstration.md",
+      "title": "Quantum energy teleportation: the experimental demonstration",
+      "group": "qet",
+      "bytes": 819,
+      "headings": []
+    },
+    {
+      "path": "reference/qet--extension-and-review.md",
+      "title": "Quantum energy teleportation: extension and review",
+      "group": "qet",
+      "bytes": 796,
+      "headings": []
+    },
+    {
+      "path": "reference/layer-p--newlands-mod-8.md",
+      "title": "Newlands mod-8 lattice",
+      "group": "layer-p",
+      "bytes": 1254,
+      "headings": []
+    },
+    {
+      "path": "reference/layer-p--spiral-map.md",
+      "title": "Spiral polar map",
+      "group": "layer-p",
+      "bytes": 1199,
+      "headings": []
+    },
+    {
+      "path": "reference/methodology--research-protocol.md",
+      "title": "Research protocol: verdicts, layers, constructive reading",
+      "group": "methodology",
+      "bytes": 1896,
+      "headings": []
+    },
+    {
+      "path": "reference/themes--cavitation-plasma.md",
+      "title": "Cavitation-bubble plasma: three verified anchors",
+      "group": "themes",
+      "bytes": 1709,
+      "headings": []
+    },
+    {
+      "path": "reference/themes--casimir-scaling.md",
+      "title": "Casimir force: established form, verified scaling routes, ledger bound",
+      "group": "themes",
+      "bytes": 2445,
+      "headings": []
+    },
+    {
+      "path": "reference/synthesis--unified-frequency-model.md",
+      "title": "The Unified Frequency Model \u2014 the library's synthesis layer",
+      "group": "synthesis",
+      "bytes": 5239,
+      "headings": []
+    },
+    {
+      "path": "reference/ledger--conservation-exclusions.md",
+      "title": "Ledger: the published exclusions",
+      "group": "ledger",
+      "bytes": 1782,
+      "headings": []
+    },
+    {
+      "path": "reference/provenance.md",
+      "title": "Provenance, verification and scope",
+      "group": "provenance",
+      "bytes": 2597,
+      "headings": []
+    }
+  ]
+}
