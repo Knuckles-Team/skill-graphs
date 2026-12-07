@@ -32,6 +32,7 @@ By default, all skill-graphs included in this package are **disabled**. You can 
 | `fastmcp-docs` | FastMCP Documentation | `FASTMCP_DOCS_ENABLE=True` |
 | `flask-docs` | Flask Documentation | `FLASK_DOCS_ENABLE=True` |
 | `framer-docs` | Framer Motion Documentation | `FRAMER_DOCS_ENABLE=True` |
+| `frequency-physics-anchors` | Curated verified frequency-physics anchors — Planck–Einstein, Compton oscillation, normal modes, plasma frequency, Schumann ladder, acoustic radiation force, vacuum/QET ledger, time crystals (frontier), cavitation plasma & Casimir scaling (primary-source verified), conservation ledger, and the Unified Frequency Model as labelled CONJECTURE/PREDICTION | `FREQUENCY_PHYSICS_ANCHORS_ENABLE=True` |
 | `gcp-docs` | GCP Documentation | `GCP_DOCS_ENABLE=True` |
 | `go-docs` | Go Documentation | `GO_DOCS_ENABLE=True` |
 | `huggingface-docs` | Hugging Face Documentation | `HUGGINGFACE_DOCS_ENABLE=True` |
