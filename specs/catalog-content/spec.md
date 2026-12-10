@@ -96,6 +96,6 @@ In scope: the package layout, the graph file format, the contract gate and the o
 |---|---|---|---|---|
 | FR-001 | `SG-CONTENT-R001` | Phase 1: Design | T-001 | |
 | FR-002 | `SG-CONTENT-R002` | Phase 1: Design | T-006 | |
-| FR-003 | `SG-CONTENT-R003` | Phase 1: Design | T-013 | |
+| FR-003 | `SG-CONTENT-R003` | Phase 1: Design | T-014 | |
 | FR-004 | `SG-CONTENT-R004` | Phase 1: Design | T-019 | |
 | FR-005 | `SG-CONTENT-R005` | Phase 1: Design | T-023 | |

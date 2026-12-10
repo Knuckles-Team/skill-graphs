@@ -15,8 +15,8 @@ A graph is a skill that distills a body of knowledge. The SDK serves the folder 
 - **Target Platform**: any operating system; paths stay within the portability limits
 - **Project Type**: content library with one gate script
 - **Performance Goals**: the gate scans about 24 000 files in under 60 seconds
-- **Constraints**: no code in a graph; hash-named flat `reference/`
-- **Scale/Scope**: 64 graphs under `skills/`, up to 9 838 files in one graph
+- **Constraints**: no code in a graph; a flat `reference/` one level deep
+- **Scale/Scope**: 69 graphs under `skills/`, up to 9 838 files in one graph
 
 ## Constitution Check
 
@@ -47,6 +47,16 @@ The graph file format is in [data-model.md](data-model.md). The served proof pat
 
 Failure modes: a stray graph outside `skills/` is never served, so `R001.4` fails the build. A graph without a manifest has no provenance, so `R002.6` fails the gate.
 
+### Design answers
+
+- **Owner:** the `skill-graphs` package owns the graph layout, the gate and the discovery helper. The builder and the engine own their parts.
+- **Cohesion:** the gate checks and the graph format change together and live in `scripts/validate_skill_graphs.py`. Building and importing stay apart.
+- **Dependency direction:** the package depends on `scion-sdk` only. The gate script imports the standard library only.
+- **Interface depth:** none. No new abstraction exists. The public surface is the entry point, `get_skill_graphs_path` and the gate command.
+- **Special cases:** every graph folder takes the same checks. A graph without `reference/` simply has no corpus to check.
+- **State:** none. The package holds static files and has no lifecycle.
+- **Environment:** one `<NAME>_ENABLE` flag per graph is the only deployment knob, specified by `R004.2`.
+
 ## Phase 2: Task approach
 
 Bound rows first, in file order. Planned rows follow the builder rows they depend on. The gate extension and its tests are one task each.
@@ -61,7 +71,7 @@ Gates: `ruff check`, `ruff format`, `mypy`, `vulture`, `codespell`, `bandit`, `s
 
 ## Production caller chain
 
-`arbora` resolves the installed distribution through the entry point `scion_sdk.connector`, then `scion_sdk.connector.build_server` lists `skills/` (`SCION-CONNECTOR-CONTROL-R071.1`). The pack builder `scion_sdk.artifacts.pack.build_connector_content_pack` captures the skills and the ontology modules. The engine imports the pack through `ConnectorPack.import` (`MEDULLA-TYPED-PACKS-R700`). The retired entry-point group `scion_sdk.connector` is deleted.
+`arbora` resolves the installed distribution through the entry point `scion_sdk.connector`, then `scion_sdk.connector.build_server` lists `skills/` (`SCION-CONNECTOR-CONTROL-R071.1`). The pack builder `scion_sdk.artifacts.pack.build_connector_content_pack` captures the skills and the ontology modules. The engine imports the pack through `ConnectorPack.import` (`MEDULLA-TYPED-PACKS-R700`). The retired entry-point group `agent_connector_sdk.connector` is deleted.
 
 ## Cross-repo seams
 

@@ -5,7 +5,7 @@ Consumer: skill-graphs SG-CONTENT-R002
 
 ## Wire shape
 
-The builder writes one graph folder: `SKILL.md`, `index.json`, `sources.json` and a flat `reference/<hash>.md`. The field lists are in [../data-model.md](../data-model.md). The folder name ends in `-docs`.
+The builder writes one graph folder: `SKILL.md`, `index.json`, `sources.json` and a flat `reference/` folder. The field lists are in [../data-model.md](../data-model.md). The gate checks no file-name or folder-name pattern.
 
 ## Refusal codes
 
