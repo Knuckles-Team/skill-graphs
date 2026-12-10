@@ -17,6 +17,7 @@ Governing spec: [spec.md](spec.md).
 | T-011 | `SG-CONTENT-R002.5` | Integration | `tests/test_wheel_portability.py::test_wheel_contains_indexed_resources` | Every indexed resource is in the wheel. | |
 | T-012 | `SG-CONTENT-R002.6` | Unit | `tests/test_validate_skill_graphs.py::test_gate_fails_on_graph_without_manifest` (planned). A tmp tree holds a graph with `reference/` and no `sources.json`. | The gate exits 1 and names the graph. | |
 | T-013 | `SG-CONTENT-R002.7` | Unit | `tests/test_validate_skill_graphs.py::test_gate_fails_on_missing_builder_fields_or_graph_type`. A graph lacks `builder_version`, then `skill_type: graph`. | The gate exits 1 and names each missing field. | |
+| T-027 | `SG-CONTENT-R002.8` | Unit | `tests/test_validate_skill_graphs.py::test_gate_fails_on_binary_reference_file`. A graph holds a PDF under `reference/`. | The gate exits 1 and names the path. | |
 | T-014 | `SG-CONTENT-R003` | Integration | Every child row. | See each child. | |
 | T-015 | `SG-CONTENT-R003.1` | Unit | `tests/test_skill_graph_ontology.py::test_module_is_named_by_graph_and_parses` (planned). | Each module parses, is named by its graph and declares the ontology IRI. | |
 | T-016 | `SG-CONTENT-R003.2` | Unit | `tests/test_skill_graph_ontology.py::test_orphan_class_and_core_import_fail_the_gate` (planned). | The gate names the orphan class and the core import. | |

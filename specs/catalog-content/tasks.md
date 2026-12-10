@@ -17,6 +17,7 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. The task nu
 - [ ] T011 [P] [US2] SG-CONTENT-R002.5 Bind the wheel test.
 - [ ] T012 [US2] SG-CONTENT-R002.6 Fail a graph without a manifest and rebuild the seven legacy graphs.
 - [ ] T013 [US2] SG-CONTENT-R002.7 Require the builder fields and the graph type.
+- [ ] T027 [US2] SG-CONTENT-R002.8 Refuse binary reference files; keep unlicensed upstream content out of the package.
 - [ ] T014 [US3] SG-CONTENT-R003 Layer an ontology on a graph (rollup).
 - [ ] T015 [US3] SG-CONTENT-R003.1 Add the module layout and its test.
 - [ ] T016 [US3] SG-CONTENT-R003.2 Add `validate_ontology_modules` to the gate.

@@ -64,7 +64,7 @@ A maintainer bumps the version and pushes a tag. The version is equal in every f
 ## Requirements
 
 - **FR-001**: The package is served as a content-only connector through the SDK convention. Rows: `SG-CONTENT-R001`, `SG-CONTENT-R001.1`, `SG-CONTENT-R001.2`, `SG-CONTENT-R001.3`, `SG-CONTENT-R001.4`.
-- **FR-002**: Every graph passes the contract gate and carries provenance. Rows: `SG-CONTENT-R002`, `SG-CONTENT-R002.1`, `SG-CONTENT-R002.2`, `SG-CONTENT-R002.3`, `SG-CONTENT-R002.4`, `SG-CONTENT-R002.5`, `SG-CONTENT-R002.6`, `SG-CONTENT-R002.7`.
+- **FR-002**: Every graph passes the contract gate and carries provenance. Rows: `SG-CONTENT-R002`, `SG-CONTENT-R002.1`, `SG-CONTENT-R002.2`, `SG-CONTENT-R002.3`, `SG-CONTENT-R002.4`, `SG-CONTENT-R002.5`, `SG-CONTENT-R002.6`, `SG-CONTENT-R002.7`, `SG-CONTENT-R002.8`.
 - **FR-003**: A graph may layer an ontology that rolls up to the engine core. Rows: `SG-CONTENT-R003`, `SG-CONTENT-R003.1`, `SG-CONTENT-R003.2`, `SG-CONTENT-R003.3`, `SG-CONTENT-R003.4`.
 - **FR-004**: A graph is discovered and enabled by an environment flag. Rows: `SG-CONTENT-R004`, `SG-CONTENT-R004.1`, `SG-CONTENT-R004.2`, `SG-CONTENT-R004.3`, `SG-CONTENT-R004.4`.
 - **FR-005**: A release is one version published by one tag. Rows: `SG-CONTENT-R005`, `SG-CONTENT-R005.1`, `SG-CONTENT-R005.2`.
@@ -80,6 +80,7 @@ A maintainer bumps the version and pushes a tag. The version is equal in every f
 - The builder and the engine import are owned elsewhere. This spec states only the format and the layout they meet.
 - The package holds no exporter, importer, command line or query engine. The builder writes graphs, the SDK packs them and the engine imports them, so none of those is a row here.
 - A graph is public documentation. Private data never enters a graph.
+- A graph ships only content whose licence allows redistribution, with its attribution recorded; a graph mirroring an unlicensed upstream stays out of the package until that upstream grants a compatible licence.
 
 ## Why a new spec
 

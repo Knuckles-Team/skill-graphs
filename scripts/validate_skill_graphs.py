@@ -89,12 +89,27 @@ def validate_managed(d: Path, fm: dict, md_files: list[Path]) -> list[str]:
     return errors
 
 
+def _is_text(path: Path) -> bool:
+    try:
+        path.read_bytes().decode("utf-8")
+    except UnicodeDecodeError:
+        return False
+    return True
+
+
 def validate_flat_reference(d: Path, ref: Path) -> list[str]:
-    """A portable ``reference/`` sits exactly one level deep — no nested subdirs."""
+    """A portable ``reference/`` sits exactly one level deep and holds text only.
+
+    SG-CONTENT-R002.8: a PDF or any other binary document is not corpus.
+    """
     errors: list[str] = []
     for f in ref.rglob("*"):
-        if f.is_file() and len(f.relative_to(ref).parts) > 1:
+        if not f.is_file():
+            continue
+        if len(f.relative_to(ref).parts) > 1:
             errors.append(f"{d.name}: {f.relative_to(d)} is nested more than one level under reference/")
+        if not _is_text(f):
+            errors.append(f"{d.name}: {f.relative_to(d)} is not UTF-8 text; the corpus holds text only")
     return errors
 
 
