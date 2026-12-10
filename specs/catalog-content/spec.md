@@ -1,5 +1,7 @@
 # SG-CONTENT — Skill graphs distill knowledge into servable skills
 
+Part: skillgraphs.content — Skill graphs
+
 Owner: skill-graphs. Cross-repo IDs: `SCION-CONNECTOR-CONTROL-R071.1`, `SCION-QUALITY-RELEASE-R005.1`, `US-SKILL-GRAPH-BUILDER-R001`, `MEDULLA-TYPED-PACKS-R700`.
 
 ## Delivery mapping
