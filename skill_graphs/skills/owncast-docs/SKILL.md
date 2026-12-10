@@ -1,5 +1,6 @@
 ---
 name: owncast-docs
+license: MIT
 skill_type: graph
 description: Owncast REST API documentation
 crawl_depth: 3

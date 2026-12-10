@@ -1,5 +1,6 @@
 ---
 name: chromadb-docs
+license: Apache-2.0
 skill_type: graph
 description: Comprehensive reference documentation for Chromadb Docs.
 skill_graph_version: 1.0.0

@@ -1,5 +1,6 @@
 ---
 name: trading-strategies
+license: MIT
 skill_type: graph
 description: Reference catalog of trading strategy patterns available in the Emerald Exchange ecosystem.
 skill_graph_version: 1.0.0

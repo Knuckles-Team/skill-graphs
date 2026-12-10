@@ -1,5 +1,6 @@
 ---
 name: trading-data-sources
+license: MIT
 skill_type: graph
 description: Reference catalog of market data sources and ingestion patterns for the trading ecosystem.
 skill_graph_version: 1.0.0

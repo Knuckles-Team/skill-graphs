@@ -1,5 +1,6 @@
 ---
 name: nodejs-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Nodejs Docs.
 crawl_depth: 2

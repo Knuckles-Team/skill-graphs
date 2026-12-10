@@ -1,5 +1,6 @@
 ---
 name: quant-career-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Quant Career career-planning material.
 skill_graph_version: 1.0.0

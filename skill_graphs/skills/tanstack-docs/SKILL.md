@@ -1,5 +1,6 @@
 ---
 name: tanstack-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Tanstack Docs.
 crawl_depth: 2

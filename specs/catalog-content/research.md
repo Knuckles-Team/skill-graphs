@@ -26,6 +26,7 @@ All 326 skills and graphs in the fleet declare `skill_type` in their frontmatter
 - Discovery: `skill_graphs/skill_graph_utilities.py:61` lists graphs, and `skill_graphs/skill_graph_utilities.py:48` reads a flag value.
 - Wheel content: `pyproject.toml:38` packs `skill_graphs/**`, and `tests/test_wheel_portability.py:137` checks the wheel.
 - Release: `.bumpversion.cfg:2` holds the version, and `.github/workflows/pipeline.yml:4` publishes on a `v*` tag only.
+- Licence gate: `scripts/validate_skill_graphs.py` `validate_license` checks each `SKILL.md` `license` against `ALLOWED_LICENSES` for `SG-CONTENT-R002.9`.
 - Text-only corpus: `scripts/validate_skill_graphs.py:92` decodes each reference file as UTF-8 for `SG-CONTENT-R002.8`. Its bound test is `tests/test_validate_skill_graphs.py:103`.
 - Licence facts: `LICENSE:1` is the MIT licence, and `pyproject.toml:10` declares a public-domain classifier.
 - Cross-repository rows: `US-SKILL-GRAPH-BUILDER-R001` writes graphs, and `MEDULLA-TYPED-PACKS-R700` imports them.
@@ -45,7 +46,7 @@ All 326 skills and graphs in the fleet declare `skill_type` in their frontmatter
 - config: SG-CONTENT-R004.2
 - docs: n/a: each graph is itself documentation, and the repository docs carry no requirement
 - observability: n/a: the package is static content with no run time, so it emits no trace events or metrics
-- security-privacy: SG-CONTENT-R002.8 (only text with a compatible licence ships, and article R-II keeps code and credentials out)
+- security-privacy: SG-CONTENT-R002.8 and SG-CONTENT-R002.9 (only text under an allowed licence ships, and article R-II keeps code and credentials out)
 - performance: n/a: the plan states a 60-second gate goal, and no gate measures it yet
 - deploy: SG-CONTENT-R005.2
 - non-goals: n/a: graph building, source fetching and engine storage belong to other repositories, as `spec.md` states
@@ -61,7 +62,8 @@ All 326 skills and graphs in the fleet declare `skill_type` in their frontmatter
 
 ## Decisions
 
-- D-1: Owner decision D15 (2026-12-09) binds. Unlicensed third-party content and the PDF leave the published package. `SG-CONTENT-R002.8` delivers it. No gate reads a licence, so a reviewer checks the licence before a graph enters.
+- D-1: Owner decision D15 (2026-12-09) binds. Unlicensed third-party content and the PDF leave the published package. `SG-CONTENT-R002.8` delivers it.
+- D-4: Owner decision D28 (2026-12-10) binds. Every graph declares an SPDX licence, and the gate refuses a graph without an allowed one. `SG-CONTENT-R002.9` delivers it. Each crawled graph's licence was read from its upstream documentation's stated terms; a graph whose upstream states no open licence, or only non-commercial or no-derivatives terms, is removed under D-3.
 - D-3: A licence removal deletes each file with its `index.json` section and `sources.json` entry, or deletes the whole graph folder. The `SG-CONTENT-R002.4` gate and the `SG-CONTENT-R002.5` wheel test then hold on the remaining corpus. The removal changes content only, so it needs no new behaviour row.
 - D-2: The `LICENSE` file states the package licence. The classifier mismatch is outside every row of this spec and goes to the owner.
 
@@ -85,4 +87,4 @@ All 326 skills and graphs in the fleet declare `skill_type` in their frontmatter
 - R-8: `SG-CONTENT-R002.8` removes unlicensed content, but a partial removal breaks the digest gate and the wheel test. Closed by: decided D-3
 - R-9: `plan.md` counted 64 graphs, but `skills/` holds 69 graph folders. Closed by: SG-CONTENT-R001.2
 - R-10: `SG-CONTENT-R002.8` lacked its Trigger, Outcome, Refuses and Depends clauses and its failure-mode line. Closed by: SG-CONTENT-R002.8
-- R-11: The licence half of `SG-CONTENT-R002.8` has no gate or test, since no file states its licence. Closed by: decided D-1
+- R-11: The licence half of `SG-CONTENT-R002.8` has no gate or test, since no file states its licence. Closed by: SG-CONTENT-R002.9

@@ -1,5 +1,6 @@
 ---
 name: radix-ui-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Radix Ui Docs.
 skill_graph_version: 1.0.0

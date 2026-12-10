@@ -1,5 +1,6 @@
 ---
 name: flask-docs
+license: BSD-3-Clause
 skill_type: graph
 description: Comprehensive reference documentation for Flask Docs.
 crawl_depth: 2

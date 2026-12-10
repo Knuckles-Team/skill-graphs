@@ -1,5 +1,6 @@
 ---
 name: material-ui-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Material Ui Docs.
 crawl_depth: 2

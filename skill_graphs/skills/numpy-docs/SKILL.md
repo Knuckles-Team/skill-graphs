@@ -1,5 +1,6 @@
 ---
 name: numpy-docs
+license: BSD-3-Clause
 skill_type: graph
 description: Comprehensive reference documentation for Numpy Docs.
 crawl_depth: 2

@@ -54,10 +54,10 @@ def test_default_enabled_opens_all_and_an_explicit_flag_wins(
     assert util.get_skill_graphs_path(default_enabled=True) == [
         str(p.resolve()) for p in folders
     ]
-    monkeypatch.setenv(_flag("redis-docs"), "false")
+    monkeypatch.setenv(_flag("postgres-docs"), "false")
     opened = util.get_skill_graphs_path(default_enabled=True)
     assert len(opened) == len(folders) - 1
-    assert not any(p.endswith("/redis-docs") for p in opened)
+    assert not any(p.endswith("/postgres-docs") for p in opened)
     assert util.get_skill_graphs_path("django-docs", default_enabled=True) == [
         str((PKG / "skills" / "django-docs").resolve())
     ]

@@ -16,7 +16,7 @@ A graph is a skill that distills a body of knowledge. The SDK serves the folder 
 - **Project Type**: content library with one gate script
 - **Performance Goals**: the gate scans about 24 000 files in under 60 seconds
 - **Constraints**: no code in a graph; a flat `reference/` one level deep
-- **Scale/Scope**: 69 graphs under `skills/`, up to 9 838 files in one graph
+- **Scale/Scope**: 53 graphs under `skills/`, up to 9 838 files in one graph
 
 ## Constitution Check
 

@@ -1,5 +1,6 @@
 ---
 name: temporal-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Temporal Docs.
 skill_graph_version: 1.0.0

@@ -1,5 +1,6 @@
 ---
 name: pydantic-ai-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Pydantic Ai Docs.
 crawl_depth: 3

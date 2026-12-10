@@ -1,5 +1,6 @@
 ---
 name: postgres-docs
+license: PostgreSQL
 skill_type: graph
 description: Comprehensive reference documentation for Postgres Docs.
 crawl_depth: 2

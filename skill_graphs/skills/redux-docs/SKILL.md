@@ -1,5 +1,6 @@
 ---
 name: redux-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Redux Docs.
 crawl_depth: 2

@@ -1,5 +1,6 @@
 ---
 name: mssql-docs
+license: CC-BY-4.0
 skill_type: graph
 description: Comprehensive reference documentation for Mssql Docs.
 crawl_depth: 2

@@ -1,5 +1,6 @@
 ---
 name: matplotlib-docs
+license: LicenseRef-Matplotlib
 skill_type: graph
 description: Comprehensive reference documentation for Matplotlib Docs.
 crawl_depth: 2

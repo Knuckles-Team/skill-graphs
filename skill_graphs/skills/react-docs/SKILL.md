@@ -1,5 +1,6 @@
 ---
 name: react-docs
+license: CC-BY-4.0
 skill_type: graph
 description: Comprehensive reference documentation for React Docs.
 skill_graph_version: 1.0.0

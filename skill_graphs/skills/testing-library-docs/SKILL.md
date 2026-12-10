@@ -1,5 +1,6 @@
 ---
 name: testing-library-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Testing Library Docs.
 crawl_depth: 2

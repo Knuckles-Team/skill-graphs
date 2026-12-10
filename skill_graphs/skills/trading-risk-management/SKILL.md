@@ -1,5 +1,6 @@
 ---
 name: trading-risk-management
+license: MIT
 skill_type: graph
 description: Risk management patterns, circuit breakers, and compliance controls for the trading ecosystem.
 skill_graph_version: 1.0.0

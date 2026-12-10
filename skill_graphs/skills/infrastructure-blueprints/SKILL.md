@@ -1,5 +1,6 @@
 ---
 name: infrastructure-blueprints
+license: MIT
 skill_type: graph
 description: >-
   Library of Docker Swarm / Compose blueprints for company software.

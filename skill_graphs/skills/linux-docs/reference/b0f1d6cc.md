@@ -1,2 +1,0 @@
-# none, visible or audible
-set bell-style none
