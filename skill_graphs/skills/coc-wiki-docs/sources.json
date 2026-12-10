@@ -1,0 +1,405 @@
+{
+  "schema": "skill-graph-sources/v1",
+  "name": "coc-wiki-docs",
+  "skill_graph_version": "1.0.0",
+  "built_at": "2026-12-10T02:45:48Z",
+  "builder_version": "coc-wiki-builder/1.0.0",
+  "backfilled": false,
+  "kg_ingested": false,
+  "kg_manifest": null,
+  "kg_ontology": null,
+  "concepts": [],
+  "sources": [
+    {
+      "kind": "web",
+      "uri": "https://clashofclans.fandom.com/wiki/Army",
+      "extractor": "mediawiki-api-extracts",
+      "fetched_at": "2026-12-10T02:45:48Z"
+    },
+    {
+      "kind": "web",
+      "uri": "https://clashofclans.fandom.com/wiki/Spells",
+      "extractor": "mediawiki-api-extracts",
+      "fetched_at": "2026-12-10T02:45:48Z"
+    },
+    {
+      "kind": "web",
+      "uri": "https://clashofclans.fandom.com/wiki/Siege_Machines",
+      "extractor": "mediawiki-api-extracts",
+      "fetched_at": "2026-12-10T02:45:48Z"
+    },
+    {
+      "kind": "web",
+      "uri": "https://clashofclans.fandom.com/wiki/Heroes",
+      "extractor": "mediawiki-api-extracts",
+      "fetched_at": "2026-12-10T02:45:48Z"
+    },
+    {
+      "kind": "rest",
+      "uri": "https://clashofclans.fandom.com/api.php",
+      "options": {
+        "actions": [
+          "query(imageinfo|url)",
+          "query(extracts|exintro)",
+          "query(search|ns6)"
+        ]
+      },
+      "extractor": "mediawiki-api",
+      "fetched_at": "2026-12-10T02:45:48Z"
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/icons/angry_spell.png",
+      "sha256": "sha256:d2946f99962b56e262818d8d3166c8b32a360ee5acd018c5fcc17852cd9506e6"
+    },
+    {
+      "path": "assets/icons/apprentice_warden.png",
+      "sha256": "sha256:d59c1857b20eab62e55318485e3fe18f151b8e43795526632e90973a1c398048"
+    },
+    {
+      "path": "assets/icons/archer.png",
+      "sha256": "sha256:7dfe3899560e48ebdd4eb8a9db396a9c7c9bf42679df9a143c36f2a1608197f4"
+    },
+    {
+      "path": "assets/icons/archer_queen.png",
+      "sha256": "sha256:0160f2bd0d3eca4b533417a4be45745c4795e42ee2db55dbeeeb48fa2a4903ab"
+    },
+    {
+      "path": "assets/icons/baby_dragon.png",
+      "sha256": "sha256:ce34162f5c4e809aeb54a6b3eb9c23a2f9f49ca898e55557be4308885198cc1d"
+    },
+    {
+      "path": "assets/icons/balloon.png",
+      "sha256": "sha256:acbdfcd0564ee70f39f4ce0b9498f8e55f5ef36103fd31256350ba086bf3252f"
+    },
+    {
+      "path": "assets/icons/barbarian.png",
+      "sha256": "sha256:5eca9661b81dcb0a5332f69e5071a3b9d32ac437c1bb9d0a18e92b6b0a0083be"
+    },
+    {
+      "path": "assets/icons/barbarian_king.png",
+      "sha256": "sha256:21aa18c2f62bf188cd5f56a896dfb00e28a2c5c2ab0e014a8c6cddcea2f2ba0a"
+    },
+    {
+      "path": "assets/icons/bat_spell.png",
+      "sha256": "sha256:c09882d65d7a6f218268c94fc6dc1d8b400c4a27f8cb147caa729ed79ff191dd"
+    },
+    {
+      "path": "assets/icons/battle_blimp.png",
+      "sha256": "sha256:7d60c8c301a785eeb1113a65b0ed2d9732981e38e1aeb2eb2501d895279d81a4"
+    },
+    {
+      "path": "assets/icons/battle_drill.png",
+      "sha256": "sha256:b0a8af2f1bf0377d33732978ed43d5551887d8378a55f0b47c21ea76f471a30b"
+    },
+    {
+      "path": "assets/icons/bowler.png",
+      "sha256": "sha256:72d146e20e22760ee256c12143ef3b18e745e3fe7aff86bdc75f93c5c55aa093"
+    },
+    {
+      "path": "assets/icons/clone_spell.png",
+      "sha256": "sha256:70a23abff67c14985a14b10e4faff95b7762fcea04f81c20c7277ef61a78175e"
+    },
+    {
+      "path": "assets/icons/dragon.png",
+      "sha256": "sha256:a5c398dba932cbcce6f5327eff36ccc0d3016f53feee2bc004f70c9d49b9ef08"
+    },
+    {
+      "path": "assets/icons/dragon_duke.png",
+      "sha256": "sha256:5d04aff90cb92ce4acabfd0354f629f65354d0dec590c75d0c39e7a501a1304c"
+    },
+    {
+      "path": "assets/icons/dragon_rider.png",
+      "sha256": "sha256:9224d6708a5e07c1438f1962819ba463537124109b358bdb45ca4dd3495d0655"
+    },
+    {
+      "path": "assets/icons/druid.png",
+      "sha256": "sha256:e2c6d8621011422139daf181c8468c3e5fa0aaf2fee6574b51b65322ad60d424"
+    },
+    {
+      "path": "assets/icons/earthquake_spell.png",
+      "sha256": "sha256:51ac02a7e8602f6f3b02bfe2013ea0685eaf46765017766a97198074fdb44313"
+    },
+    {
+      "path": "assets/icons/electro_dragon.png",
+      "sha256": "sha256:e2ef25db79118b00f6af1233c81f61a9ac5d15093e581f09061257ea17d92a9f"
+    },
+    {
+      "path": "assets/icons/electro_titan.png",
+      "sha256": "sha256:ece60f64f638205ecf9c042b3a8ab57b761a533cdf1e71397b88dabc81679832"
+    },
+    {
+      "path": "assets/icons/flame_flinger.png",
+      "sha256": "sha256:5ba551a142e57092e091f98b9ca01c2944b862587945cfa5b88bb72e0f595f6b"
+    },
+    {
+      "path": "assets/icons/freeze_spell.png",
+      "sha256": "sha256:1413befd491fb73e477cb009e518870cf439cb0a6e8b340aa161f9c021dfdefa"
+    },
+    {
+      "path": "assets/icons/furnace.png",
+      "sha256": "sha256:361d899d02e53848544ede936745cfb7470e952ae63ec36a91eb1c589243650d"
+    },
+    {
+      "path": "assets/icons/giant.png",
+      "sha256": "sha256:12e391fcab106feba663fbbb9ff1a500c3a1b6418789d3babb43aa268eca02fd"
+    },
+    {
+      "path": "assets/icons/goblin.png",
+      "sha256": "sha256:72801fe8ee2b2c406783fdd25a509798662f32a2cf3ae218afe0381d99e951c0"
+    },
+    {
+      "path": "assets/icons/golem.png",
+      "sha256": "sha256:2fa7642a230cb610d60de96085d9f51bcab732597b7c1bdeee5b966dcd3d1ac3"
+    },
+    {
+      "path": "assets/icons/grand_warden.png",
+      "sha256": "sha256:806d551141427a915a1d28234438a9590bc86125f3e62e226ec3c8a69642a5ec"
+    },
+    {
+      "path": "assets/icons/haste_spell.png",
+      "sha256": "sha256:c671ec8c6a4208e278531d703e5a7223f6f5b7c2e8370e457462400a22900039"
+    },
+    {
+      "path": "assets/icons/headhunter.png",
+      "sha256": "sha256:f4be3247c00fa36c726d6300cb4728107120bd6baf64275633399e96488c63e2"
+    },
+    {
+      "path": "assets/icons/healer.png",
+      "sha256": "sha256:8f33330d642ee1e62bd76ffba3e4f79485e6204cb142a8936d2d8ff1d41da97f"
+    },
+    {
+      "path": "assets/icons/healing_spell.png",
+      "sha256": "sha256:3f41915fe5faf5e71916ffe8aa79728da885c423095a011a8f4eb48b3c65e3fc"
+    },
+    {
+      "path": "assets/icons/heroic_spell.png",
+      "sha256": "sha256:c671ec8c6a4208e278531d703e5a7223f6f5b7c2e8370e457462400a22900039"
+    },
+    {
+      "path": "assets/icons/hog_rider.png",
+      "sha256": "sha256:d7b40289991cb15f501d7ca05c4a50af58d6bef6e1a450121b2e681e6fe5508e"
+    },
+    {
+      "path": "assets/icons/ice_block_spell.png",
+      "sha256": "sha256:51ac02a7e8602f6f3b02bfe2013ea0685eaf46765017766a97198074fdb44313"
+    },
+    {
+      "path": "assets/icons/ice_golem.png",
+      "sha256": "sha256:85a77858a2fc9d52b691451ade13250fba36337119d5830cbb72f0abda6b0311"
+    },
+    {
+      "path": "assets/icons/ice_hound.png",
+      "sha256": "sha256:adaf21d502776383ae11c7aeeac5f421a10991cb0a9fcb51227f1a3a1fd55509"
+    },
+    {
+      "path": "assets/icons/inferno_dragon.png",
+      "sha256": "sha256:a6df0e10ac6a644571e6db59ee57fc487c78c5ede95e380d08446947963071d6"
+    },
+    {
+      "path": "assets/icons/invisibility_spell.png",
+      "sha256": "sha256:3945416f4e3adc8e2105484720d30ed0e072af19f1a2eefaf1d3ee88e8b29eba"
+    },
+    {
+      "path": "assets/icons/jump_spell.png",
+      "sha256": "sha256:6f1700887d3cfa08b5a801e69c8e6bd975e414bc0c7cb698102b7c194a6bbf39"
+    },
+    {
+      "path": "assets/icons/lava_hound.png",
+      "sha256": "sha256:c7dedc425bf01ef8067add5d1557ee5252a35b250d0d9b1034b658401912f455"
+    },
+    {
+      "path": "assets/icons/lightning_spell.png",
+      "sha256": "sha256:c09882d65d7a6f218268c94fc6dc1d8b400c4a27f8cb147caa729ed79ff191dd"
+    },
+    {
+      "path": "assets/icons/log_launcher.png",
+      "sha256": "sha256:54d3d5a8bd2ecad922a4ce5331f280a4a47e55355e4826cc27622f9bdc928dcc"
+    },
+    {
+      "path": "assets/icons/meteor_golem.png",
+      "sha256": "sha256:417df0546af5d1b323d01eaaa06fd27a796153195d020bcc30ea10ed009f1afc"
+    },
+    {
+      "path": "assets/icons/miner.png",
+      "sha256": "sha256:9358e65d04f0ffe76d287e2b04c91cddfed17dd66688d294a2f972bb827453d2"
+    },
+    {
+      "path": "assets/icons/minion.png",
+      "sha256": "sha256:3db728012d292c3705f4e2634bf4d1f2b9e47ed0c392d3b5128c150d3e556302"
+    },
+    {
+      "path": "assets/icons/minion_prince.png",
+      "sha256": "sha256:c90639e3460551b1e693ec47db3a7bd1daff7cd8da6b3b3de838e1dc0ea8c734"
+    },
+    {
+      "path": "assets/icons/overgrowth_spell.png",
+      "sha256": "sha256:64fa5cd5d4a7e7531de2e85d2bff7de24264610976493caaae0eeee903a9a0ab"
+    },
+    {
+      "path": "assets/icons/p_e_k_k_a.png",
+      "sha256": "sha256:65c9137844cb64318b729d37086fab59c21ade8d4153d9f1369cda583a1232b1"
+    },
+    {
+      "path": "assets/icons/poison_spell.png",
+      "sha256": "sha256:e6cc2286494541b14335fc3e5196e19e7a14fcc53ced33e31661191ae719cfaf"
+    },
+    {
+      "path": "assets/icons/rage_spell.png",
+      "sha256": "sha256:d2946f99962b56e262818d8d3166c8b32a360ee5acd018c5fcc17852cd9506e6"
+    },
+    {
+      "path": "assets/icons/recall_spell.png",
+      "sha256": "sha256:95fed6dcb27a3d527273ec95349d4d6903d270c6e1ffab690754d6927db6f47e"
+    },
+    {
+      "path": "assets/icons/revive_spell.png",
+      "sha256": "sha256:025d7ca479afaeb99aee1cc262aebc28c82316ad786f388b8d7a85e32f100aad"
+    },
+    {
+      "path": "assets/icons/rocket_balloon.png",
+      "sha256": "sha256:530bc8d874bb95afac1883c09abf676aa8fe5bba911d8503c702cf77d2b95c97"
+    },
+    {
+      "path": "assets/icons/root_rider.png",
+      "sha256": "sha256:3e1b15859121dd6ce017353298187f755edf6784fd5b9ac8d440be1b726ae114"
+    },
+    {
+      "path": "assets/icons/royal_champion.png",
+      "sha256": "sha256:3be4f2abe7a6b02464114410460db117b60f85008889bbd83be5086863562893"
+    },
+    {
+      "path": "assets/icons/ruin_witch.png",
+      "sha256": "sha256:295ee42d74619b892ae9ba0ad3101ae5bf8b2dcd6dae7a38c96e90f2636e2fbc"
+    },
+    {
+      "path": "assets/icons/siege_barracks.png",
+      "sha256": "sha256:64936c46ad257f9c427a9049f766a20ce8bf9d2f3bb467d87a6a0a8f1112124d"
+    },
+    {
+      "path": "assets/icons/skeleton_spell.png",
+      "sha256": "sha256:67eb2f3273d0507b2134c7dc18c25a88a9fe4d757c12c76adf31e691a64c04a2"
+    },
+    {
+      "path": "assets/icons/sky_wagon.png",
+      "sha256": "sha256:0380f3e124a55c710b719508f07179087f5681f806415ca80e27ec632af3963e"
+    },
+    {
+      "path": "assets/icons/sneaky_goblin.png",
+      "sha256": "sha256:b6e854b73310f581eea128282d7073d3561f2d9a10a4c31cdd619f0f7fc31036"
+    },
+    {
+      "path": "assets/icons/stone_slammer.png",
+      "sha256": "sha256:3ae0bd91674cb26ed98cdda1015fb2a62241b45f1ecb5b3bb272ea8ddcc21680"
+    },
+    {
+      "path": "assets/icons/super_archer.png",
+      "sha256": "sha256:8049e30012ceb90efe5dcee9474684929c6814e6113fe6928f6aff54bfcd2a31"
+    },
+    {
+      "path": "assets/icons/super_barbarian.png",
+      "sha256": "sha256:692878ae7fa3efdf4f0bb0ff78cf4e5dc6a53c2012ca0810c75b2c6f0939b248"
+    },
+    {
+      "path": "assets/icons/super_bowler.png",
+      "sha256": "sha256:5fe2d45cc896ee72dfcacc11f8f31451c4c661643f6f6bbe42b26c80db3e5c84"
+    },
+    {
+      "path": "assets/icons/super_dragon.png",
+      "sha256": "sha256:f49f733157ca3c128066b2165154848f823a302521268507490dae851c0c6b6c"
+    },
+    {
+      "path": "assets/icons/super_giant.png",
+      "sha256": "sha256:8bfc0c4af4e3414e2cd7a8a20fd22e03257bc4b7463f839f5fb76321d0a1cf61"
+    },
+    {
+      "path": "assets/icons/super_hog_rider.png",
+      "sha256": "sha256:5230405c82785768456715bb69808c0dd2fe7d930d7197434a60f5d6be757bf9"
+    },
+    {
+      "path": "assets/icons/super_miner.png",
+      "sha256": "sha256:713b1e742b340c5ee208ee8f17d60e05ce1043795aaf0e5d93270dc509cdb256"
+    },
+    {
+      "path": "assets/icons/super_minion.png",
+      "sha256": "sha256:f477afc1e30ddfcf7a82b03e4607ce0cda964f923308e40e8a2ece8ef9512efe"
+    },
+    {
+      "path": "assets/icons/super_valkyrie.png",
+      "sha256": "sha256:03cf5024fde52432193fb83a73f3ec50f7eec18e0f5c4bb2e4b0f77975aed772"
+    },
+    {
+      "path": "assets/icons/super_wall_breaker.png",
+      "sha256": "sha256:e43d852422246153c63d24cde8122c115890f3ffa1a9266cf90fa883b53cadcb"
+    },
+    {
+      "path": "assets/icons/super_witch.png",
+      "sha256": "sha256:676a373c8ebc19d33c7598f03f31d6c50ac04eaeeac4a6262cf3432130f180c8"
+    },
+    {
+      "path": "assets/icons/super_wizard.png",
+      "sha256": "sha256:dc2f5b407c0b19eed35688c67944ae926a4f04dda56d092315aceebf24eb8161"
+    },
+    {
+      "path": "assets/icons/super_yeti.png",
+      "sha256": "sha256:918020dc9d74bacfe4b996f1e82fd1227644efc2c1543ed3a0421d9466cac6da"
+    },
+    {
+      "path": "assets/icons/thrower.png",
+      "sha256": "sha256:be225a08456f3e1e6b9e45f2bda488d8d433730e10323ebc52ce6bf8444f226b"
+    },
+    {
+      "path": "assets/icons/totem_spell.png",
+      "sha256": "sha256:eb543431725938862b5f437915a98dca954c094ffdcf79264cf83a2b51161e67"
+    },
+    {
+      "path": "assets/icons/troop_launcher.png",
+      "sha256": "sha256:aed98d10f53616c32e9f04c1417836c4995535a4f13449f0f84c041771cd1c4c"
+    },
+    {
+      "path": "assets/icons/valkyrie.png",
+      "sha256": "sha256:ab6984887dfd96d8a5a4d2e227d828730c2498bb25629e808509be298f9d1cba"
+    },
+    {
+      "path": "assets/icons/wall_breaker.png",
+      "sha256": "sha256:cf2a4573f054cd86f60e94ee05e5abb6aded2756a552b8985f515707be08702e"
+    },
+    {
+      "path": "assets/icons/wall_wrecker.png",
+      "sha256": "sha256:3d7a1bf544b47a58543956d004b9cf003842121e738c2a506684353a8289ed7a"
+    },
+    {
+      "path": "assets/icons/witch.png",
+      "sha256": "sha256:55b1f981f4a0581b1176141a6a64925c2f9cd2194b9396c0c9eb6f3f1a9ef791"
+    },
+    {
+      "path": "assets/icons/wizard.png",
+      "sha256": "sha256:92c951e88bfb41c71b0a03a49e75e559b161fa2cd671ef9aff7e4194ada5e83f"
+    },
+    {
+      "path": "assets/icons/yeti.png",
+      "sha256": "sha256:f2a3cf0916fb3bb8a056d8106d0438dc37bd9ec69a11ef99a77ed605ba22aec5"
+    },
+    {
+      "path": "reference/heroes.md",
+      "sha256": "sha256:15e5ab3548591e353232ae1583d266a39147fa13c092779c6296b8f1d1cbe14f"
+    },
+    {
+      "path": "reference/icon-identification.md",
+      "sha256": "sha256:c31131867e2d84653022dbecf3edf0f1d817e784480ec7e9ec4c9ec35646250b"
+    },
+    {
+      "path": "reference/siege-machines.md",
+      "sha256": "sha256:ff8c46e4b35957f738904a0bcdf51083cc842a7f75298c415904f2d09c9c4968"
+    },
+    {
+      "path": "reference/spells.md",
+      "sha256": "sha256:5ad9b00967bb1ba61635813924b93aa00bf4a4a6fd16160276193e22a3e76ae8"
+    },
+    {
+      "path": "reference/troops.md",
+      "sha256": "sha256:2f33cc50843ca4c6e9c8a115d376aefbefdd226eaf901f1adc4f18895860bba6"
+    }
+  ]
+}
