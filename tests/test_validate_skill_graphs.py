@@ -99,6 +99,17 @@ def test_gate_fails_on_nested_reference_file(tmp_path, monkeypatch):
     assert gate.main() == 1
 
 
+@pytest.mark.spec("SG-CONTENT-R002.8")
+def test_gate_fails_on_binary_reference_file(tmp_path, monkeypatch, capsys):
+    d = tmp_path / "skill_graphs" / "binary-docs"
+    (d / "reference").mkdir(parents=True)
+    (d / "reference" / "dossier.pdf").write_bytes(b"%PDF-1.7\n\xe2\xe3\xcf\xd3\n")
+    (d / "SKILL.md").write_text("---\nname: binary-docs\n---\n# binary\n", "utf-8")
+    monkeypatch.chdir(tmp_path)
+    assert gate.main() == 1
+    assert "binary-docs: reference/dossier.pdf is not UTF-8 text" in capsys.readouterr().out
+
+
 def _managed_graph_with_manifests(root: Path, name: str) -> Path:
     d = root / "skill_graphs" / name
     (d / "reference").mkdir(parents=True)
