@@ -1,5 +1,6 @@
 ---
 name: scipy-docs
+license: BSD-3-Clause
 skill_type: graph
 description: Comprehensive reference documentation for Scipy Docs.
 crawl_depth: 2

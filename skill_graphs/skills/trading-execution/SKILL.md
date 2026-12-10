@@ -1,5 +1,6 @@
 ---
 name: trading-execution
+license: MIT
 skill_type: graph
 description: Order execution patterns, exchange backend abstraction, and routing for the trading ecosystem.
 skill_graph_version: 1.0.0

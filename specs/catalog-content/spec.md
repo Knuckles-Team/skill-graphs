@@ -44,7 +44,7 @@ A person installs the package. No graph loads until an environment flag turns it
 **Acceptance Scenarios**:
 
 1. **Given** no flag is set, **When** the host asks for graph paths, **Then** it gets an empty list.
-2. **Given** `REDIS_DOCS_ENABLE=true`, **When** the host asks for graph paths, **Then** it gets the one path of `redis-docs`.
+2. **Given** `POSTGRES_DOCS_ENABLE=true`, **When** the host asks for graph paths, **Then** it gets the one path of `postgres-docs`.
 
 ### User Story 5 - Release one version by one tag (Priority: P3)
 
@@ -64,7 +64,7 @@ A maintainer bumps the version and pushes a tag. The version is equal in every f
 ## Requirements
 
 - **FR-001**: The package is served as a content-only connector through the SDK convention. Rows: `SG-CONTENT-R001`, `SG-CONTENT-R001.1`, `SG-CONTENT-R001.2`, `SG-CONTENT-R001.3`, `SG-CONTENT-R001.4`.
-- **FR-002**: Every graph passes the contract gate and carries provenance. Rows: `SG-CONTENT-R002`, `SG-CONTENT-R002.1`, `SG-CONTENT-R002.2`, `SG-CONTENT-R002.3`, `SG-CONTENT-R002.4`, `SG-CONTENT-R002.5`, `SG-CONTENT-R002.6`, `SG-CONTENT-R002.7`, `SG-CONTENT-R002.8`.
+- **FR-002**: Every graph passes the contract gate and carries provenance. Rows: `SG-CONTENT-R002`, `SG-CONTENT-R002.1`, `SG-CONTENT-R002.2`, `SG-CONTENT-R002.3`, `SG-CONTENT-R002.4`, `SG-CONTENT-R002.5`, `SG-CONTENT-R002.6`, `SG-CONTENT-R002.7`, `SG-CONTENT-R002.8`, `SG-CONTENT-R002.9`.
 - **FR-003**: A graph may layer an ontology that rolls up to the engine core. Rows: `SG-CONTENT-R003`, `SG-CONTENT-R003.1`, `SG-CONTENT-R003.2`, `SG-CONTENT-R003.3`, `SG-CONTENT-R003.4`.
 - **FR-004**: A graph is discovered and enabled by an environment flag. Rows: `SG-CONTENT-R004`, `SG-CONTENT-R004.1`, `SG-CONTENT-R004.2`, `SG-CONTENT-R004.3`, `SG-CONTENT-R004.4`.
 - **FR-005**: A release is one version published by one tag. Rows: `SG-CONTENT-R005`, `SG-CONTENT-R005.1`, `SG-CONTENT-R005.2`.

@@ -1,5 +1,6 @@
 ---
 name: rust-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Rust Docs.
 crawl_depth: 2

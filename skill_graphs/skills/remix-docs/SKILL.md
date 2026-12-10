@@ -1,5 +1,6 @@
 ---
 name: remix-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Remix Docs.
 skill_graph_version: 1.0.0

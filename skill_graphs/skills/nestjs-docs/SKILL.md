@@ -1,5 +1,6 @@
 ---
 name: nestjs-docs
+license: MIT
 skill_type: graph
 description: Comprehensive reference documentation for Nestjs Docs.
 crawl_depth: 2

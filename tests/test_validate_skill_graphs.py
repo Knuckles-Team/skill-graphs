@@ -22,7 +22,7 @@ def _managed_graph(root: Path, name: str, file_count: int) -> Path:
     for i in range(file_count):
         (d / "reference" / f"f{i}.md").write_text(f"# F{i}\n", encoding="utf-8")
     (d / "SKILL.md").write_text(
-        f"---\nname: {name}\nskill_type: graph\ndescription: x\nfile_count: {file_count}\n---\n# {name}\n",
+        f"---\nname: {name}\nskill_type: graph\ndescription: x\nlicense: MIT\nfile_count: {file_count}\n---\n# {name}\n",
         encoding="utf-8",
     )
     (d / "sources.json").write_text(
@@ -117,7 +117,7 @@ def _managed_graph_with_manifests(root: Path, name: str) -> Path:
     (d / "reference" / "abcd1234.md").write_bytes(content)
     sha = hashlib.sha256(content).hexdigest()
     (d / "SKILL.md").write_text(
-        f"---\nname: {name}\nskill_type: graph\ndescription: x\nfile_count: 1\n---\n# {name}\n",
+        f"---\nname: {name}\nskill_type: graph\ndescription: x\nlicense: MIT\nfile_count: 1\n---\n# {name}\n",
         encoding="utf-8",
     )
     (d / "sources.json").write_text(
@@ -189,3 +189,26 @@ def test_gate_fails_on_graph_without_manifest(tmp_path, monkeypatch, capsys):
     monkeypatch.chdir(tmp_path)
     assert gate.main() == 1
     assert "no-manifest-docs: has reference/ and no sources.json" in capsys.readouterr().out
+
+
+@pytest.mark.spec("SG-CONTENT-R002.9")
+def test_gate_refuses_a_graph_without_an_allowed_licence(tmp_path, monkeypatch, capsys):
+    root = tmp_path / "skill_graphs"
+    for name, header in (
+        ("unlicensed-docs", ""),
+        ("noncommercial-docs", "license: CC-BY-NC-SA-3.0\n"),
+        ("open-docs", "license: CC-BY-4.0\n"),
+    ):
+        (root / name).mkdir(parents=True)
+        (root / name / "SKILL.md").write_text(
+            f"---\nname: {name}\n{header}---\n# {name}\n", encoding="utf-8"
+        )
+    monkeypatch.chdir(tmp_path)
+    assert gate.main() == 1
+    out = capsys.readouterr().out
+    assert "unlicensed-docs: frontmatter missing 'license' (an SPDX identifier)" in out
+    assert (
+        "noncommercial-docs: license 'CC-BY-NC-SA-3.0' does not allow redistribution"
+        in out
+    )
+    assert "open-docs" not in out

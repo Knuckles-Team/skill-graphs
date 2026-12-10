@@ -1,5 +1,6 @@
 ---
 name: huggingface-docs
+license: Apache-2.0
 skill_type: graph
 description: Comprehensive reference documentation for Huggingface Docs.
 crawl_depth: 2

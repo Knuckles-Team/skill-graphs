@@ -1,5 +1,6 @@
 ---
 name: trading-systems
+license: MIT
 skill_type: graph
 description: >-
   Comprehensive trading systems skill-graph covering exchange backends,

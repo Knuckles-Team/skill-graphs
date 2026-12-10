@@ -1,5 +1,6 @@
 ---
 name: frequency-physics-anchors
+license: MIT
 skill_type: graph
 description: "Curated reference graph of verified frequency-physics anchors: the Planck-Einstein relation and Compton matter oscillation, normal modes and resonance transfer, plasma frequency, the Schumann ladder, acoustic radiation force and the linear-acoustics stress ceiling, the vacuum oscillator bath with the verified quantum-energy-teleportation trio, time crystals (tagged frontier), cavitation-bubble plasma and Casimir-scaling measurement anchors (primary-source verified), a conservation ledger of published exclusions, the research protocol's verdict taxonomy - and the library's own Unified Frequency Model offered honestly as CONJECTURE with its PREDICTION test specs. Every empirical row carries verified citations; every speculative row is labelled."
 skill_graph_version: 1.0.0

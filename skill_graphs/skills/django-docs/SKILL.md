@@ -1,5 +1,6 @@
 ---
 name: django-docs
+license: BSD-3-Clause
 skill_type: graph
 description: Comprehensive reference documentation for Django Docs.
 crawl_depth: 2

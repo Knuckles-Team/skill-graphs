@@ -1,5 +1,6 @@
 ---
 name: pandas-docs
+license: BSD-3-Clause
 skill_type: graph
 description: Comprehensive reference documentation for Pandas Docs.
 skill_graph_version: 1.0.0

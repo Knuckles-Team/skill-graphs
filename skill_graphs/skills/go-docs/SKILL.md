@@ -1,5 +1,6 @@
 ---
 name: go-docs
+license: CC-BY-4.0
 skill_type: graph
 description: Comprehensive reference documentation for Go Docs.
 crawl_depth: 2

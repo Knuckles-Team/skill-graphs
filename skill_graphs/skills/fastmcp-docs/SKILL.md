@@ -1,5 +1,6 @@
 ---
 name: fastmcp-docs
+license: Apache-2.0
 skill_type: graph
 description: Comprehensive reference documentation for Fastmcp Docs.
 crawl_depth: 3

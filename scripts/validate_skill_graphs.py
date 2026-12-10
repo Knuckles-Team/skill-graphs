@@ -39,6 +39,15 @@ _SUBJECT = re.compile(r"^\s*<([^>]+)>\s+a\s+(owl:Ontology|owl:Class)\b")
 _SUBCLASS = re.compile(r"rdfs:subClassOf\s+((?:<[^>]+>\s*,?\s*)+)")
 _IRI = re.compile(r"<([^>]+)>")
 _FM_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n", re.DOTALL)
+# SPDX identifiers whose terms let this package redistribute the text and
+# derive from it (SG-CONTENT-R002.9). Non-commercial, no-derivatives and
+# proprietary terms are absent on purpose.
+ALLOWED_LICENSES = frozenset({
+    "0BSD", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "CC-BY-3.0",
+    "CC-BY-4.0", "CC-BY-SA-3.0", "CC-BY-SA-4.0", "CC0-1.0", "ISC",
+    "LicenseRef-Matplotlib", "MIT", "MPL-2.0", "PostgreSQL", "PSF-2.0",
+    "Unlicense",
+})
 
 
 def parse_frontmatter(text: str) -> dict:
@@ -87,6 +96,16 @@ def validate_managed(d: Path, fm: dict, md_files: list[Path]) -> list[str]:
     if declared not in (None, "") and str(declared) != str(len(md_files)):
         errors.append(f"{d.name}: file_count {declared} != actual {len(md_files)}")
     return errors
+
+
+def validate_license(d: Path, fm: dict) -> list[str]:
+    """SG-CONTENT-R002.9: every graph declares an allowed SPDX licence."""
+    declared = fm.get("license")
+    if not declared:
+        return [f"{d.name}: frontmatter missing 'license' (an SPDX identifier)"]
+    if declared not in ALLOWED_LICENSES:
+        return [f"{d.name}: license '{declared}' does not allow redistribution in this package"]
+    return []
 
 
 def _is_text(path: Path) -> bool:
@@ -239,6 +258,7 @@ def main() -> int:
         fm = parse_frontmatter(skill_md.read_text(encoding="utf-8"))
         ref = d / "reference"
 
+        errors.extend(validate_license(d, fm))
         if ref.is_dir():
             errors.extend(validate_flat_reference(d, ref))
         if (d / "index.json").exists():
