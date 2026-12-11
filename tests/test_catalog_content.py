@@ -25,7 +25,7 @@ def test_declares_one_content_only_entry_point() -> None:
     points = project["entry-points"]
     assert points == {GROUP: {project["name"]: "skill_graphs"}}
     assert any(
-        d.startswith("scion-sdk") and ">=0.11.2,<0.12" in d
+        d.startswith("scion-sdk") and ">=0.16.0,<0.17" in d
         for d in project["dependencies"]
     )
 

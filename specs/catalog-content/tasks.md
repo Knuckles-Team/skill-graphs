@@ -32,3 +32,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. The task nu
 - [ ] T024 [US5] SG-CONTENT-R005 Release one version by one tag (rollup).
 - [ ] T025 [P] [US5] SG-CONTENT-R005.1 Keep the version equal across its files.
 - [ ] T026 [P] [US5] SG-CONTENT-R005.2 Publish only on a version tag.
+- [x] T029 [US1] SG-CONTENT-R006 Serve the scion-sdk 0.16 line: move the pin, relock, and bind the test.
