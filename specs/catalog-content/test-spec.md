@@ -60,6 +60,7 @@ Each cell names the row of this spec that covers the failure, or the reason none
 | `SG-CONTENT-R004.4` | SG-CONTENT-R004.4 (a loose file or an empty folder is skipped) | SG-CONTENT-R004.4 (a package without `skills/` returns an empty list) | n/a: the function reads a static folder and writes nothing | n/a: the function returns a list and writes nothing | n/a: a repeated call returns the same list | n/a: no network call and no wait | n/a: a file read inside the package, with no principal | SG-CONTENT-R001.4 (no graph remains outside `skills/`) |
 | `SG-CONTENT-R005.1` | SG-CONTENT-R005.1 (unequal versions fail the test) | SG-CONTENT-R005.1 (a missing version file fails the test) | n/a: one maintainer bumps one version in one commit | n/a: `bump2version` writes the files in one commit | n/a: the test is a pure read of three files | n/a: no network call and no wait | n/a: a file read with no principal | SG-CONTENT-R005.2 (only a tag publishes the bumped version) |
 | `SG-CONTENT-R005.2` | SG-CONTENT-R005.2 (a branch trigger fails the test) | SG-CONTENT-R005.1 (the tag must match the agreed version) | n/a: one tag starts one workflow run | n/a: the shared pipeline owns the publish steps | n/a: the package index refuses a second upload of one version | n/a: the shared pipeline owns the job time limits | n/a: the repository secret store holds the index token for the tag workflow only | SG-CONTENT-R005.1 (the tag names the version every file carries) |
+| `SG-CONTENT-R006` | n/a: the row reads a manifest and a lock, it takes no input | n/a: the dependency set is fixed by pyproject.toml | n/a: resolution is single-threaded at build time | n/a: the manifest and the lock resolve whole or not at all | n/a: reading them is a pure read | n/a: no I/O beyond the local files | n/a: the row holds no credential | `SG-CONTENT-R006` (the bound test fails when a pin leaves the 0.16 line or the lock resolves another line) |
 
 ## Negative and boundary cases
 
@@ -68,3 +69,7 @@ A nested reference file, a digest mismatch, a count mismatch, a stray graph, an 
 ## Quality and release proof
 
 Focused: `uv run --all-extras pytest tests -q -m "not slow"`. Package: `uv run --all-extras pytest tests/test_wheel_portability.py -q`. Gates: `pre-commit run --all-files`.
+
+## Row test entries
+
+- `SG-CONTENT-R006`: `tests/test_scion_0_16.py::test_the_scion_sdk_0_16_line_is_served` — parses pyproject.toml, asserts every scion-sdk requirement holds >=0.16.0,<0.17, reads uv.lock for a resolved 0.16.x scion-sdk, and imports the SDK RefusalError the served refusals ride on.
