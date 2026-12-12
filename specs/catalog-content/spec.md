@@ -7,6 +7,7 @@ Owner: skill-graphs. Cross-repo IDs: `SCION-CONNECTOR-CONTROL-R071.1`, `SCION-QU
 ## Delivery mapping
 
 Component: the `skill-graphs` package.
+Part: skillgraphs.content — Skill graphs
 
 Depends-on: `SCION-CONNECTOR-CONTROL-R071.1`, `US-SKILL-GRAPH-BUILDER-R001`, `MEDULLA-TYPED-PACKS-R700`, `MEDULLA-TYPED-PACKS-R105`.
 
