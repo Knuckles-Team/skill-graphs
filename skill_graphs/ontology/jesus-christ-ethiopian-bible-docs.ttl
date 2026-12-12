@@ -1,0 +1,25 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs> a owl:Ontology ; rdfs:label "jesus-christ-ethiopian-bible-docs" .
+
+<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#EthiopianCanonBook> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Ethiopian Canon Book" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#CanonTextProvenance> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Canon Text Provenance" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ChronologicalEvent> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Chronological Event" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ProphecyConnection> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Prophecy Connection" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#GenealogicalLineage> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Genealogical Lineage" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#BiblicalPlace> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Biblical Place" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ChristologicalTitle> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Christological Title" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#InterfaithReference> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Interfaith Reference" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#AncientWitnessTestimony> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Ancient Witness Testimony" .
+<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ScriptureTranslation> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
+    rdfs:label "Scripture Translation" .

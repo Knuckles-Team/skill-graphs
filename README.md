@@ -32,6 +32,7 @@ By default, all skill-graphs included in this package are **disabled**. You can 
 | `gcp-docs` | GCP Documentation | `GCP_DOCS_ENABLE=True` |
 | `go-docs` | Go Documentation | `GO_DOCS_ENABLE=True` |
 | `huggingface-docs` | Hugging Face Documentation | `HUGGINGFACE_DOCS_ENABLE=True` |
+| `jesus-christ-ethiopian-bible-docs` | Merged skill-graph of the historical-evidence archive for Jesus of Nazareth and the complete 88-book Ethiopian Orthodox canon in public-domain translations — research dossier, canon registry with exclusion ledger, Old Testament and Ethiopian additions, New Testament, 1 Clement (canon book 88), gospels, fathers, witnesses, archaeology, and nine mined knowledge graphs | `JESUS_CHRIST_ETHIOPIAN_BIBLE_DOCS_ENABLE=True` |
 | `langchain-docs` | LangChain Documentation | `LANGCHAIN_DOCS_ENABLE=True` |
 | `laravel-docs` | Laravel Documentation | `LARAVEL_DOCS_ENABLE=True` |
 | `material-ui-docs` | Material UI Documentation | `MATERIAL_UI_DOCS_ENABLE=True` |

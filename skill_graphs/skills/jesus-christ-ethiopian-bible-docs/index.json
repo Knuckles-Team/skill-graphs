@@ -1,0 +1,4565 @@
+{
+  "schema": "skill-graph-index/v1",
+  "name": "jesus-christ-ethiopian-bible-docs",
+  "skill_graph_version": "1.0.0",
+  "kg_ingested": false,
+  "kg_domain": "skillgraph:jesus-christ-ethiopian-bible-docs",
+  "concepts": [
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#EthiopianCanonBook",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#CanonTextProvenance",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ChronologicalEvent",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ProphecyConnection",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#GenealogicalLineage",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#BiblicalPlace",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ChristologicalTitle",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#InterfaithReference",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#AncientWitnessTestimony",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ScriptureTranslation"
+  ],
+  "source_url": "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ",
+  "file_count": 403,
+  "groups": {
+    "archaeology": 9,
+    "canon": 2,
+    "catalog": 1,
+    "citations": 238,
+    "dossier": 8,
+    "fathers": 14,
+    "gospels": 21,
+    "kg": 7,
+    "legal": 2,
+    "provenance": 1,
+    "references": 3,
+    "registry": 1,
+    "scripture": 87,
+    "upstream": 1,
+    "witnesses": 8
+  },
+  "sections": [
+    {
+      "path": "reference/archaeology--caiaphas-ossuary.md",
+      "title": "The Caiaphas ossuary",
+      "group": "archaeology",
+      "bytes": 2067,
+      "headings": [
+        "The Caiaphas ossuary"
+      ]
+    },
+    {
+      "path": "reference/archaeology--dead-sea-scrolls-isaiah.md",
+      "title": "The Great Isaiah Scroll (1QIsa\u1d43)",
+      "group": "archaeology",
+      "bytes": 2152,
+      "headings": [
+        "The Great Isaiah Scroll (1QIsa\u1d43)"
+      ]
+    },
+    {
+      "path": "reference/archaeology--dura-europos-christian-building.md",
+      "title": "The Christian building at Dura-Europos",
+      "group": "archaeology",
+      "bytes": 2192,
+      "headings": [
+        "The Christian building at Dura-Europos"
+      ]
+    },
+    {
+      "path": "reference/archaeology--frankfurt-silver-amulet.md",
+      "title": "The Frankfurt silver amulet (Nida)",
+      "group": "archaeology",
+      "bytes": 1903,
+      "headings": [
+        "The Frankfurt silver amulet (Nida)"
+      ]
+    },
+    {
+      "path": "reference/archaeology--james-ossuary.md",
+      "title": "The James ossuary (disputed)",
+      "group": "archaeology",
+      "bytes": 2309,
+      "headings": [
+        "The James ossuary (disputed)"
+      ]
+    },
+    {
+      "path": "reference/archaeology--megiddo-mosaic.md",
+      "title": "The Megiddo mosaic (the 'God Jesus Christ' inscription)",
+      "group": "archaeology",
+      "bytes": 2096,
+      "headings": [
+        "The Megiddo mosaic (the 'God Jesus Christ' inscription)"
+      ]
+    },
+    {
+      "path": "reference/archaeology--nazareth-inscription.md",
+      "title": "The Nazareth inscription (imperial edict on tomb violation)",
+      "group": "archaeology",
+      "bytes": 2574,
+      "headings": [
+        "The Nazareth inscription (imperial edict on tomb violation)"
+      ]
+    },
+    {
+      "path": "reference/archaeology--pilate-inscription.md",
+      "title": "The Pilate inscription (Caesarea Maritima)",
+      "group": "archaeology",
+      "bytes": 2238,
+      "headings": [
+        "The Pilate inscription (Caesarea Maritima)"
+      ]
+    },
+    {
+      "path": "reference/archaeology--shroud-of-turin-radiocarbon.md",
+      "title": "The Shroud of Turin: radiocarbon and later dating claims",
+      "group": "archaeology",
+      "bytes": 2753,
+      "headings": [
+        "The Shroud of Turin: radiocarbon and later dating claims"
+      ]
+    },
+    {
+      "path": "reference/canon--ethiopian-canonical-registry.md",
+      "title": "The Ethiopian Orthodox canon: 88-book registry",
+      "group": "canon",
+      "bytes": 13515,
+      "headings": [
+        "The Ethiopian Orthodox canon: 88-book registry"
+      ]
+    },
+    {
+      "path": "reference/canon--exclusion-ledger.md",
+      "title": "Exclusion ledger: canon books without a public-domain text",
+      "group": "canon",
+      "bytes": 2150,
+      "headings": [
+        "Exclusion ledger: canon books without a public-domain text"
+      ]
+    },
+    {
+      "path": "reference/catalog--master-catalog.md",
+      "title": "Catalog \u2014 Master Catalog",
+      "group": "catalog",
+      "bytes": 76745,
+      "headings": [
+        "Master catalog \u2014 every document and collection of the archive",
+        "Collections",
+        "Documents"
+      ]
+    },
+    {
+      "path": "reference/citations--A01.md",
+      "title": "A01 \u2014 NASSCAL, e-Clavis: Christian Apocrypha",
+      "group": "citations",
+      "bytes": 1382,
+      "headings": [
+        "A01 \u2014 NASSCAL, e-Clavis: Christian Apocrypha",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A02.md",
+      "title": "A02 \u2014 Anthony Le Donne, Remembering Jesus in Earliest Christianity, Cambridge History ",
+      "group": "citations",
+      "bytes": 1722,
+      "headings": [
+        "A02 \u2014 Anthony Le Donne, Remembering Jesus in Earliest Christianity, Cambridge History of Ancient Christianity (2023)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A03.md",
+      "title": "A03 \u2014 Justin J. Meggitt, 'More Ingenious than Learned'? Examining the Quest for the No",
+      "group": "citations",
+      "bytes": 1519,
+      "headings": [
+        "A03 \u2014 Justin J. Meggitt, 'More Ingenious than Learned'? Examining the Quest for the Non-Historical Jesus, New Testament Studies 65 (2019)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A04.md",
+      "title": "A04 \u2014 Plato, Republic 2.361e-362a, Paul Shorey translation and Greek text, Perseus",
+      "group": "citations",
+      "bytes": 1522,
+      "headings": [
+        "A04 \u2014 Plato, Republic 2.361e-362a, Paul Shorey translation and Greek text, Perseus",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A05.md",
+      "title": "A05 \u2014 English Heritage, Mithras and Eastern Religion on Hadrian's Wall Material eviden",
+      "group": "citations",
+      "bytes": 1504,
+      "headings": [
+        "A05 \u2014 English Heritage, Mithras and Eastern Religion on Hadrian's Wall Material evidence and iconography of Roman Mithras; rock birth and mystery-cult context.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A06.md",
+      "title": "A06 \u2014 Metropolitan Museum of Art, Divine Egypt: Inside the Exhibition",
+      "group": "citations",
+      "bytes": 1407,
+      "headings": [
+        "A06 \u2014 Metropolitan Museum of Art, Divine Egypt: Inside the Exhibition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A07.md",
+      "title": "A07 \u2014 British Museum, anatomical votive relief dedicated to Asclepius and Hygieia, 186",
+      "group": "citations",
+      "bytes": 1358,
+      "headings": [
+        "A07 \u2014 British Museum, anatomical votive relief dedicated to Asclepius and Hygieia, 1867,0508.117",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A08.md",
+      "title": "A08 \u2014 Euripides, Bacchae, opening speech, Perseus digital edition Dionysus, Semele, di",
+      "group": "citations",
+      "bytes": 1381,
+      "headings": [
+        "A08 \u2014 Euripides, Bacchae, opening speech, Perseus digital edition Dionysus, Semele, divine sonship, and manifestation among mortals.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A09.md",
+      "title": "A09 \u2014 Roman Provincial Coinage Online, RPC I 93, Augustus divi filius Actual coin evid",
+      "group": "citations",
+      "bytes": 1218,
+      "headings": [
+        "A09 \u2014 Roman Provincial Coinage Online, RPC I 93, Augustus divi filius Actual coin evidence for Augustus's divine-son titulature.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A10.md",
+      "title": "A10 \u2014 Philostratus, Life of Apollonius, source introduction and translation, Livius Th",
+      "group": "citations",
+      "bytes": 1342,
+      "headings": [
+        "A10 \u2014 Philostratus, Life of Apollonius, source introduction and translation, Livius Third-century biography of a first-century teacher and wonder-worker.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A11.md",
+      "title": "A11 \u2014 C. D. Elledge, Resurrection in Early Judaism; Shaul Shaked, Eschatology in Zoroa",
+      "group": "citations",
+      "bytes": 1448,
+      "headings": [
+        "A11 \u2014 C. D. Elledge, Resurrection in Early Judaism; Shaul Shaked, Eschatology in Zoroastrianism",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A12.md",
+      "title": "A12 \u2014 Israel Museum, Digital Dead Sea Scrolls: Great Isaiah Scroll; Israel Antiquities",
+      "group": "citations",
+      "bytes": 1378,
+      "headings": [
+        "A12 \u2014 Israel Museum, Digital Dead Sea Scrolls: Great Isaiah Scroll; Israel Antiquities Authority digital collection",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A13.md",
+      "title": "A13 \u2014 N. T. Wright, Early Traditions and the Origins of Christianity, Sewanee Theologi",
+      "group": "citations",
+      "bytes": 1479,
+      "headings": [
+        "A13 \u2014 N. T. Wright, Early Traditions and the Origins of Christianity, Sewanee Theological Review 41.2 (1998)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A14.md",
+      "title": "A14 \u2014 N. T. Wright, Resurrecting Old Arguments: Responding to Four Essays, Journal for",
+      "group": "citations",
+      "bytes": 1506,
+      "headings": [
+        "A14 \u2014 N. T. Wright, Resurrecting Old Arguments: Responding to Four Essays, Journal for the Study of the Historical Jesus 3.2 (2005)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A15.md",
+      "title": "A15 \u2014 Dale C. Allison Jr., The Resurrection of Jesus: Apologetics, Polemics, History (",
+      "group": "citations",
+      "bytes": 1498,
+      "headings": [
+        "A15 \u2014 Dale C. Allison Jr., The Resurrection of Jesus: Apologetics, Polemics, History (2021), publisher description and contents",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A16.md",
+      "title": "A16 \u2014 Israel Museum, Latin dedicatory inscription mentioning Pontius Pilate, Google Ar",
+      "group": "citations",
+      "bytes": 1705,
+      "headings": [
+        "A16 \u2014 Israel Museum, Latin dedicatory inscription mentioning Pontius Pilate, Google Arts & Culture collection record",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A17.md",
+      "title": "A17 \u2014 Israel Museum, Ossuary of Caiaphas - The High Priest (18-36 CE)",
+      "group": "citations",
+      "bytes": 1423,
+      "headings": [
+        "A17 \u2014 Israel Museum, Ossuary of Caiaphas - The High Priest (18-36 CE)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A18.md",
+      "title": "A18 \u2014 Vassilios Tzaferis, A Tomb in Jerusalem Reveals the History of Crucifixion and R",
+      "group": "citations",
+      "bytes": 1653,
+      "headings": [
+        "A18 \u2014 Vassilios Tzaferis, A Tomb in Jerusalem Reveals the History of Crucifixion and Roman Crucifixion Methods, Biblical Archaeology Society",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A19.md",
+      "title": "A19 \u2014 Marcela Zapata-Meza et al., The Magdala Archaeological Project (2010-2012): A Pr",
+      "group": "citations",
+      "bytes": 1430,
+      "headings": [
+        "A19 \u2014 Marcela Zapata-Meza et al., The Magdala Archaeological Project (2010-2012): A Preliminary Report, Atiqot 90, Israel Antiquities Authority",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A20.md",
+      "title": "A20 \u2014 The Pools of Siloam: Biblical and Post-Biblical Traces, Tyndale Bulletin 70.1 (2",
+      "group": "citations",
+      "bytes": 1513,
+      "headings": [
+        "A20 \u2014 The Pools of Siloam: Biblical and Post-Biblical Traces, Tyndale Bulletin 70.1 (2019), pp. 41-54",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A21.md",
+      "title": "A21 \u2014 Bible Odyssey, Nazareth, Society of Biblical Literature Archaeological and liter",
+      "group": "citations",
+      "bytes": 1295,
+      "headings": [
+        "A21 \u2014 Bible Odyssey, Nazareth, Society of Biblical Literature Archaeological and literary evidence for Jesus's Galilean hometown; retrieved index description with full-page",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A22.md",
+      "title": "A22 \u2014 Francesca Romana Stasolla, ed., Hagia Polis Project: Excavations at the Holy Sep",
+      "group": "citations",
+      "bytes": 1714,
+      "headings": [
+        "A22 \u2014 Francesca Romana Stasolla, ed., Hagia Polis Project: Excavations at the Holy Sepulchre in Jerusalem, Vol. 1, Project and Methodology (2026), Studium Biblicum Franciscanum",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A23.md",
+      "title": "A23 \u2014 Sapienza University of Rome, results and progress of Holy Sepulchre research, Se",
+      "group": "citations",
+      "bytes": 1672,
+      "headings": [
+        "A23 \u2014 Sapienza University of Rome, results and progress of Holy Sepulchre research, September 2026",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A24.md",
+      "title": "A24 \u2014 P. E. Damon et al., Radiocarbon dating of the Shroud of Turin, Nature 337 (1989)",
+      "group": "citations",
+      "bytes": 1366,
+      "headings": [
+        "A24 \u2014 P. E. Damon et al., Radiocarbon dating of the Shroud of Turin, Nature 337 (1989), pp. 611-615",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A25.md",
+      "title": "A25 \u2014 Rachel Freer-Waters and A. J. Timothy Jull, Analysis of textile fragments from t",
+      "group": "citations",
+      "bytes": 1629,
+      "headings": [
+        "A25 \u2014 Rachel Freer-Waters and A. J. Timothy Jull, Analysis of textile fragments from the 1988 radiocarbon samples of the Turin Shroud, npj Heritage Science 14, 263 (18 April 2026)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A26.md",
+      "title": "A26 \u2014 Liberato De Caro et al., X-ray Dating of a Turin Shroud's Linen Sample, Heritage",
+      "group": "citations",
+      "bytes": 1304,
+      "headings": [
+        "A26 \u2014 Liberato De Caro et al., X-ray Dating of a Turin Shroud's Linen Sample, Heritage 5 (2022), pp. 860-870",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A27.md",
+      "title": "A27 \u2014 Inscriptions of Israel/Palestine, A Controversial Inscription in the News James ",
+      "group": "citations",
+      "bytes": 1303,
+      "headings": [
+        "A27 \u2014 Inscriptions of Israel/Palestine, A Controversial Inscription in the News James ossuary inscription, authenticity dispute and evidentiary distinctions.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A28.md",
+      "title": "A28 \u2014 Ian Phillip Brown, Gospel of Jesus' Wife, NASSCAL e-Clavis",
+      "group": "citations",
+      "bytes": 1443,
+      "headings": [
+        "A28 \u2014 Ian Phillip Brown, Gospel of Jesus' Wife, NASSCAL e-Clavis",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A29.md",
+      "title": "A29 \u2014 Yale University Art Gallery, Dura-Europos: Christian Building Third-century bapt",
+      "group": "citations",
+      "bytes": 1290,
+      "headings": [
+        "A29 \u2014 Yale University Art Gallery, Dura-Europos: Christian Building Third-century baptistery and Christian paintings; archaeological context.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A30.md",
+      "title": "A30 \u2014 Museum of the Bible and Israel Antiquities Authority, The Megiddo Mosaic: Founda",
+      "group": "citations",
+      "bytes": 1379,
+      "headings": [
+        "A30 \u2014 Museum of the Bible and Israel Antiquities Authority, The Megiddo Mosaic: Foundations of Faith",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A31.md",
+      "title": "A31 \u2014 Archaeological Museum Frankfurt, Frankfurt Silver Inscription Museum's 230-260 C",
+      "group": "citations",
+      "bytes": 1484,
+      "headings": [
+        "A31 \u2014 Archaeological Museum Frankfurt, Frankfurt Silver Inscription Museum's 230-260 CE grave dating and 2024 public presentation; some earlier institutional releases give",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A32.md",
+      "title": "A32 \u2014 Dicastery for the Doctrine of the Faith, Norms for Proceeding in the Discernment",
+      "group": "citations",
+      "bytes": 1589,
+      "headings": [
+        "A32 \u2014 Dicastery for the Doctrine of the Faith, Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena (17 May 2024)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A33.md",
+      "title": "A33 \u2014 Norfolk Record Office, Julian of Norwich 1373 visions and Revelations of Divine ",
+      "group": "citations",
+      "bytes": 1229,
+      "headings": [
+        "A33 \u2014 Norfolk Record Office, Julian of Norwich 1373 visions and Revelations of Divine Love.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A34.md",
+      "title": "A34 \u2014 Pope Francis, Dilexit nos (24 October 2024), especially section 119 Sacred Heart",
+      "group": "citations",
+      "bytes": 1431,
+      "headings": [
+        "A34 \u2014 Pope Francis, Dilexit nos (24 October 2024), especially section 119 Sacred Heart devotion and Margaret Mary Alacoque's reported 1673-1675 visions.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A35.md",
+      "title": "A35 \u2014 Vatican Radio, Spotlight on the devotion to Divine Mercy (1 April 2016) Faustina",
+      "group": "citations",
+      "bytes": 1448,
+      "headings": [
+        "A35 \u2014 Vatican Radio, Spotlight on the devotion to Divine Mercy (1 April 2016) Faustina's reported 22 February 1931 encounter and diary tradition.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A36.md",
+      "title": "A36 \u2014 Church of Jesus Christ of Latter-day Saints, Third Nephi overview Primary denomi",
+      "group": "citations",
+      "bytes": 1448,
+      "headings": [
+        "A36 \u2014 Church of Jesus Christ of Latter-day Saints, Third Nephi overview Primary denominational description of Jesus's claimed visit to the Americas.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A37.md",
+      "title": "A37 \u2014 Church History Library, Book of Mormon First Edition (1830) March 1830 publicati",
+      "group": "citations",
+      "bytes": 1420,
+      "headings": [
+        "A37 \u2014 Church History Library, Book of Mormon First Edition (1830) March 1830 publication; separates attested publication from claimed ancient setting.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A38.md",
+      "title": "A38 \u2014 Jehovah's Witnesses, Identifying True Worshipers in the Time of the End Primary ",
+      "group": "citations",
+      "bytes": 1250,
+      "headings": [
+        "A38 \u2014 Jehovah's Witnesses, Identifying True Worshipers in the Time of the End Primary statement of interpretation linking Jesus/Michael and heavenly kingship to 1914.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A39.md",
+      "title": "A39 \u2014 Baha'i International Community, Manifestations of God Primary account of Jesus w",
+      "group": "citations",
+      "bytes": 1319,
+      "headings": [
+        "A39 \u2014 Baha'i International Community, Manifestations of God Primary account of Jesus within progressive revelation.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A40.md",
+      "title": "A40 \u2014 Church of Christ, Scientist, Frequently Asked Questions; Beliefs and Teachings C",
+      "group": "citations",
+      "bytes": 1367,
+      "headings": [
+        "A40 \u2014 Church of Christ, Scientist, Frequently Asked Questions; Beliefs and Teachings Christian Science's self-description, origins, and relation to Jesus and healing.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A41.md",
+      "title": "A41 \u2014 Emanuel Swedenborg, True Christian Religion, section 115, Ager translation Prima",
+      "group": "citations",
+      "bytes": 1294,
+      "headings": [
+        "A41 \u2014 Emanuel Swedenborg, True Christian Religion, section 115, Ager translation Primary claim about 1757, spiritual judgment, redemption and second coming.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A42.md",
+      "title": "A42 \u2014 Second Vatican Council, Nostra aetate (28 October 1965), section 4 Rejects colle",
+      "group": "citations",
+      "bytes": 1503,
+      "headings": [
+        "A42 \u2014 Second Vatican Council, Nostra aetate (28 October 1965), section 4 Rejects collective guilt for the passion and condemns antisemitism.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A43.md",
+      "title": "A43 \u2014 Pew Research Center, Christian population change, published 9 June 2025 Estimate",
+      "group": "citations",
+      "bytes": 1371,
+      "headings": [
+        "A43 \u2014 Pew Research Center, Christian population change, published 9 June 2025 Estimate of approximately 2.3 billion Christians in 2020, not a 2026 population estimate.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A44.md",
+      "title": "A44 \u2014 Mladen Popovic et al., Dating ancient manuscripts using radiocarbon and AI-based",
+      "group": "citations",
+      "bytes": 1517,
+      "headings": [
+        "A44 \u2014 Mladen Popovic et al., Dating ancient manuscripts using radiocarbon and AI-based writing style analysis, PLOS One 20(6), e0323185 (4 June 2025)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A45.md",
+      "title": "A45 \u2014 Albert Schweitzer, The Quest of the Historical Jesus (1906; English translation ",
+      "group": "citations",
+      "bytes": 1361,
+      "headings": [
+        "A45 \u2014 Albert Schweitzer, The Quest of the Historical Jesus (1906; English translation 1910), Project Gutenberg edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A46.md",
+      "title": "A46 \u2014 Peggy McCracken, Barlaam and Josaphat: A Christian Tale of the Buddha, Universit",
+      "group": "citations",
+      "bytes": 1534,
+      "headings": [
+        "A46 \u2014 Peggy McCracken, Barlaam and Josaphat: A Christian Tale of the Buddha, University of Michigan",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A47.md",
+      "title": "A47 \u2014 Cesar Barta and Elisa Maria Ruiz-Navas, Bleaching of historical old linen fabric",
+      "group": "citations",
+      "bytes": 1467,
+      "headings": [
+        "A47 \u2014 Cesar Barta and Elisa Maria Ruiz-Navas, Bleaching of historical old linen fabrics: the case of the Shroud of Turin, npj Heritage Science (24 September 2026)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A48.md",
+      "title": "A48 \u2014 Adela Yarbro Collins, The Historical Jesus: Then and Now, Yale Reflections Devel",
+      "group": "citations",
+      "bytes": 1431,
+      "headings": [
+        "A48 \u2014 Adela Yarbro Collins, The Historical Jesus: Then and Now, Yale Reflections Development of historical-Jesus research; primary scholarly overview.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A49.md",
+      "title": "A49 \u2014 Markus Bockmuehl, Introduction to The New Cambridge Companion to Jesus, Cambridg",
+      "group": "citations",
+      "bytes": 1488,
+      "headings": [
+        "A49 \u2014 Markus Bockmuehl, Introduction to The New Cambridge Companion to Jesus, Cambridge University Press, excerpt",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A50.md",
+      "title": "A50 \u2014 Richard Bauckham, Jesus and the Eyewitnesses, second edition (2017), Eerdmans pu",
+      "group": "citations",
+      "bytes": 1443,
+      "headings": [
+        "A50 \u2014 Richard Bauckham, Jesus and the Eyewitnesses, second edition (2017), Eerdmans publisher record",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A51.md",
+      "title": "A51 \u2014 E. P. Sanders, Jesus and Judaism (Fortress Press, 1985), bibliographic record an",
+      "group": "citations",
+      "bytes": 1387,
+      "headings": [
+        "A51 \u2014 E. P. Sanders, Jesus and Judaism (Fortress Press, 1985), bibliographic record and description",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A52.md",
+      "title": "A52 \u2014 Westar Institute, The Jesus Seminar 1985 foundation and stated aims; judgments r",
+      "group": "citations",
+      "bytes": 1260,
+      "headings": [
+        "A52 \u2014 Westar Institute, The Jesus Seminar 1985 foundation and stated aims; judgments reflect the participating project.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A53.md",
+      "title": "A53 \u2014 Yigal Allon Centre, The Ancient Boat 1986 discovery and material context of Gali",
+      "group": "citations",
+      "bytes": 1232,
+      "headings": [
+        "A53 \u2014 Yigal Allon Centre, The Ancient Boat 1986 discovery and material context of Galilee boat.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A54.md",
+      "title": "A54 \u2014 Andrey Feuerverger discussion and competing Talpiot assessments, Bible and Inter",
+      "group": "citations",
+      "bytes": 1364,
+      "headings": [
+        "A54 \u2014 Andrey Feuerverger discussion and competing Talpiot assessments, Bible and Interpretation",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A55.md",
+      "title": "A55 \u2014 Kyle Harper et al., Establishing the provenance of the Nazareth Inscription: Usi",
+      "group": "citations",
+      "bytes": 1664,
+      "headings": [
+        "A55 \u2014 Kyle Harper et al., Establishing the provenance of the Nazareth Inscription: Using stable isotopes to resolve a historic controversy and trace ancient marble production, Journal",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A56.md",
+      "title": "A56 \u2014 Shaker Heritage Society, History of the Shakers Ann Lee, origins, and Second App",
+      "group": "citations",
+      "bytes": 1221,
+      "headings": [
+        "A56 \u2014 Shaker Heritage Society, History of the Shakers Ann Lee, origins, and Second Appearing context.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A57.md",
+      "title": "A57 \u2014 Seventh-day Adventist Church, Our History; Encyclopedia of Seventh-day Adventist",
+      "group": "citations",
+      "bytes": 1336,
+      "headings": [
+        "A57 \u2014 Seventh-day Adventist Church, Our History; Encyclopedia of Seventh-day Adventists, Millerite Movement",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A58.md",
+      "title": "A58 \u2014 Ecclesia Gnostica, Introduction to the Ecclesia Gnostica",
+      "group": "citations",
+      "bytes": 1309,
+      "headings": [
+        "A58 \u2014 Ecclesia Gnostica, Introduction to the Ecclesia Gnostica",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A59.md",
+      "title": "A59 \u2014 NASSCAL, Modern Apocrypha: Life of Issa discussion Notovitch's 1894 publication ",
+      "group": "citations",
+      "bytes": 1243,
+      "headings": [
+        "A59 \u2014 NASSCAL, Modern Apocrypha: Life of Issa discussion Notovitch's 1894 publication and modern apocryphal category.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--A60.md",
+      "title": "A60 \u2014 Encyclopedia of Religion and Social Science, Unification Church, Hartford Instit",
+      "group": "citations",
+      "bytes": 1327,
+      "headings": [
+        "A60 \u2014 Encyclopedia of Religion and Social Science, Unification Church, Hartford Institute Modern messianic interpretation, Divine Principle, and movement history.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L01.md",
+      "title": "L01 \u2014 Can You Explain the Problem with the Census in the Gospel of Luke? Robert R. Car",
+      "group": "citations",
+      "bytes": 1476,
+      "headings": [
+        "L01 \u2014 Can You Explain the Problem with the Census in the Gospel of Luke? Robert R. Cargill, University of Iowa",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L02.md",
+      "title": "L02 \u2014 The Birth of Jesus: Conclusion Boston College, STM Online: Crossroads",
+      "group": "citations",
+      "bytes": 1574,
+      "headings": [
+        "L02 \u2014 The Birth of Jesus: Conclusion Boston College, STM Online: Crossroads",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L03.md",
+      "title": "L03 \u2014 Luke 3, text and historical notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1350,
+      "headings": [
+        "L03 \u2014 Luke 3, text and historical notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L04.md",
+      "title": "L04 \u2014 Mark 14, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1277,
+      "headings": [
+        "L04 \u2014 Mark 14, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L05.md",
+      "title": "L05 \u2014 John 18, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1293,
+      "headings": [
+        "L05 \u2014 John 18, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L06.md",
+      "title": "L06 \u2014 John 19, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1259,
+      "headings": [
+        "L06 \u2014 John 19, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L07.md",
+      "title": "L07 \u2014 What language did Jesus speak? Dineke Houtman, Protestant Theological University",
+      "group": "citations",
+      "bytes": 1427,
+      "headings": [
+        "L07 \u2014 What language did Jesus speak? Dineke Houtman, Protestant Theological University",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L08.md",
+      "title": "L08 \u2014 John 1, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1256,
+      "headings": [
+        "L08 \u2014 John 1, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L09.md",
+      "title": "L09 \u2014 Matthew 1, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1273,
+      "headings": [
+        "L09 \u2014 Matthew 1, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L10.md",
+      "title": "L10 \u2014 Luke 1, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1228,
+      "headings": [
+        "L10 \u2014 Luke 1, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L11.md",
+      "title": "L11 \u2014 Luke 2, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1250,
+      "headings": [
+        "L11 \u2014 Luke 2, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L12.md",
+      "title": "L12 \u2014 John 7:51-53, note on John 7:53-8:11 New American Bible Revised Edition, hosted ",
+      "group": "citations",
+      "bytes": 1471,
+      "headings": [
+        "L12 \u2014 John 7:51-53, note on John 7:53-8:11 New American Bible Revised Edition, hosted by Bible Gateway",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L13.md",
+      "title": "L13 \u2014 Matthew 27, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1332,
+      "headings": [
+        "L13 \u2014 Matthew 27, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L14.md",
+      "title": "L14 \u2014 Matthew 28, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1288,
+      "headings": [
+        "L14 \u2014 Matthew 28, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L15.md",
+      "title": "L15 \u2014 Mark 16, text and textual notes New American Bible Revised Edition, hosted by Bi",
+      "group": "citations",
+      "bytes": 1453,
+      "headings": [
+        "L15 \u2014 Mark 16, text and textual notes New American Bible Revised Edition, hosted by Bible Gateway",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L16.md",
+      "title": "L16 \u2014 Luke 24, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1231,
+      "headings": [
+        "L16 \u2014 Luke 24, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L17.md",
+      "title": "L17 \u2014 1 Corinthians 15, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1421,
+      "headings": [
+        "L17 \u2014 1 Corinthians 15, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L18.md",
+      "title": "L18 \u2014 Acts 1 King James Version, hosted by Bible Gateway",
+      "group": "citations",
+      "bytes": 1303,
+      "headings": [
+        "L18 \u2014 Acts 1 King James Version, hosted by Bible Gateway",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L19.md",
+      "title": "L19 \u2014 Galatians 1 King James Version, hosted by Bible Gateway",
+      "group": "citations",
+      "bytes": 1316,
+      "headings": [
+        "L19 \u2014 Galatians 1 King James Version, hosted by Bible Gateway",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L20.md",
+      "title": "L20 \u2014 Lecture 13: The Historical Jesus Dale B. Martin, Open Yale Courses",
+      "group": "citations",
+      "bytes": 1530,
+      "headings": [
+        "L20 \u2014 Lecture 13: The Historical Jesus Dale B. Martin, Open Yale Courses",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L21.md",
+      "title": "L21 \u2014 John 20 King James Version, hosted by Bible Gateway",
+      "group": "citations",
+      "bytes": 1306,
+      "headings": [
+        "L21 \u2014 John 20 King James Version, hosted by Bible Gateway",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L22.md",
+      "title": "L22 \u2014 John 21 King James Version, hosted by Bible Gateway",
+      "group": "citations",
+      "bytes": 1344,
+      "headings": [
+        "L22 \u2014 John 21 King James Version, hosted by Bible Gateway",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L23.md",
+      "title": "L23 \u2014 Luke 22, note on 22:43-44 USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1205,
+      "headings": [
+        "L23 \u2014 Luke 22, note on 22:43-44 USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L24.md",
+      "title": "L24 \u2014 Mark 15, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1233,
+      "headings": [
+        "L24 \u2014 Mark 15, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L25.md",
+      "title": "L25 \u2014 Matthew 2 King James Version, hosted by Bible Gateway",
+      "group": "citations",
+      "bytes": 1330,
+      "headings": [
+        "L25 \u2014 Matthew 2 King James Version, hosted by Bible Gateway",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--L26.md",
+      "title": "L26 \u2014 Appendix B: The Chronology of Jesus's Final Week Eric D. Huntsman and Trevan G. ",
+      "group": "citations",
+      "bytes": 1620,
+      "headings": [
+        "L26 \u2014 Appendix B: The Chronology of Jesus's Final Week Eric D. Huntsman and Trevan G. Hatch, BYU Religious Studies Center",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P01.md",
+      "title": "P01 \u2014 Genesis 3, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1278,
+      "headings": [
+        "P01 \u2014 Genesis 3, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P02.md",
+      "title": "P02 \u2014 Galatians 3, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1296,
+      "headings": [
+        "P02 \u2014 Galatians 3, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P03.md",
+      "title": "P03 \u2014 Isaiah 11, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1234,
+      "headings": [
+        "P03 \u2014 Isaiah 11, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P04.md",
+      "title": "P04 \u2014 Hebrews 1, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1290,
+      "headings": [
+        "P04 \u2014 Hebrews 1, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P05.md",
+      "title": "P05 \u2014 Isaiah 7, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1341,
+      "headings": [
+        "P05 \u2014 Isaiah 7, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P06.md",
+      "title": "P06 \u2014 Matthew 1, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1210,
+      "headings": [
+        "P06 \u2014 Matthew 1, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P07.md",
+      "title": "P07 \u2014 Micah 5, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1334,
+      "headings": [
+        "P07 \u2014 Micah 5, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P08.md",
+      "title": "P08 \u2014 Infancy Narrative Commentaries Boston College, Clough School of Theology and Min",
+      "group": "citations",
+      "bytes": 1640,
+      "headings": [
+        "P08 \u2014 Infancy Narrative Commentaries Boston College, Clough School of Theology and Ministry",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P09.md",
+      "title": "P09 \u2014 Malachi 3, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1340,
+      "headings": [
+        "P09 \u2014 Malachi 3, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P10.md",
+      "title": "P10 \u2014 Luke 4, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1223,
+      "headings": [
+        "P10 \u2014 Luke 4, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P11.md",
+      "title": "P11 \u2014 Isaiah 61, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1234,
+      "headings": [
+        "P11 \u2014 Isaiah 61, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P12.md",
+      "title": "P12 \u2014 Agents of Resurrection in 4Q521, the Sayings Source Q and 4QPseudo-Ezekiel Benja",
+      "group": "citations",
+      "bytes": 1532,
+      "headings": [
+        "P12 \u2014 Agents of Resurrection in 4Q521, the Sayings Source Q and 4QPseudo-Ezekiel Benjamin Wold, Trinity College Dublin; Durham seminar paper, November 11, 2010",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P13.md",
+      "title": "P13 \u2014 Matthew 12, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1275,
+      "headings": [
+        "P13 \u2014 Matthew 12, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P14.md",
+      "title": "P14 \u2014 Isaiah 49, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1258,
+      "headings": [
+        "P14 \u2014 Isaiah 49, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P15.md",
+      "title": "P15 \u2014 Matthew 13, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1255,
+      "headings": [
+        "P15 \u2014 Matthew 13, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P16.md",
+      "title": "P16 \u2014 John 7, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1247,
+      "headings": [
+        "P16 \u2014 John 7, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P17.md",
+      "title": "P17 \u2014 Matthew 21, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1291,
+      "headings": [
+        "P17 \u2014 Matthew 21, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P18.md",
+      "title": "P18 \u2014 Matthew 27, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1285,
+      "headings": [
+        "P18 \u2014 Matthew 27, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P19.md",
+      "title": "P19 \u2014 Wisdom 2, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1283,
+      "headings": [
+        "P19 \u2014 Wisdom 2, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P20.md",
+      "title": "P20 \u2014 My God, My God, Why Have You Forsaken Me? Jesus or Esther? TheTorah.com, Jewish ",
+      "group": "citations",
+      "bytes": 1453,
+      "headings": [
+        "P20 \u2014 My God, My God, Why Have You Forsaken Me? Jesus or Esther? TheTorah.com, Jewish scholarly article",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P21.md",
+      "title": "P21 \u2014 Piercing the Ambiguities of Psalm 22:16 and the Messiah's Mission Conrad R. Gren",
+      "group": "citations",
+      "bytes": 1745,
+      "headings": [
+        "P21 \u2014 Piercing the Ambiguities of Psalm 22:16 and the Messiah's Mission Conrad R. Gren, Journal of the Evangelical Theological Society 48/2 (2005), 283-299",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P22.md",
+      "title": "P22 \u2014 John 19, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1240,
+      "headings": [
+        "P22 \u2014 John 19, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P23.md",
+      "title": "P23 \u2014 Zechariah 12, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1259,
+      "headings": [
+        "P23 \u2014 Zechariah 12, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P24.md",
+      "title": "P24 \u2014 Isaiah 53, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1312,
+      "headings": [
+        "P24 \u2014 Isaiah 53, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P25.md",
+      "title": "P25 \u2014 1 Peter 2, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1255,
+      "headings": [
+        "P25 \u2014 1 Peter 2, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P26.md",
+      "title": "P26 \u2014 Daniel 9, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1275,
+      "headings": [
+        "P26 \u2014 Daniel 9, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P27.md",
+      "title": "P27 \u2014 Hebrews 8, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1212,
+      "headings": [
+        "P27 \u2014 Hebrews 8, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P28.md",
+      "title": "P28 \u2014 Hebrews 10, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1267,
+      "headings": [
+        "P28 \u2014 Hebrews 10, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P29.md",
+      "title": "P29 \u2014 Hosea 6, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1248,
+      "headings": [
+        "P29 \u2014 Hosea 6, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P30.md",
+      "title": "P30 \u2014 1 Corinthians 15, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1358,
+      "headings": [
+        "P30 \u2014 1 Corinthians 15, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P31.md",
+      "title": "P31 \u2014 Acts, Chapter 13 Orthodox Church in America",
+      "group": "citations",
+      "bytes": 1207,
+      "headings": [
+        "P31 \u2014 Acts, Chapter 13 Orthodox Church in America",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P32.md",
+      "title": "P32 \u2014 Psalm 110, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1227,
+      "headings": [
+        "P32 \u2014 Psalm 110, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P33.md",
+      "title": "P33 \u2014 Daniel 7, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1253,
+      "headings": [
+        "P33 \u2014 Daniel 7, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P34.md",
+      "title": "P34 \u2014 Hebrews 7, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1244,
+      "headings": [
+        "P34 \u2014 Hebrews 7, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P35.md",
+      "title": "P35 \u2014 Ephesians 4, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1234,
+      "headings": [
+        "P35 \u2014 Ephesians 4, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P36.md",
+      "title": "P36 \u2014 Acts 15, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1244,
+      "headings": [
+        "P36 \u2014 Acts 15, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P37.md",
+      "title": "P37 \u2014 Sanhedrin 98b:14 Babylonian Talmud, Sefaria edition",
+      "group": "citations",
+      "bytes": 1335,
+      "headings": [
+        "P37 \u2014 Sanhedrin 98b:14 Babylonian Talmud, Sefaria edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P38.md",
+      "title": "P38 \u2014 Contra Celsum, Book I, chapter 55 Origen; English translation hosted by New Adve",
+      "group": "citations",
+      "bytes": 1324,
+      "headings": [
+        "P38 \u2014 Contra Celsum, Book I, chapter 55 Origen; English translation hosted by New Advent",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P39.md",
+      "title": "P39 \u2014 Mark 13, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1268,
+      "headings": [
+        "P39 \u2014 Mark 13, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P40.md",
+      "title": "P40 \u2014 Mishneh Torah, Kings and Wars, chapter 11 Maimonides, Sefaria edition",
+      "group": "citations",
+      "bytes": 1413,
+      "headings": [
+        "P40 \u2014 Mishneh Torah, Kings and Wars, chapter 11 Maimonides, Sefaria edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P41.md",
+      "title": "P41 \u2014 The Great Isaiah Scroll Israel Museum, Digital Dead Sea Scrolls",
+      "group": "citations",
+      "bytes": 1511,
+      "headings": [
+        "P41 \u2014 The Great Isaiah Scroll Israel Museum, Digital Dead Sea Scrolls",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P42.md",
+      "title": "P42 \u2014 Hosea 11, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1247,
+      "headings": [
+        "P42 \u2014 Hosea 11, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P43.md",
+      "title": "P43 \u2014 Mark 15, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1252,
+      "headings": [
+        "P43 \u2014 Mark 15, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--P44.md",
+      "title": "P44 \u2014 Psalm 22, text and notes USCCB, New American Bible Revised Edition",
+      "group": "citations",
+      "bytes": 1364,
+      "headings": [
+        "P44 \u2014 Psalm 22, text and notes USCCB, New American Bible Revised Edition",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R01.md",
+      "title": "R01 \u2014 Bruce W. Longenecker, \u201cWhat Do We Find in Paul\u2019s Letters?\u201d in The New Cambridge ",
+      "group": "citations",
+      "bytes": 1740,
+      "headings": [
+        "R01 \u2014 Bruce W. Longenecker, \u201cWhat Do We Find in Paul\u2019s Letters?\u201d in The New Cambridge Companion to St. Paul (2020)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R02.md",
+      "title": "R02 \u2014 Margaret M. Mitchell, \u201cThe Life and Letters of Paul,\u201d The Cambridge Companion to",
+      "group": "citations",
+      "bytes": 1702,
+      "headings": [
+        "R02 \u2014 Margaret M. Mitchell, \u201cThe Life and Letters of Paul,\u201d The Cambridge Companion to the New Testament (2021), 73-92",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R03.md",
+      "title": "R03 \u2014 Bible Odyssey / Society of Biblical Literature, \u201cAuthorship\u201d",
+      "group": "citations",
+      "bytes": 1413,
+      "headings": [
+        "R03 \u2014 Bible Odyssey / Society of Biblical Literature, \u201cAuthorship\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R04.md",
+      "title": "R04 \u2014 Bible Odyssey / Society of Biblical Literature, \u201cGospel Dates\u201d Common approximat",
+      "group": "citations",
+      "bytes": 1385,
+      "headings": [
+        "R04 \u2014 Bible Odyssey / Society of Biblical Literature, \u201cGospel Dates\u201d Common approximate Gospel chronology; Mark around the Jewish war, Matthew and Luke later.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R05.md",
+      "title": "R05 \u2014 Bible Odyssey / Society of Biblical Literature, \u201cDid the Authors of the Canonica",
+      "group": "citations",
+      "bytes": 1578,
+      "headings": [
+        "R05 \u2014 Bible Odyssey / Society of Biblical Literature, \u201cDid the Authors of the Canonical Gospels Know Each Other?\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R06.md",
+      "title": "R06 \u2014 Dale B. Martin, Open Yale Courses, Introduction to the New Testament, Lecture 11",
+      "group": "citations",
+      "bytes": 1362,
+      "headings": [
+        "R06 \u2014 Dale B. Martin, Open Yale Courses, Introduction to the New Testament, Lecture 11 Distinctive Johannine narration, dialogue, theology, and source-critical questions.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R07.md",
+      "title": "R07 \u2014 Dale B. Martin, Open Yale Courses, Introduction to the New Testament, Lecture 13",
+      "group": "citations",
+      "bytes": 1368,
+      "headings": [
+        "R07 \u2014 Dale B. Martin, Open Yale Courses, Introduction to the New Testament, Lecture 13 Historical Jesus method, separating narrative presentation and historical reconstruction.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R08.md",
+      "title": "R08 \u2014 University of Manchester Library, Greek P 457 / P52 catalogue",
+      "group": "citations",
+      "bytes": 1455,
+      "headings": [
+        "R08 \u2014 University of Manchester Library, Greek P 457 / P52 catalogue",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R09.md",
+      "title": "R09 \u2014 University of Michigan, The Epistles of Paul / P46 Early Pauline manuscript coll",
+      "group": "citations",
+      "bytes": 1272,
+      "headings": [
+        "R09 \u2014 University of Michigan, The Epistles of Paul / P46 Early Pauline manuscript collection and its surviving contents.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R10.md",
+      "title": "R10 \u2014 Brent Nongbri, \u201cReconsidering the Place of Papyrus Bodmer XIV-XV (P75) in the Te",
+      "group": "citations",
+      "bytes": 1629,
+      "headings": [
+        "R10 \u2014 Brent Nongbri, \u201cReconsidering the Place of Papyrus Bodmer XIV-XV (P75) in the Textual Criticism of the New Testament,\u201d JBL 135 (2016), 405-437",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R100.md",
+      "title": "R100 \u2014 Lawrence Mykytiuk, \u201cDid Jesus Exist? Searching for Evidence Beyond the Bible,\u201d B",
+      "group": "citations",
+      "bytes": 1700,
+      "headings": [
+        "R100 \u2014 Lawrence Mykytiuk, \u201cDid Jesus Exist? Searching for Evidence Beyond the Bible,\u201d Biblical Archaeology Review (2015; republished 2026)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R101.md",
+      "title": "R101 \u2014 Suetonius, Life of Nero, chapter 16 Punishment of Christians under Nero; no biog",
+      "group": "citations",
+      "bytes": 1418,
+      "headings": [
+        "R101 \u2014 Suetonius, Life of Nero, chapter 16 Punishment of Christians under Nero; no biographical account of Jesus.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R102.md",
+      "title": "R102 \u2014 University of T\u00fcbingen, \u201cPlatonism and Christianity: Philosophical and Literary ",
+      "group": "citations",
+      "bytes": 1777,
+      "headings": [
+        "R102 \u2014 University of T\u00fcbingen, \u201cPlatonism and Christianity: Philosophical and Literary Constellations of Threat in Late Antiquity\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R103.md",
+      "title": "R103 \u2014 Cyril of Alexandria: Against Julian, Cambridge University Press Julian\u2019s 362-363",
+      "group": "citations",
+      "bytes": 1516,
+      "headings": [
+        "R103 \u2014 Cyril of Alexandria: Against Julian, Cambridge University Press Julian\u2019s 362-363 Against the Galileans and its preservation through Cyril\u2019s rebuttal.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R104.md",
+      "title": "R104 \u2014 Dexter Brown and Aaron Michael Butts, \u201cAscension of Isaiah 6-11 (Ethiopic Versio",
+      "group": "citations",
+      "bytes": 1815,
+      "headings": [
+        "R104 \u2014 Dexter Brown and Aaron Michael Butts, \u201cAscension of Isaiah 6-11 (Ethiopic Version),\u201d The Cambridge Edition of Early Christian Writings (2022)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R105.md",
+      "title": "R105 \u2014 Julia A. Snyder, NASSCAL e-Clavis, \u201cActs of Peter\u201d",
+      "group": "citations",
+      "bytes": 1430,
+      "headings": [
+        "R105 \u2014 Julia A. Snyder, NASSCAL e-Clavis, \u201cActs of Peter\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R106.md",
+      "title": "R106 \u2014 Jenna Whalley, NASSCAL e-Clavis, \u201cActs of Paul\u201d",
+      "group": "citations",
+      "bytes": 1409,
+      "headings": [
+        "R106 \u2014 Jenna Whalley, NASSCAL e-Clavis, \u201cActs of Paul\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R107.md",
+      "title": "R107 \u2014 Nathan Johnson, NASSCAL e-Clavis, \u201cActs of Andrew\u201d Fragmentary reconstruction th",
+      "group": "citations",
+      "bytes": 1374,
+      "headings": [
+        "R107 \u2014 Nathan Johnson, NASSCAL e-Clavis, \u201cActs of Andrew\u201d Fragmentary reconstruction through Greek witnesses, papyrus and Gregory of Tours.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R108.md",
+      "title": "R108 \u2014 The Cambridge Companion to the Apostolic Fathers, contents and chapter abstracts",
+      "group": "citations",
+      "bytes": 1662,
+      "headings": [
+        "R108 \u2014 The Cambridge Companion to the Apostolic Fathers, contents and chapter abstracts",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R11.md",
+      "title": "R11 \u2014 Codex Sinaiticus Project, \u201cContents\u201d Complete New Testament with Barnabas and He",
+      "group": "citations",
+      "bytes": 1313,
+      "headings": [
+        "R11 \u2014 Codex Sinaiticus Project, \u201cContents\u201d Complete New Testament with Barnabas and Hermas; contents and manuscript history.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R12.md",
+      "title": "R12 \u2014 Peter M. Head, \u201cA Case Against the Longer Ending of Mark,\u201d Text & Canon Institut",
+      "group": "citations",
+      "bytes": 1515,
+      "headings": [
+        "R12 \u2014 Peter M. Head, \u201cA Case Against the Longer Ending of Mark,\u201d Text & Canon Institute",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R13.md",
+      "title": "R13 \u2014 Mark 16, NIV text with textual note Public translation note that important early",
+      "group": "citations",
+      "bytes": 1342,
+      "headings": [
+        "R13 \u2014 Mark 16, NIV text with textual note Public translation note that important early witnesses omit Mark 16:9-20.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R14.md",
+      "title": "R14 \u2014 Didache, English translation Two Ways, baptism, prayer, meals, prophets, and end",
+      "group": "citations",
+      "bytes": 1266,
+      "headings": [
+        "R14 \u2014 Didache, English translation Two Ways, baptism, prayer, meals, prophets, and end-time expectation.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R15.md",
+      "title": "R15 \u2014 First Clement, English translation Early Roman church letter; Jesus traditions, ",
+      "group": "citations",
+      "bytes": 1287,
+      "headings": [
+        "R15 \u2014 First Clement, English translation Early Roman church letter; Jesus traditions, humility, resurrection, Peter and Paul.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R16.md",
+      "title": "R16 \u2014 Ignatius, Letter to the Smyrnaeans Insistence on real birth, suffering and bodil",
+      "group": "citations",
+      "bytes": 1286,
+      "headings": [
+        "R16 \u2014 Ignatius, Letter to the Smyrnaeans Insistence on real birth, suffering and bodily resurrection; anti-docetic argument.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R17.md",
+      "title": "R17 \u2014 Fragments of Papias",
+      "group": "citations",
+      "bytes": 1312,
+      "headings": [
+        "R17 \u2014 Fragments of Papias",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R18.md",
+      "title": "R18 \u2014 Eusebius, Church History, Book IV",
+      "group": "citations",
+      "bytes": 1322,
+      "headings": [
+        "R18 \u2014 Eusebius, Church History, Book IV",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R19.md",
+      "title": "R19 \u2014 Justin Martyr, First Apology Memoirs of apostles in worship, early Jesus traditi",
+      "group": "citations",
+      "bytes": 1279,
+      "headings": [
+        "R19 \u2014 Justin Martyr, First Apology Memoirs of apostles in worship, early Jesus traditions, appeals to Pilate records.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R20.md",
+      "title": "R20 \u2014 Irenaeus, Against Heresies III.11 Defense of four Gospels around 180 CE, long be",
+      "group": "citations",
+      "bytes": 1269,
+      "headings": [
+        "R20 \u2014 Irenaeus, Against Heresies III.11 Defense of four Gospels around 180 CE, long before Nicaea.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R21.md",
+      "title": "R21 \u2014 Eusebius, Church History, Book III Accepted/disputed writings, Papias, descripti",
+      "group": "citations",
+      "bytes": 1281,
+      "headings": [
+        "R21 \u2014 Eusebius, Church History, Book III Accepted/disputed writings, Papias, descriptions of Jewish Jesus-followers.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R22.md",
+      "title": "R22 \u2014 Josephus, Antiquities of the Jews, Book XVIII Testimonium Flavianum at 18.63-64;",
+      "group": "citations",
+      "bytes": 1333,
+      "headings": [
+        "R22 \u2014 Josephus, Antiquities of the Jews, Book XVIII Testimonium Flavianum at 18.63-64; John the Baptist and Roman political context.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R23.md",
+      "title": "R23 \u2014 Josephus, Antiquities of the Jews, Book XX James, brother of Jesus called Christ",
+      "group": "citations",
+      "bytes": 1310,
+      "headings": [
+        "R23 \u2014 Josephus, Antiquities of the Jews, Book XX James, brother of Jesus called Christ, and Ananus at 20.200.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R24.md",
+      "title": "R24 \u2014 T. C. Schmidt, Josephus and Jesus: New Evidence for the One Called Christ (Oxfor",
+      "group": "citations",
+      "bytes": 1487,
+      "headings": [
+        "R24 \u2014 T. C. Schmidt, Josephus and Jesus: New Evidence for the One Called Christ (Oxford University Press, 2025), publisher overview and manuscript appendix",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R25.md",
+      "title": "R25 \u2014 Gorgias Encyclopedic Dictionary of the Syriac Heritage, \u201cMara bar Serapion, Lett",
+      "group": "citations",
+      "bytes": 1490,
+      "headings": [
+        "R25 \u2014 Gorgias Encyclopedic Dictionary of the Syriac Heritage, \u201cMara bar Serapion, Letter of\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R26.md",
+      "title": "R26 \u2014 Pliny and Trajan, Letters 10.96-97, Georgetown text",
+      "group": "citations",
+      "bytes": 1406,
+      "headings": [
+        "R26 \u2014 Pliny and Trajan, Letters 10.96-97, Georgetown text",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R27.md",
+      "title": "R27 \u2014 Tacitus, Annals 15.44",
+      "group": "citations",
+      "bytes": 1445,
+      "headings": [
+        "R27 \u2014 Tacitus, Annals 15.44",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R28.md",
+      "title": "R28 \u2014 Suetonius, Claudius 25 Disturbances associated with Chrestus; ambiguous identifi",
+      "group": "citations",
+      "bytes": 1204,
+      "headings": [
+        "R28 \u2014 Suetonius, Claudius 25 Disturbances associated with Chrestus; ambiguous identification.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R29.md",
+      "title": "R29 \u2014 Lucian, Passing of Peregrinus, excerpts Satirical portrayal of Christians and a ",
+      "group": "citations",
+      "bytes": 1346,
+      "headings": [
+        "R29 \u2014 Lucian, Passing of Peregrinus, excerpts Satirical portrayal of Christians and a crucified figure in Palestine.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R30.md",
+      "title": "R30 \u2014 Origen, Against Celsus, Book I",
+      "group": "citations",
+      "bytes": 1344,
+      "headings": [
+        "R30 \u2014 Origen, Against Celsus, Book I",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R31.md",
+      "title": "R31 \u2014 Julius Africanus, Extant Works Indirect Thallus and Phlegon transmission; eclips",
+      "group": "citations",
+      "bytes": 1271,
+      "headings": [
+        "R31 \u2014 Julius Africanus, Extant Works Indirect Thallus and Phlegon transmission; eclipse and Passover argument.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R32.md",
+      "title": "R32 \u2014 N. P. L. Allen, \u201cThallus and Phlegon: Solar Eclipse in Jerusalem c. 33 CE?\u201d, Akr",
+      "group": "citations",
+      "bytes": 1464,
+      "headings": [
+        "R32 \u2014 N. P. L. Allen, \u201cThallus and Phlegon: Solar Eclipse in Jerusalem c. 33 CE?\u201d, Akroterion 63 (2018), 73-93",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R33.md",
+      "title": "R33 \u2014 Steinsaltz Center, \u201cSanhedrin 43a-b: An Announcement Before Execution\u201d",
+      "group": "citations",
+      "bytes": 1399,
+      "headings": [
+        "R33 \u2014 Steinsaltz Center, \u201cSanhedrin 43a-b: An Announcement Before Execution\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R34.md",
+      "title": "R34 \u2014 Princeton University, Toledot Yeshu project",
+      "group": "citations",
+      "bytes": 1406,
+      "headings": [
+        "R34 \u2014 Princeton University, Toledot Yeshu project",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R35.md",
+      "title": "R35 \u2014 Toledot Yeshu critical edition, Mohr Siebeck sample More than one hundred Hebrew",
+      "group": "citations",
+      "bytes": 1374,
+      "headings": [
+        "R35 \u2014 Toledot Yeshu critical edition, Mohr Siebeck sample More than one hundred Hebrew/Aramaic witnesses and additional language traditions.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R36.md",
+      "title": "R36 \u2014 Christopher W. Skinner, NASSCAL e-Clavis, \u201cGospel of Thomas\u201d 114 sayings; Greek ",
+      "group": "citations",
+      "bytes": 1374,
+      "headings": [
+        "R36 \u2014 Christopher W. Skinner, NASSCAL e-Clavis, \u201cGospel of Thomas\u201d 114 sayings; Greek and Coptic witnesses; dating and dependence debates.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R37.md",
+      "title": "R37 \u2014 Lorne R. Zelyck, NASSCAL e-Clavis, \u201cEgerton Gospel\u201d Fragmentary episodes, manusc",
+      "group": "citations",
+      "bytes": 1364,
+      "headings": [
+        "R37 \u2014 Lorne R. Zelyck, NASSCAL e-Clavis, \u201cEgerton Gospel\u201d Fragmentary episodes, manuscript evidence, Johannine/Synoptic relationships.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R38.md",
+      "title": "R38 \u2014 Tony Burke, NASSCAL e-Clavis, \u201cPapyrus Oxyrhynchus 5575\u201d 2023 publication; secon",
+      "group": "citations",
+      "bytes": 1409,
+      "headings": [
+        "R38 \u2014 Tony Burke, NASSCAL e-Clavis, \u201cPapyrus Oxyrhynchus 5575\u201d 2023 publication; second-century paleographic proposal; Matthew/Luke/Thomas parallels.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R39.md",
+      "title": "R39 \u2014 Thomas A. Wayment, NASSCAL e-Clavis, \u201cPapyrus Oxyrhynchus 840\u201d Parchment fragmen",
+      "group": "citations",
+      "bytes": 1392,
+      "headings": [
+        "R39 \u2014 Thomas A. Wayment, NASSCAL e-Clavis, \u201cPapyrus Oxyrhynchus 840\u201d Parchment fragment, purity controversy, miniature format and date.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R40.md",
+      "title": "R40 \u2014 David B. Sloan and Michael J. Kok, NASSCAL e-Clavis, \u201cGospel of the Hebrews\u201d Pat",
+      "group": "citations",
+      "bytes": 1434,
+      "headings": [
+        "R40 \u2014 David B. Sloan and Michael J. Kok, NASSCAL e-Clavis, \u201cGospel of the Hebrews\u201d Patristic fragments and difficulty assigning Jewish-Christian Gospel material.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R41.md",
+      "title": "R41 \u2014 Michael J. Kok, NASSCAL e-Clavis, \u201cGospel of the Ebionites\u201d Modern title, Epipha",
+      "group": "citations",
+      "bytes": 1412,
+      "headings": [
+        "R41 \u2014 Michael J. Kok, NASSCAL e-Clavis, \u201cGospel of the Ebionites\u201d Modern title, Epiphanius quotations, Greek Synoptic harmonization and distinctive motifs.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R42.md",
+      "title": "R42 \u2014 Mark G. Bilby, NASSCAL e-Clavis, \u201cGospel of Peter\u201d",
+      "group": "citations",
+      "bytes": 1440,
+      "headings": [
+        "R42 \u2014 Mark G. Bilby, NASSCAL e-Clavis, \u201cGospel of Peter\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R43.md",
+      "title": "R43 \u2014 Eric M. Vanden Eykel, NASSCAL e-Clavis, \u201cProtevangelium of James\u201d",
+      "group": "citations",
+      "bytes": 1510,
+      "headings": [
+        "R43 \u2014 Eric M. Vanden Eykel, NASSCAL e-Clavis, \u201cProtevangelium of James\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R44.md",
+      "title": "R44 \u2014 Tony Burke, NASSCAL e-Clavis, \u201cInfancy Gospel of Thomas\u201d Childhood wonders, vari",
+      "group": "citations",
+      "bytes": 1412,
+      "headings": [
+        "R44 \u2014 Tony Burke, NASSCAL e-Clavis, \u201cInfancy Gospel of Thomas\u201d Childhood wonders, variant forms, ages five through twelve; distinct from sayings Thomas.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R45.md",
+      "title": "R45 \u2014 Mark G. Bilby and Markus Vinzent, NASSCAL e-Clavis, \u201cGospel of Marcion\u201d",
+      "group": "citations",
+      "bytes": 1512,
+      "headings": [
+        "R45 \u2014 Mark G. Bilby and Markus Vinzent, NASSCAL e-Clavis, \u201cGospel of Marcion\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R46.md",
+      "title": "R46 \u2014 Judith Hartenstein, NASSCAL e-Clavis, \u201cGospel of Mary\u201d Incomplete Berlin codex a",
+      "group": "citations",
+      "bytes": 1378,
+      "headings": [
+        "R46 \u2014 Judith Hartenstein, NASSCAL e-Clavis, \u201cGospel of Mary\u201d Incomplete Berlin codex and Greek fragments; revelation, ascent, and authority dispute.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R47.md",
+      "title": "R47 \u2014 David Brakke, NASSCAL e-Clavis, \u201cGospel of Judas\u201d",
+      "group": "citations",
+      "bytes": 1438,
+      "headings": [
+        "R47 \u2014 David Brakke, NASSCAL e-Clavis, \u201cGospel of Judas\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R48.md",
+      "title": "R48 \u2014 Emily Lafleche, NASSCAL e-Clavis, \u201cGospel of Philip\u201d Valentinian sacramental col",
+      "group": "citations",
+      "bytes": 1394,
+      "headings": [
+        "R48 \u2014 Emily Lafleche, NASSCAL e-Clavis, \u201cGospel of Philip\u201d Valentinian sacramental collection, dating, manuscript, Mary and bridal imagery.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R49.md",
+      "title": "R49 \u2014 Gospel of Truth, translation by Harold W. Attridge and George W. MacRae",
+      "group": "citations",
+      "bytes": 1419,
+      "headings": [
+        "R49 \u2014 Gospel of Truth, translation by Harold W. Attridge and George W. MacRae",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R50.md",
+      "title": "R50 \u2014 NASSCAL e-Clavis, \u201cApocryphon of John\u201d Multiple Coptic witnesses and recensions;",
+      "group": "citations",
+      "bytes": 1380,
+      "headings": [
+        "R50 \u2014 NASSCAL e-Clavis, \u201cApocryphon of John\u201d Multiple Coptic witnesses and recensions; manuscript and research bibliography.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R51.md",
+      "title": "R51 \u2014 Brill, Coptic Gnostic Library Online",
+      "group": "citations",
+      "bytes": 1340,
+      "headings": [
+        "R51 \u2014 Brill, Coptic Gnostic Library Online",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R52.md",
+      "title": "R52 \u2014 Warren Campbell, NASSCAL e-Clavis, \u201cEpistle of the Apostles\u201d",
+      "group": "citations",
+      "bytes": 1470,
+      "headings": [
+        "R52 \u2014 Warren Campbell, NASSCAL e-Clavis, \u201cEpistle of the Apostles\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R53.md",
+      "title": "R53 \u2014 Julia D. Lindenlaub, NASSCAL e-Clavis, \u201cApocryphon of James\u201d",
+      "group": "citations",
+      "bytes": 1456,
+      "headings": [
+        "R53 \u2014 Julia D. Lindenlaub, NASSCAL e-Clavis, \u201cApocryphon of James\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R54.md",
+      "title": "R54 \u2014 Sophia of Jesus Christ, academic translation Post-resurrection dialogue and rela",
+      "group": "citations",
+      "bytes": 1292,
+      "headings": [
+        "R54 \u2014 Sophia of Jesus Christ, academic translation Post-resurrection dialogue and relation to earlier revelatory discourse.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R55.md",
+      "title": "R55 \u2014 NASSCAL e-Clavis, \u201cEpistle of Peter to Philip\u201d Two Coptic witnesses, apostolic r",
+      "group": "citations",
+      "bytes": 1400,
+      "headings": [
+        "R55 \u2014 NASSCAL e-Clavis, \u201cEpistle of Peter to Philip\u201d Two Coptic witnesses, apostolic revelation, deficiency and mission.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R56.md",
+      "title": "R56 \u2014 Coptic Apocalypse of Peter, academic translation Revelatory distinction between ",
+      "group": "citations",
+      "bytes": 1311,
+      "headings": [
+        "R56 \u2014 Coptic Apocalypse of Peter, academic translation Revelatory distinction between the living savior and visible suffering figure.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R57.md",
+      "title": "R57 \u2014 Second Treatise of the Great Seth, translation by Roger A. Bullard and Joseph A.",
+      "group": "citations",
+      "bytes": 1380,
+      "headings": [
+        "R57 \u2014 Second Treatise of the Great Seth, translation by Roger A. Bullard and Joseph A. Gibbons",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R58.md",
+      "title": "R58 \u2014 Ciara Mulcahy, NASSCAL e-Clavis, \u201cActs of John\u201d Polymorphic Jesus, hymn/dance, c",
+      "group": "citations",
+      "bytes": 1368,
+      "headings": [
+        "R58 \u2014 Ciara Mulcahy, NASSCAL e-Clavis, \u201cActs of John\u201d Polymorphic Jesus, hymn/dance, cross of light, complex transmission.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R59.md",
+      "title": "R59 \u2014 Jonathan Henry, NASSCAL e-Clavis, \u201cActs of Thomas\u201d Thomas\u2019s mission, Jesus\u2019s app",
+      "group": "citations",
+      "bytes": 1385,
+      "headings": [
+        "R59 \u2014 Jonathan Henry, NASSCAL e-Clavis, \u201cActs of Thomas\u201d Thomas\u2019s mission, Jesus\u2019s appearances, asceticism, royal adventures and Hymn of the Pearl.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R60.md",
+      "title": "R60 \u2014 Caroline Crews, NASSCAL e-Clavis, \u201cPistis Sophia\u201d Composite post-resurrection re",
+      "group": "citations",
+      "bytes": 1371,
+      "headings": [
+        "R60 \u2014 Caroline Crews, NASSCAL e-Clavis, \u201cPistis Sophia\u201d Composite post-resurrection revelations, eleven-year setting, Sophia, Mary, Askew Codex.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R61.md",
+      "title": "R61 \u2014 \u00c9ric Cr\u00e9gheur, NASSCAL e-Clavis, \u201cBooks of Jeu\u201d",
+      "group": "citations",
+      "bytes": 1429,
+      "headings": [
+        "R61 \u2014 \u00c9ric Cr\u00e9gheur, NASSCAL e-Clavis, \u201cBooks of Jeu\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R62.md",
+      "title": "R62 \u2014 Stephen C. E. Hopkins, NASSCAL e-Clavis, \u201cActs of Pilate (Gospel of Nicodemus)\u201d ",
+      "group": "citations",
+      "bytes": 1470,
+      "headings": [
+        "R62 \u2014 Stephen C. E. Hopkins, NASSCAL e-Clavis, \u201cActs of Pilate (Gospel of Nicodemus)\u201d Expanded trial tradition, witnesses and descent; late-antique literary work rather than authenticated Roman",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R63.md",
+      "title": "R63 \u2014 Eusebius, Church History, Book I Abgar correspondence and Edessan origin story c",
+      "group": "citations",
+      "bytes": 1291,
+      "headings": [
+        "R63 \u2014 Eusebius, Church History, Book I Abgar correspondence and Edessan origin story claimed as Syriac archival material.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R64.md",
+      "title": "R64 \u2014 Brandon W. Hawk, NASSCAL e-Clavis, \u201cGospel of Pseudo-Matthew\u201d Latin Mary and inf",
+      "group": "citations",
+      "bytes": 1402,
+      "headings": [
+        "R64 \u2014 Brandon W. Hawk, NASSCAL e-Clavis, \u201cGospel of Pseudo-Matthew\u201d Latin Mary and infancy adaptation, Egypt journey, animals, palm and idols.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R65.md",
+      "title": "R65 \u2014 Michael J. Kok, NASSCAL e-Clavis, \u201cSecret Gospel of Mark\u201d",
+      "group": "citations",
+      "bytes": 1462,
+      "headings": [
+        "R65 \u2014 Michael J. Kok, NASSCAL e-Clavis, \u201cSecret Gospel of Mark\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R66.md",
+      "title": "R66 \u2014 Lilian Al-Assadi Al-Radi and Tony Burke, NASSCAL e-Clavis, \u201cGospel of Barnabas\u201d",
+      "group": "citations",
+      "bytes": 1521,
+      "headings": [
+        "R66 \u2014 Lilian Al-Assadi Al-Radi and Tony Burke, NASSCAL e-Clavis, \u201cGospel of Barnabas\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R67.md",
+      "title": "R67 \u2014 Encyclopaedia Iranica, \u201cGnosticism\u201d",
+      "group": "citations",
+      "bytes": 1334,
+      "headings": [
+        "R67 \u2014 Encyclopaedia Iranica, \u201cGnosticism\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R68.md",
+      "title": "R68 \u2014 University of W\u00fcrzburg Coptic Magical Papyri project, \u201cSethian Gnosticism and Ma",
+      "group": "citations",
+      "bytes": 1701,
+      "headings": [
+        "R68 \u2014 University of W\u00fcrzburg Coptic Magical Papyri project, \u201cSethian Gnosticism and Magical Texts\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R69.md",
+      "title": "R69 \u2014 Irenaeus, Against Heresies I.24",
+      "group": "citations",
+      "bytes": 1344,
+      "headings": [
+        "R69 \u2014 Irenaeus, Against Heresies I.24",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R70.md",
+      "title": "R70 \u2014 Irenaeus, Against Heresies I.25",
+      "group": "citations",
+      "bytes": 1336,
+      "headings": [
+        "R70 \u2014 Irenaeus, Against Heresies I.25",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R71.md",
+      "title": "R71 \u2014 Irenaeus, Against Heresies I.26",
+      "group": "citations",
+      "bytes": 1360,
+      "headings": [
+        "R71 \u2014 Irenaeus, Against Heresies I.26",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R72.md",
+      "title": "R72 \u2014 Irenaeus, Against Heresies I.27 Cerdo, Marcion, creator/good God distinction and",
+      "group": "citations",
+      "bytes": 1265,
+      "headings": [
+        "R72 \u2014 Irenaeus, Against Heresies I.27 Cerdo, Marcion, creator/good God distinction and accusations of textual editing.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R73.md",
+      "title": "R73 \u2014 Irenaeus, Against Heresies I.1 Valentinian aeons, divine fullness and cosmologic",
+      "group": "citations",
+      "bytes": 1268,
+      "headings": [
+        "R73 \u2014 Irenaeus, Against Heresies I.1 Valentinian aeons, divine fullness and cosmological system as described by opponent.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R74.md",
+      "title": "R74 \u2014 Irenaeus, Against Heresies I.29 Barbelo-associated cosmology, comparable with la",
+      "group": "citations",
+      "bytes": 1262,
+      "headings": [
+        "R74 \u2014 Irenaeus, Against Heresies I.29 Barbelo-associated cosmology, comparable with later recovered internal texts.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R75.md",
+      "title": "R75 \u2014 Eusebius, Church History, Book V Montanus, Priscilla, Maximilla and anti-New Pro",
+      "group": "citations",
+      "bytes": 1261,
+      "headings": [
+        "R75 \u2014 Eusebius, Church History, Book V Montanus, Priscilla, Maximilla and anti-New Prophecy sources.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R76.md",
+      "title": "R76 \u2014 Hippolytus, Refutation of All Heresies, Book IX Elchasai-associated baptismal an",
+      "group": "citations",
+      "bytes": 1275,
+      "headings": [
+        "R76 \u2014 Hippolytus, Refutation of All Heresies, Book IX Elchasai-associated baptismal and revelatory traditions in hostile testimony.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R77.md",
+      "title": "R77 \u2014 Werner Sundermann, Encyclopaedia Iranica, \u201cChristianity V: Christ in Manicheism\u201d",
+      "group": "citations",
+      "bytes": 1361,
+      "headings": [
+        "R77 \u2014 Werner Sundermann, Encyclopaedia Iranica, \u201cChristianity V: Christ in Manicheism\u201d Multiple roles of Jesus in Manichaean theology, luminous revealer and suffering light.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R78.md",
+      "title": "R78 \u2014 Encyclopaedia Iranica, \u201cMani\u201d Mani\u2019s third-century life, revelatory mission and ",
+      "group": "citations",
+      "bytes": 1326,
+      "headings": [
+        "R78 \u2014 Encyclopaedia Iranica, \u201cMani\u201d Mani\u2019s third-century life, revelatory mission and religious background.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R79.md",
+      "title": "R79 \u2014 Fourth-Century Christianity, \u201cNicaea (325): Canons\u201d",
+      "group": "citations",
+      "bytes": 1383,
+      "headings": [
+        "R79 \u2014 Fourth-Century Christianity, \u201cNicaea (325): Canons\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R80.md",
+      "title": "R80 \u2014 Text & Canon Institute, \u201cThe Council of Nicea and the Biblical Canon\u201d Correction",
+      "group": "citations",
+      "bytes": 1421,
+      "headings": [
+        "R80 \u2014 Text & Canon Institute, \u201cThe Council of Nicea and the Biblical Canon\u201d Correction of Nicaea canon-selection myth and later divergent book lists.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R81.md",
+      "title": "R81 \u2014 Athanasius, Festal Letter 39 367 list of twenty-seven New Testament books and di",
+      "group": "citations",
+      "bytes": 1267,
+      "headings": [
+        "R81 \u2014 Athanasius, Festal Letter 39 367 list of twenty-seven New Testament books and distinction from instructional reading.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R82.md",
+      "title": "R82 \u2014 David Brakke, \u201cCanon Formation and Social Conflict in Fourth-Century Egypt,\u201d Har",
+      "group": "citations",
+      "bytes": 1985,
+      "headings": [
+        "R82 \u2014 David Brakke, \u201cCanon Formation and Social Conflict in Fourth-Century Egypt,\u201d Harvard Theological Review",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R83.md",
+      "title": "R83 \u2014 World Council of Churches, \u201cOrthodox Churches (Oriental)\u201d Continuing Oriental Or",
+      "group": "citations",
+      "bytes": 1383,
+      "headings": [
+        "R83 \u2014 World Council of Churches, \u201cOrthodox Churches (Oriental)\u201d Continuing Oriental Orthodox churches and correction of monophysite caricature.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R84.md",
+      "title": "R84 \u2014 Common Christological Declaration between the Catholic Church and the Assyrian C",
+      "group": "citations",
+      "bytes": 1705,
+      "headings": [
+        "R84 \u2014 Common Christological Declaration between the Catholic Church and the Assyrian Church of the East, 11 November 1994",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R85.md",
+      "title": "R85 \u2014 Carl Dixon, Paulician Dualism Revisited, Journal of Ecclesiastical History 77.1 ",
+      "group": "citations",
+      "bytes": 1726,
+      "headings": [
+        "R85 \u2014 Carl Dixon, Paulician Dualism Revisited, Journal of Ecclesiastical History 77.1 (2026), 1-25; first published online 2 May 2025",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R86.md",
+      "title": "R86 \u2014 Andrew P. Roach, \u201cBogomils,\u201d The Cambridge Companion to Christian Heresy (2025),",
+      "group": "citations",
+      "bytes": 1617,
+      "headings": [
+        "R86 \u2014 Andrew P. Roach, \u201cBogomils,\u201d The Cambridge Companion to Christian Heresy (2025), 276-300",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R87.md",
+      "title": "R87 \u2014 \u201cCathars,\u201d The Cambridge Companion to Christian Heresy (2025)",
+      "group": "citations",
+      "bytes": 1640,
+      "headings": [
+        "R87 \u2014 \u201cCathars,\u201d The Cambridge Companion to Christian Heresy (2025)",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R88.md",
+      "title": "R88 \u2014 Encyclopaedia Iranica, \u201cMandaeans I: History\u201d Mandaean historical origins, misle",
+      "group": "citations",
+      "bytes": 1375,
+      "headings": [
+        "R88 \u2014 Encyclopaedia Iranica, \u201cMandaeans I: History\u201d Mandaean historical origins, misleading outsider Christian labeling, continuing tradition.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R89.md",
+      "title": "R89 \u2014 Encyclopaedia Iranica, \u201cMandaeans II: The Mandaean Religion\u201d Ginza and John trad",
+      "group": "citations",
+      "bytes": 1430,
+      "headings": [
+        "R89 \u2014 Encyclopaedia Iranica, \u201cMandaeans II: The Mandaean Religion\u201d Ginza and John traditions, baptismal religion and polemical representations of Jesus.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R90.md",
+      "title": "R90 \u2014 Qur\u2019an 4:157-158 Qur\u2019anic denial of opponents killing/crucifying Jesus and affir",
+      "group": "citations",
+      "bytes": 1249,
+      "headings": [
+        "R90 \u2014 Qur\u2019an 4:157-158 Qur\u2019anic denial of opponents killing/crucifying Jesus and affirmation that God raised him.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R91.md",
+      "title": "R91 \u2014 Qur\u2019an 19:16-36 Mary, extraordinary conception/birth, infant speech, Jesus\u2019s pro",
+      "group": "citations",
+      "bytes": 1227,
+      "headings": [
+        "R91 \u2014 Qur\u2019an 19:16-36 Mary, extraordinary conception/birth, infant speech, Jesus\u2019s prophetic status.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R92.md",
+      "title": "R92 \u2014 Mirza Ghulam Ahmad, Jesus in India, official Ahmadiyya edition Modern survival-a",
+      "group": "citations",
+      "bytes": 1393,
+      "headings": [
+        "R92 \u2014 Mirza Ghulam Ahmad, Jesus in India, official Ahmadiyya edition Modern survival-and-Kashmir argument; written 1899, published posthumously 1908; primary evidence of",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R93.md",
+      "title": "R93 \u2014 Qur\u2019an 5:110 Jesus\u2019s infant speech, clay bird, healing, and raising dead by divi",
+      "group": "citations",
+      "bytes": 1229,
+      "headings": [
+        "R93 \u2014 Qur\u2019an 5:110 Jesus\u2019s infant speech, clay bird, healing, and raising dead by divine permission.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R94.md",
+      "title": "R94 \u2014 Cambry Pardee, NASSCAL e-Clavis, \u201cApocalypse of Peter\u201d",
+      "group": "citations",
+      "bytes": 1462,
+      "headings": [
+        "R94 \u2014 Cambry Pardee, NASSCAL e-Clavis, \u201cApocalypse of Peter\u201d",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R95.md",
+      "title": "R95 \u2014 Catechism of the Catholic Church, Article 3, paragraphs 464-469 Primary Catholic",
+      "group": "citations",
+      "bytes": 1468,
+      "headings": [
+        "R95 \u2014 Catechism of the Catholic Church, Article 3, paragraphs 464-469 Primary Catholic account of Nicaea, Arius, incarnation, and later council distinctions.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R96.md",
+      "title": "R96 \u2014 NET Bible textual note, John 7:53-8:11 Omission in early witnesses and variable ",
+      "group": "citations",
+      "bytes": 1407,
+      "headings": [
+        "R96 \u2014 NET Bible textual note, John 7:53-8:11 Omission in early witnesses and variable placement of woman-in-adultery pericope.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R97.md",
+      "title": "R97 \u2014 Brent Nongbri, \u201cThe Limits of Palaeographic Dating of Literary Papyri: Some Obse",
+      "group": "citations",
+      "bytes": 1778,
+      "headings": [
+        "R97 \u2014 Brent Nongbri, \u201cThe Limits of Palaeographic Dating of Literary Papyri: Some Observations on the Date and Provenance of P.Bodmer II (P66),\u201d Museum Helveticum 71",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R98.md",
+      "title": "R98 \u2014 Qur\u2019an 3:45 Jesus named Messiah and a word from God; interpretation within Qur\u2019a",
+      "group": "citations",
+      "bytes": 1260,
+      "headings": [
+        "R98 \u2014 Qur\u2019an 3:45 Jesus named Messiah and a word from God; interpretation within Qur\u2019anic framework.",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/citations--R99.md",
+      "title": "R99 \u2014 North American Society for the Study of Christian Apocryphal Literature, e-Clavi",
+      "group": "citations",
+      "bytes": 1433,
+      "headings": [
+        "R99 \u2014 North American Society for the Study of Christian Apocryphal Literature, e-Clavis index",
+        "What the dossier says this supports"
+      ]
+    },
+    {
+      "path": "reference/dossier--01-guide-and-world-before-jesus.md",
+      "title": "Guide to the research and the world before Jesus",
+      "group": "dossier",
+      "bytes": 21011,
+      "headings": [
+        "Guide to the research and the world before Jesus",
+        "Scope and research standard",
+        "The central findings",
+        "How evidence is assessed",
+        "Master chronological spine",
+        "Before Jesus: the Jewish world that made his message intelligible",
+        "Older religions and comparable figures: a controlled comparison"
+      ]
+    },
+    {
+      "path": "reference/dossier--02-life-chronological-catalogue.md",
+      "title": "Jesus's life: a chronological catalogue of the surviving canonical narratives",
+      "group": "dossier",
+      "bytes": 65557,
+      "headings": [
+        "Jesus's life: a chronological catalogue of the surviving canonical narratives",
+        "How to read this chronology",
+        "Chronological anchors and what remains uncertain",
+        "A. Before the public ministry: theological origins, birth, and childhood",
+        "B. John the Baptist and the beginning of the ministry",
+        "C. Galilean proclamation, discipleship, and works of power",
+        "D. The journey toward Jerusalem and Luke's extensive travel material",
+        "E. John's parallel festival itinerary before the final Passover",
+        "F. The final Jerusalem visit: the Passion-week framework",
+        "G. Arrest, execution, and burial",
+        "H. Easter narratives, appearances, and ascension",
+        "I. Jesus acting from heaven in the remaining New Testament records"
+      ]
+    },
+    {
+      "path": "reference/dossier--03-prophecies-critical-catalogue.md",
+      "title": "The prophecies associated with Jesus: a critical catalogue",
+      "group": "dossier",
+      "bytes": 65771,
+      "headings": [
+        "The prophecies associated with Jesus: a critical catalogue",
+        "What this catalogue counts",
+        "1. Ancestry, covenant, and royal identity",
+        "2. Conception, birth, and childhood",
+        "3. The forerunner, baptism, and public ministry",
+        "4. Jerusalem, betrayal, trial, and crucifixion",
+        "5. The theological meaning of the death",
+        "6. Resurrection, exaltation, and the continuing mission",
+        "7. Four disputes that determine how the catalogue is read",
+        "8. Important additional readings that should not become fabricated predictions",
+        "9. Jesus's own predictions, arranged by the events they concern",
+        "10. Expectations not straightforwardly fulfilled in Jesus's earthly life"
+      ]
+    },
+    {
+      "path": "reference/dossier--04-documentary-record.md",
+      "title": "The documentary record of Jesus and the movements that interpreted him",
+      "group": "dossier",
+      "bytes": 69036,
+      "headings": [
+        "The documentary record of Jesus and the movements that interpreted him",
+        "1. What a chronological archive can establish",
+        "2. Approximately 30-100 CE: the earliest recoverable Christian evidence",
+        "3. The physical manuscripts: what survives and what changed",
+        "4. Approximately 70-200 CE: other early Christian witnesses",
+        "5. Approximately 93-250 CE: non-Christian and hostile testimony",
+        "6. Late antiquity and the Middle Ages: Jewish countertraditions",
+        "7. The apocryphal archive: additional lives, sayings, revelations, and adventures",
+        "8. Movements and competing portraits of Jesus, first to fifteenth centuries",
+        "9. Seventh century onward: Jesus in Islam and later new claims",
+        "10. How to use this archive without turning it into an artificial pile of proofs"
+      ]
+    },
+    {
+      "path": "reference/dossier--05-medieval-devotion-to-present.md",
+      "title": "From medieval devotion to the present",
+      "group": "dossier",
+      "bytes": 18565,
+      "headings": [
+        "From medieval devotion to the present",
+        "What \"Jesus's activity after his lifetime\" means in the records",
+        "Fourteenth to seventeenth centuries: visions, reform, and Christ's presence",
+        "Eighteenth and nineteenth centuries: new histories and new revelations",
+        "Twentieth century: historical method, discoveries, and global reinterpretation",
+        "1988-2026: discoveries, controversies, and current evidence",
+        "A practical order for reading the primary evidence"
+      ]
+    },
+    {
+      "path": "reference/dossier--06-what-evidence-can-establish.md",
+      "title": "What the evidence can and cannot establish",
+      "group": "dossier",
+      "bytes": 22234,
+      "headings": [
+        "What the evidence can and cannot establish",
+        "The historical core and the limits of reconstruction",
+        "The resurrection: the argument at its strongest and its unresolved steps",
+        "Archaeological evidence, item by item",
+        "Relics and scientific claims",
+        "Predictions, probability claims, and what would count as a strong test",
+        "Questions the surviving evidence leaves open"
+      ]
+    },
+    {
+      "path": "reference/dossier--07-references.md",
+      "title": "Sources and further reading",
+      "group": "dossier",
+      "bytes": 55794,
+      "headings": [
+        "Sources and further reading",
+        "Context, evidence, and the modern period",
+        "Canonical life and teaching record",
+        "Prophecy and scriptural interpretation",
+        "Ancient records and religious movements"
+      ]
+    },
+    {
+      "path": "reference/dossier--pdf-fulltext.md",
+      "title": "Jesus Christ Research Dossier \u2014 full linear text (PDF conversion)",
+      "group": "dossier",
+      "bytes": 329570,
+      "headings": [
+        "**Jesus Christ** ",
+        "**100** ",
+        "**238** "
+      ]
+    },
+    {
+      "path": "reference/fathers--1-clement.md",
+      "title": "First Epistle of Clement to the Corinthians",
+      "group": "fathers",
+      "bytes": 89921,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--athanasius-festal-39.md",
+      "title": "Athanasius, Festal Letter 39 (367)",
+      "group": "fathers",
+      "bytes": 7678,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--didache.md",
+      "title": "The Didache (Teaching of the Twelve Apostles)",
+      "group": "fathers",
+      "bytes": 44608,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--eusebius-he-1.md",
+      "title": "Eusebius, Church History, Book I",
+      "group": "fathers",
+      "bytes": 157222,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--eusebius-he-3.md",
+      "title": "Eusebius, Church History, Book III",
+      "group": "fathers",
+      "bytes": 368798,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--eusebius-he-4.md",
+      "title": "Eusebius, Church History, Book IV",
+      "group": "fathers",
+      "bytes": 326542,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--eusebius-he-5.md",
+      "title": "Eusebius, Church History, Book V",
+      "group": "fathers",
+      "bytes": 319869,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--hippolytus-refutation-9.md",
+      "title": "Hippolytus, Refutation of All Heresies, Book IX",
+      "group": "fathers",
+      "bytes": 80004,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--ignatius-smyrnaeans.md",
+      "title": "Epistle of Ignatius to the Smyrnaeans",
+      "group": "fathers",
+      "bytes": 29584,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--irenaeus-ah-1.md",
+      "title": "Irenaeus, Against Heresies, Book I",
+      "group": "fathers",
+      "bytes": 253115,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--irenaeus-ah-3.md",
+      "title": "Irenaeus, Against Heresies, Book III",
+      "group": "fathers",
+      "bytes": 267236,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--justin-first-apology.md",
+      "title": "The First Apology of Justin Martyr",
+      "group": "fathers",
+      "bytes": 141209,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--origen-contra-celsum-1.md",
+      "title": "Origen, Against Celsus, Book I",
+      "group": "fathers",
+      "bytes": 182033,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--papias-fragments.md",
+      "title": "Fragments of Papias",
+      "group": "fathers",
+      "bytes": 15513,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--README.md",
+      "title": "Extracanonical and Gnostic Texts",
+      "group": "gospels",
+      "bytes": 4691,
+      "headings": [
+        "Extracanonical and Gnostic Texts",
+        "Modern public-domain translations ([gospels.net](https://www.gospels.net/))",
+        "Older public-domain editions"
+      ]
+    },
+    {
+      "path": "reference/gospels--apocryphal-gospels-anf08-walker-1870.md",
+      "title": "Apocryphal Gospels Anf08 Walker 1870",
+      "group": "gospels",
+      "bytes": 620063,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--diatessaron-tatian-hogg-1896.md",
+      "title": "Diatessaron Tatian Hogg 1896",
+      "group": "gospels",
+      "bytes": 554674,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--egerton-gospel.md",
+      "title": "The Unknown Gospel: Egerton Papyrus 2",
+      "group": "gospels",
+      "bytes": 3835,
+      "headings": [
+        "**The Unknown Gospel: Egerton Papyrus 2**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gospel-of-judas.md",
+      "title": "The Gospel of Judas",
+      "group": "gospels",
+      "bytes": 23055,
+      "headings": [
+        "**The Gospel of Judas**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gospel-of-mary.md",
+      "title": "The Gospel of Mary",
+      "group": "gospels",
+      "bytes": 8122,
+      "headings": [
+        "**The Gospel of Mary**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gospel-of-peter.md",
+      "title": "The Gospel of Peter",
+      "group": "gospels",
+      "bytes": 9930,
+      "headings": [
+        "**The Gospel of Peter**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gospel-of-philip.md",
+      "title": "The Gospel of Philip",
+      "group": "gospels",
+      "bytes": 50886,
+      "headings": [
+        "**The Gospel of Philip**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gospel-of-thomas.md",
+      "title": "The Gospel of Thomas",
+      "group": "gospels",
+      "bytes": 33443,
+      "headings": [
+        "**The Gospel of Thomas**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gospel-of-truth.md",
+      "title": "The Gospel of Truth",
+      "group": "gospels",
+      "bytes": 34191,
+      "headings": [
+        "**The Gospel of Truth**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gutenberg--apocryphal-new-testament-hone-1820.md",
+      "title": "Apocryphal New Testament Hone 1820",
+      "group": "gospels",
+      "bytes": 730574,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--gutenberg--gnosis-of-the-light-lamplugh-1918.md",
+      "title": "Gnosis Of The Light Lamplugh 1918",
+      "group": "gospels",
+      "bytes": 141914,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--gutenberg--gnostic-crucifixion-mead-1907.md",
+      "title": "Gnostic Crucifixion Mead 1907",
+      "group": "gospels",
+      "bytes": 89567,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--gutenberg--pistis-sophia-horner-1924.md",
+      "title": "Pistis Sophia Horner 1924",
+      "group": "gospels",
+      "bytes": 684358,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--infancy-gospel-of-james.md",
+      "title": "The Infancy Gospel of James",
+      "group": "gospels",
+      "bytes": 37521,
+      "headings": [
+        "**The Infancy Gospel of James**"
+      ]
+    },
+    {
+      "path": "reference/gospels--infancy-gospel-of-thomas.md",
+      "title": "The Infancy Gospel of Thomas",
+      "group": "gospels",
+      "bytes": 21045,
+      "headings": [
+        "**The Infancy Gospel of Thomas**"
+      ]
+    },
+    {
+      "path": "reference/gospels--q-sayings-source.md",
+      "title": "The Gospel of Q",
+      "group": "gospels",
+      "bytes": 26807,
+      "headings": [
+        "**The Gospel of Q**"
+      ]
+    },
+    {
+      "path": "reference/gospels--sayings-of-jesus-p-oxy-5575.md",
+      "title": "Sayings of Jesus: P.Oxy 5575",
+      "group": "gospels",
+      "bytes": 2371,
+      "headings": [
+        "**Sayings of Jesus: P.Oxy 5575**"
+      ]
+    },
+    {
+      "path": "reference/gospels--secret-book-of-james.md",
+      "title": "The Secret Book of James",
+      "group": "gospels",
+      "bytes": 21118,
+      "headings": [
+        "**The Secret Book of James**"
+      ]
+    },
+    {
+      "path": "reference/gospels--secret-gospel-of-mark.md",
+      "title": "The Secret Gospel of Mark",
+      "group": "gospels",
+      "bytes": 7381,
+      "headings": [
+        "**The Secret Gospel of Mark**"
+      ]
+    },
+    {
+      "path": "reference/gospels--strangers-book.md",
+      "title": "The Stranger\u2019s Book",
+      "group": "gospels",
+      "bytes": 6243,
+      "headings": [
+        "**The Stranger\u2019s Book**"
+      ]
+    },
+    {
+      "path": "reference/kg--ancient-witnesses.md",
+      "title": "Knowledge graph: the ancient witnesses index",
+      "group": "kg",
+      "bytes": 1406,
+      "headings": [
+        "Knowledge graph: the ancient witnesses index"
+      ]
+    },
+    {
+      "path": "reference/kg--christological-titles.md",
+      "title": "Knowledge graph: christological titles in the New Testament",
+      "group": "kg",
+      "bytes": 2677,
+      "headings": [
+        "Knowledge graph: christological titles in the New Testament",
+        "Notes for graph consumers"
+      ]
+    },
+    {
+      "path": "reference/kg--chronology.md",
+      "title": "Knowledge graph: the chronology of Jesus's life",
+      "group": "kg",
+      "bytes": 23972,
+      "headings": [
+        "Knowledge graph: the chronology of Jesus's life"
+      ]
+    },
+    {
+      "path": "reference/kg--genealogy.md",
+      "title": "Knowledge graph: the genealogies of Jesus",
+      "group": "kg",
+      "bytes": 4587,
+      "headings": [
+        "Knowledge graph: the genealogies of Jesus",
+        "Matthew's line (Matthew 1:1\u201317)",
+        "Luke's line (Luke 3:23\u201338)",
+        "The divergences (what the KG records)"
+      ]
+    },
+    {
+      "path": "reference/kg--geography.md",
+      "title": "Knowledge graph: the geography of the Gospels",
+      "group": "kg",
+      "bytes": 3767,
+      "headings": [
+        "Knowledge graph: the geography of the Gospels"
+      ]
+    },
+    {
+      "path": "reference/kg--interfaith.md",
+      "title": "Knowledge graph: interfaith references to Jesus and John",
+      "group": "kg",
+      "bytes": 1548,
+      "headings": [
+        "Knowledge graph: interfaith references to Jesus and John",
+        "Qur'an, Surah 3 (Al-Imran), Palmer translation (1880)",
+        "Qur'an, Surah 4 (An-Nisa), Palmer translation (1880)",
+        "Qur'an, Surah 5 (Al-Maidah), Palmer translation (1880)",
+        "Qur'an, Surah 19 (Maryam), Palmer translation (1880)",
+        "Notes for graph consumers"
+      ]
+    },
+    {
+      "path": "reference/kg--prophecy.md",
+      "title": "Knowledge graph: prophecy and fulfilment connections",
+      "group": "kg",
+      "bytes": 14567,
+      "headings": [
+        "Knowledge graph: prophecy and fulfilment connections"
+      ]
+    },
+    {
+      "path": "reference/legal--hadrian-rescript-minucius-fundanus.md",
+      "title": "Eusebius, Church History 4.9 \u2014 Hadrian's Rescript to Minucius Fundanus",
+      "group": "legal",
+      "bytes": 4063,
+      "headings": []
+    },
+    {
+      "path": "reference/legal--pliny-trajan-letters-10-96-97.md",
+      "title": "Pliny the Younger, Letters 10.96-97 (with Trajan's rescript)",
+      "group": "legal",
+      "bytes": 49005,
+      "headings": [
+        "Pliny the Younger : Letters"
+      ]
+    },
+    {
+      "path": "reference/provenance.md",
+      "title": "Provenance",
+      "group": "provenance",
+      "bytes": 113683,
+      "headings": [
+        "Provenance, attribution and licensing",
+        "File register",
+        "How the site and tooling were represented",
+        "Licensing and attribution"
+      ]
+    },
+    {
+      "path": "reference/references--links-report.md",
+      "title": "Reference to document links",
+      "group": "references",
+      "bytes": 13863,
+      "headings": [
+        "Reference to document links"
+      ]
+    },
+    {
+      "path": "reference/references--mirror-map.md",
+      "title": "References \u2014 Mirror Map",
+      "group": "references",
+      "bytes": 9017,
+      "headings": [
+        "Mirror map \u2014 dossier references linked to mirrored documents"
+      ]
+    },
+    {
+      "path": "reference/references--reference-register.md",
+      "title": "References \u2014 Reference Register",
+      "group": "references",
+      "bytes": 74044,
+      "headings": [
+        "Reference register \u2014 all 238 dossier references with their exact link destinations"
+      ]
+    },
+    {
+      "path": "reference/registry--gospel-registry.md",
+      "title": "Registry of Gospels and Their Canonical Status",
+      "group": "registry",
+      "bytes": 20465,
+      "headings": [
+        "Registry of Gospels and Their Canonical Status",
+        "Status key",
+        "1. The canonical gospels",
+        "2. Gospel harmonies",
+        "3. Sayings gospels and sayings collections",
+        "4. Gnostic and revelation gospels (the \"Gnostic Bible\")",
+        "5. Jewish-Christian gospels",
+        "Fragments and other gospels",
+        "6. Narrative and Passion gospels",
+        "7. Infancy gospels",
+        "New Testament canon by tradition",
+        "Sources for this registry"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--01-matthew.md",
+      "title": "The Good News According to Matthew",
+      "group": "scripture",
+      "bytes": 139717,
+      "headings": [
+        "The Good News According to Matthew",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--02-mark.md",
+      "title": "The Good News According to Mark",
+      "group": "scripture",
+      "bytes": 86282,
+      "headings": [
+        "The Good News According to Mark",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--03-luke.md",
+      "title": "The Good News According to Luke",
+      "group": "scripture",
+      "bytes": 144351,
+      "headings": [
+        "The Good News According to Luke",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--04-john.md",
+      "title": "The Good News According to John",
+      "group": "scripture",
+      "bytes": 110162,
+      "headings": [
+        "The Good News According to John",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--05-acts.md",
+      "title": "The Acts of the Apostles",
+      "group": "scripture",
+      "bytes": 139749,
+      "headings": [
+        "The Acts of the Apostles",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--06-romans.md",
+      "title": "Paul\u2019s Letter to the Romans",
+      "group": "scripture",
+      "bytes": 56845,
+      "headings": [
+        "Paul\u2019s Letter to the Romans",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--07-1-corinthians.md",
+      "title": "Paul\u2019s First Letter to the Corinthians",
+      "group": "scripture",
+      "bytes": 54374,
+      "headings": [
+        "Paul\u2019s First Letter to the Corinthians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--08-2-corinthians.md",
+      "title": "Paul\u2019s Second Letter to the Corinthians",
+      "group": "scripture",
+      "bytes": 35283,
+      "headings": [
+        "Paul\u2019s Second Letter to the Corinthians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--09-galatians.md",
+      "title": "Paul\u2019s Letter to the Galatians",
+      "group": "scripture",
+      "bytes": 18870,
+      "headings": [
+        "Paul\u2019s Letter to the Galatians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--10-ephesians.md",
+      "title": "Paul\u2019s Letter to the Ephesians",
+      "group": "scripture",
+      "bytes": 18612,
+      "headings": [
+        "Paul\u2019s Letter to the Ephesians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--11-philippians.md",
+      "title": "Paul\u2019s Letter to the Philippians",
+      "group": "scripture",
+      "bytes": 13478,
+      "headings": [
+        "Paul\u2019s Letter to the Philippians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--12-colossians.md",
+      "title": "Paul\u2019s Letter to the Colossians",
+      "group": "scripture",
+      "bytes": 12398,
+      "headings": [
+        "Paul\u2019s Letter to the Colossians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--13-1-thessalonians.md",
+      "title": "Paul\u2019s First Letter to the Thessalonians",
+      "group": "scripture",
+      "bytes": 11285,
+      "headings": [
+        "Paul\u2019s First Letter to the Thessalonians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--14-2-thessalonians.md",
+      "title": "Paul\u2019s Second Letter to the Thessalonians",
+      "group": "scripture",
+      "bytes": 6701,
+      "headings": [
+        "Paul\u2019s Second Letter to the Thessalonians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--15-1-timothy.md",
+      "title": "Paul\u2019s First Letter to Timothy",
+      "group": "scripture",
+      "bytes": 14943,
+      "headings": [
+        "Paul\u2019s First Letter to Timothy",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--16-2-timothy.md",
+      "title": "Paul\u2019s Second Letter to Timothy",
+      "group": "scripture",
+      "bytes": 10411,
+      "headings": [
+        "Paul\u2019s Second Letter to Timothy",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--17-titus.md",
+      "title": "Paul\u2019s Letter to Titus",
+      "group": "scripture",
+      "bytes": 6168,
+      "headings": [
+        "Paul\u2019s Letter to Titus",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--18-philemon.md",
+      "title": "Paul\u2019s Letter to Philemon",
+      "group": "scripture",
+      "bytes": 3157,
+      "headings": [
+        "Paul\u2019s Letter to Philemon",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--19-hebrews.md",
+      "title": "The Letter to the Hebrews",
+      "group": "scripture",
+      "bytes": 42018,
+      "headings": [
+        "The Letter to the Hebrews",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--20-james.md",
+      "title": "The Letter from James",
+      "group": "scripture",
+      "bytes": 13989,
+      "headings": [
+        "The Letter from James",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--21-1-peter.md",
+      "title": "Peter\u2019s First Letter",
+      "group": "scripture",
+      "bytes": 15362,
+      "headings": [
+        "Peter\u2019s First Letter",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--22-2-peter.md",
+      "title": "Peter\u2019s Second Letter",
+      "group": "scripture",
+      "bytes": 9876,
+      "headings": [
+        "Peter\u2019s Second Letter",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--23-1-john.md",
+      "title": "John\u2019s First Letter",
+      "group": "scripture",
+      "bytes": 15031,
+      "headings": [
+        "John\u2019s First Letter",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--24-2-john.md",
+      "title": "John\u2019s Second Letter",
+      "group": "scripture",
+      "bytes": 2283,
+      "headings": [
+        "John\u2019s Second Letter",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--25-3-john.md",
+      "title": "John\u2019s Third Letter",
+      "group": "scripture",
+      "bytes": 2210,
+      "headings": [
+        "John\u2019s Third Letter",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--26-jude.md",
+      "title": "The Letter from Jude",
+      "group": "scripture",
+      "bytes": 4515,
+      "headings": [
+        "The Letter from Jude",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--27-revelation.md",
+      "title": "The Revelation to John",
+      "group": "scripture",
+      "bytes": 67192,
+      "headings": [
+        "The Revelation to John",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--README.md",
+      "title": "New Testament \u2014 World English Bible (WEB)",
+      "group": "scripture",
+      "bytes": 3328,
+      "headings": [
+        "New Testament \u2014 World English Bible (WEB)"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--01-genesis.md",
+      "title": "The First Book of Moses, Genesis",
+      "group": "scripture",
+      "bytes": 202021,
+      "headings": [
+        "The First Book of Moses, Genesis",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--02-exodus.md",
+      "title": "The Second Book of Moses, Exodus",
+      "group": "scripture",
+      "bytes": 171223,
+      "headings": [
+        "The Second Book of Moses, Exodus",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--03-leviticus.md",
+      "title": "The Third Book of Moses, Leviticus",
+      "group": "scripture",
+      "bytes": 128753,
+      "headings": [
+        "The Third Book of Moses, Leviticus",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--04-numbers.md",
+      "title": "The Fourth Book of Moses, Numbers",
+      "group": "scripture",
+      "bytes": 177552,
+      "headings": [
+        "The Fourth Book of Moses, Numbers",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--05-deuteronomy.md",
+      "title": "The Fifth Book of Moses, Deuteronomy",
+      "group": "scripture",
+      "bytes": 147783,
+      "headings": [
+        "The Fifth Book of Moses, Deuteronomy",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--06-joshua.md",
+      "title": "The Book of Joshua",
+      "group": "scripture",
+      "bytes": 100930,
+      "headings": [
+        "The Book of Joshua",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--07-judges.md",
+      "title": "The Book of Judges",
+      "group": "scripture",
+      "bytes": 100091,
+      "headings": [
+        "The Book of Judges",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--08-ruth.md",
+      "title": "The Book of Ruth",
+      "group": "scripture",
+      "bytes": 13762,
+      "headings": [
+        "The Book of Ruth",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--09-1-samuel.md",
+      "title": "The First Book of Samuel",
+      "group": "scripture",
+      "bytes": 131104,
+      "headings": [
+        "The First Book of Samuel",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--10-2-samuel.md",
+      "title": "The Second Book of Samuel",
+      "group": "scripture",
+      "bytes": 108376,
+      "headings": [
+        "The Second Book of Samuel",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--11-1-kings.md",
+      "title": "The First Book of Kings",
+      "group": "scripture",
+      "bytes": 128320,
+      "headings": [
+        "The First Book of Kings",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--12-2-kings.md",
+      "title": "The Second Book of Kings",
+      "group": "scripture",
+      "bytes": 122964,
+      "headings": [
+        "The Second Book of Kings",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--13-1-chronicles.md",
+      "title": "The First Book of Chronicles",
+      "group": "scripture",
+      "bytes": 114227,
+      "headings": [
+        "The First Book of Chronicles",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--14-2-chronicles.md",
+      "title": "The Second Book of Chronicles",
+      "group": "scripture",
+      "bytes": 140810,
+      "headings": [
+        "The Second Book of Chronicles",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--15-prayer-of-manasses.md",
+      "title": "The Prayer of Manasses",
+      "group": "scripture",
+      "bytes": 2731,
+      "headings": [
+        "The Prayer of Manasses",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--16-jubilees.md",
+      "title": "The Book of Jubilees, or The Little Genesis",
+      "group": "scripture",
+      "bytes": 269656,
+      "headings": [
+        "The Book of Jubilees, or The Little Genesis",
+        "Prologue",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--17-book-of-enoch.md",
+      "title": "The Book of Enoch",
+      "group": "scripture",
+      "bytes": 217184,
+      "headings": [
+        "The Book of Enoch",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--19-ezra.md",
+      "title": "The Book of Ezra",
+      "group": "scripture",
+      "bytes": 41508,
+      "headings": [
+        "The Book of Ezra",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--20-nehemiah.md",
+      "title": "The Book of Nehemiah",
+      "group": "scripture",
+      "bytes": 58808,
+      "headings": [
+        "The Book of Nehemiah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--21-1-esdras.md",
+      "title": "The First Book of Esdras, or Ezra Kali",
+      "group": "scripture",
+      "bytes": 65658,
+      "headings": [
+        "The First Book of Esdras, or Ezra Kali",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--22-2-esdras.md",
+      "title": "The Second Book of Esdras, or Ezra Sutu'el",
+      "group": "scripture",
+      "bytes": 123946,
+      "headings": [
+        "The Second Book of Esdras, or Ezra Sutu'el",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--23-tobit.md",
+      "title": "The Book of Tobit",
+      "group": "scripture",
+      "bytes": 37483,
+      "headings": [
+        "The Book of Tobit",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--24-judith.md",
+      "title": "The Book of Judith",
+      "group": "scripture",
+      "bytes": 61138,
+      "headings": [
+        "The Book of Judith",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--25-esther.md",
+      "title": "The Book of Esther",
+      "group": "scripture",
+      "bytes": 31065,
+      "headings": [
+        "The Book of Esther",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--26-additions-to-esther.md",
+      "title": "Additions to Esther, translated from the Greek Septuagint",
+      "group": "scripture",
+      "bytes": 41269,
+      "headings": [
+        "Additions to Esther, translated from the Greek Septuagint",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--30-job.md",
+      "title": "The Book of Job",
+      "group": "scripture",
+      "bytes": 100398,
+      "headings": [
+        "The Book of Job",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--31-psalms.md",
+      "title": "The Psalms",
+      "group": "scripture",
+      "bytes": 240838,
+      "headings": [
+        "The Psalms",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--32-psalm-151.md",
+      "title": "Psalm 151",
+      "group": "scripture",
+      "bytes": 1037,
+      "headings": [
+        "Psalm 151",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--33-proverbs.md",
+      "title": "The Proverbs",
+      "group": "scripture",
+      "bytes": 84462,
+      "headings": [
+        "The Proverbs",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--34-wisdom-of-solomon.md",
+      "title": "The Wisdom of Solomon",
+      "group": "scripture",
+      "bytes": 60864,
+      "headings": [
+        "The Wisdom of Solomon",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--35-ecclesiastes.md",
+      "title": "Ecclesiastes or, The Preacher",
+      "group": "scripture",
+      "bytes": 29874,
+      "headings": [
+        "Ecclesiastes or, The Preacher",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--36-song-of-songs.md",
+      "title": "The Song of Songs, or Song of Solomon",
+      "group": "scripture",
+      "bytes": 14641,
+      "headings": [
+        "The Song of Songs, or Song of Solomon",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--37-sirach.md",
+      "title": "The Wisdom of Jesus the Son of Sirach, or Ecclesiasticus",
+      "group": "scripture",
+      "bytes": 150102,
+      "headings": [
+        "The Wisdom of Jesus the Son of Sirach, or Ecclesiasticus",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--38-isaiah.md",
+      "title": "The Book of the Prophet Isaiah",
+      "group": "scripture",
+      "bytes": 198326,
+      "headings": [
+        "The Book of the Prophet Isaiah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--39-jeremiah.md",
+      "title": "The Book of Jeremiah",
+      "group": "scripture",
+      "bytes": 229759,
+      "headings": [
+        "The Book of Jeremiah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--40-lamentations.md",
+      "title": "The Lamentations of Jeremiah",
+      "group": "scripture",
+      "bytes": 19483,
+      "headings": [
+        "The Lamentations of Jeremiah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--41-baruch.md",
+      "title": "The Book of Baruch",
+      "group": "scripture",
+      "bytes": 28148,
+      "headings": [
+        "The Book of Baruch",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--42-letter-of-jeremiah.md",
+      "title": "The Letter of Jeremiah",
+      "group": "scripture",
+      "bytes": 9769,
+      "headings": [
+        "The Letter of Jeremiah",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--44-ezekiel.md",
+      "title": "The Book of Ezekiel",
+      "group": "scripture",
+      "bytes": 209767,
+      "headings": [
+        "The Book of Ezekiel",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--45-daniel.md",
+      "title": "The Book of Daniel",
+      "group": "scripture",
+      "bytes": 63694,
+      "headings": [
+        "The Book of Daniel",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--46-song-of-the-three.md",
+      "title": "The Song of the Three Holy Children, or The Prayer of Azariah",
+      "group": "scripture",
+      "bytes": 8107,
+      "headings": [
+        "The Song of the Three Holy Children, or The Prayer of Azariah",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--47-susanna.md",
+      "title": "The History of Susanna",
+      "group": "scripture",
+      "bytes": 8439,
+      "headings": [
+        "The History of Susanna",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--48-bel-and-the-dragon.md",
+      "title": "Bel and the Dragon",
+      "group": "scripture",
+      "bytes": 6261,
+      "headings": [
+        "Bel and the Dragon",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--49-hosea.md",
+      "title": "The Book of Hosea",
+      "group": "scripture",
+      "bytes": 28787,
+      "headings": [
+        "The Book of Hosea",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--50-joel.md",
+      "title": "The Book of Joel",
+      "group": "scripture",
+      "bytes": 11215,
+      "headings": [
+        "The Book of Joel",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--51-amos.md",
+      "title": "The Book of Amos",
+      "group": "scripture",
+      "bytes": 22748,
+      "headings": [
+        "The Book of Amos",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--52-obadiah.md",
+      "title": "The Book of Obadiah",
+      "group": "scripture",
+      "bytes": 3803,
+      "headings": [
+        "The Book of Obadiah",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--53-jonah.md",
+      "title": "The Book of Jonah",
+      "group": "scripture",
+      "bytes": 7205,
+      "headings": [
+        "The Book of Jonah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--54-micah.md",
+      "title": "The Book of Micah",
+      "group": "scripture",
+      "bytes": 16704,
+      "headings": [
+        "The Book of Micah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--55-nahum.md",
+      "title": "The Book of Nahum",
+      "group": "scripture",
+      "bytes": 7182,
+      "headings": [
+        "The Book of Nahum",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--56-habakkuk.md",
+      "title": "The Book of Habakkuk",
+      "group": "scripture",
+      "bytes": 8165,
+      "headings": [
+        "The Book of Habakkuk",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--57-zephaniah.md",
+      "title": "The Book of Zephaniah",
+      "group": "scripture",
+      "bytes": 8981,
+      "headings": [
+        "The Book of Zephaniah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--58-haggai.md",
+      "title": "The Book of Haggai",
+      "group": "scripture",
+      "bytes": 6212,
+      "headings": [
+        "The Book of Haggai",
+        "Chapter 1",
+        "Chapter 2"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--59-zechariah.md",
+      "title": "The Book of Zechariah",
+      "group": "scripture",
+      "bytes": 33562,
+      "headings": [
+        "The Book of Zechariah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--60-malachi.md",
+      "title": "The Book of Malachi",
+      "group": "scripture",
+      "bytes": 9853,
+      "headings": [
+        "The Book of Malachi",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--quran--surah-03.md",
+      "title": "Qur'an, Surah 3 (Al-Imran), Palmer translation (1880)",
+      "group": "scripture",
+      "bytes": 40608,
+      "headings": []
+    },
+    {
+      "path": "reference/scripture--quran--surah-04.md",
+      "title": "Qur'an, Surah 4 (An-Nisa), Palmer translation (1880)",
+      "group": "scripture",
+      "bytes": 40066,
+      "headings": []
+    },
+    {
+      "path": "reference/scripture--quran--surah-05.md",
+      "title": "Qur'an, Surah 5 (Al-Maidah), Palmer translation (1880)",
+      "group": "scripture",
+      "bytes": 31109,
+      "headings": []
+    },
+    {
+      "path": "reference/scripture--quran--surah-19.md",
+      "title": "Qur'an, Surah 19 (Maryam), Palmer translation (1880)",
+      "group": "scripture",
+      "bytes": 12579,
+      "headings": []
+    },
+    {
+      "path": "reference/upstream--README.md",
+      "title": "Jesus Christ: a chronological research dossier, its sources, and an archive",
+      "group": "upstream",
+      "bytes": 7746,
+      "headings": [
+        "Jesus Christ: a chronological research dossier, its sources, and an archive",
+        "The collections",
+        "How the reference layer works",
+        "Build",
+        "Sourcing and licensing"
+      ]
+    },
+    {
+      "path": "reference/witnesses--josephus-antiquities-18.md",
+      "title": "Josephus, Antiquities of the Jews, Book 18",
+      "group": "witnesses",
+      "bytes": 164920,
+      "headings": [
+        "Antiquities of the Jews - Book XVIII"
+      ]
+    },
+    {
+      "path": "reference/witnesses--josephus-antiquities-20.md",
+      "title": "Josephus, Antiquities of the Jews, Book 20",
+      "group": "witnesses",
+      "bytes": 103415,
+      "headings": [
+        "Antiquities of the Jews - Book XX"
+      ]
+    },
+    {
+      "path": "reference/witnesses--lucan-peregrinus.md",
+      "title": "Lucian, The Passing of Peregrinus (The Death of Peregrine)",
+      "group": "witnesses",
+      "bytes": 37683,
+      "headings": [
+        "Chapters",
+        "The Death of Peregrine",
+        "Footnotes"
+      ]
+    },
+    {
+      "path": "reference/witnesses--mara-bar-serapion.md",
+      "title": "The Letter of Mara bar Serapion to his son",
+      "group": "witnesses",
+      "bytes": 16409,
+      "headings": []
+    },
+    {
+      "path": "reference/witnesses--suetonius-claudius-25.md",
+      "title": "Suetonius, Life of Claudius 25",
+      "group": "witnesses",
+      "bytes": 82918,
+      "headings": [
+        "Suetonius, The Lives of the Caesars",
+        "p3 The Life of Claudius",
+        "The Editor's Notes:",
+        "Thayer's Notes:"
+      ]
+    },
+    {
+      "path": "reference/witnesses--tacitus-annals-15-44.md",
+      "title": "Tacitus, Annals 15.44",
+      "group": "witnesses",
+      "bytes": 28126,
+      "headings": [
+        "(Vol. V) Tacitus",
+        "Book XV (continued)",
+        "The Loeb Editor's Notes:",
+        "Thayer's Note:"
+      ]
+    },
+    {
+      "path": "reference/witnesses--talmud-sanhedrin-43a.md",
+      "title": "Babylonian Talmud, Sanhedrin 43a (baraita on the execution of Jesus the Nazarene)",
+      "group": "witnesses",
+      "bytes": 17429,
+      "headings": []
+    },
+    {
+      "path": "reference/witnesses--thallus-phlegon-fragments.md",
+      "title": "Julius Africanus, Extant Fragments of the Chronography (incl. Thallus & Phlegon notices)",
+      "group": "witnesses",
+      "bytes": 41833,
+      "headings": []
+    }
+  ]
+}
