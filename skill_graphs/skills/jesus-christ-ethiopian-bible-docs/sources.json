@@ -2,7 +2,7 @@
   "schema": "skill-graph-sources/v1",
   "name": "jesus-christ-ethiopian-bible-docs",
   "skill_graph_version": "1.0.0",
-  "built_at": "2026-12-12T12:45:36Z",
+  "built_at": "2026-12-12T20:33:30Z",
   "builder_version": "jesus-ethiopian-merge/1.0.0",
   "kg_ingested": false,
   "kg_manifest": null,
@@ -20,9 +20,9 @@
     "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ScriptureTranslation"
   ],
   "stats": {
-    "file_count": 404,
-    "source_count": 6,
-    "total_bytes": 12882718
+    "file_count": 406,
+    "source_count": 8,
+    "total_bytes": 12975182
   },
   "sources": [
     {
@@ -45,8 +45,32 @@
         "dataset_license": "Unlicense"
       },
       "extractor": "json-dataset",
-      "fetched_at": "2026-12-12T12:45:36Z",
-      "doc_count": 55
+      "fetched_at": "2026-12-12T20:33:30Z",
+      "doc_count": 53
+    },
+    {
+      "kind": "web",
+      "uri": "https://archive.org/details/forgotten-books-of-eden-the",
+      "options": {
+        "text": "The Book of the Secrets of Enoch (2 Enoch), in The Forgotten Books of Eden, ed. R. H. Platt, Jr. (Alpha Books, 1926)",
+        "licence": "public domain (published before 1931)",
+        "extraction": "djvu.txt (md5 d0c1650307c6d75d25036bd768e44929); verbatim scan text plus curated OCR corrections verified against archive.org bwb_Y0-DTC-326 and the Wikisource transcription; scan's printed verse division kept"
+      },
+      "extractor": "scan-djvu-text+curated-ocr-corrections",
+      "fetched_at": "2026-12-12T20:33:30Z",
+      "doc_count": 1
+    },
+    {
+      "kind": "web",
+      "uri": "https://ccat.sas.upenn.edu/rak/publics/pseudepig/ParJer-Greek.html",
+      "options": {
+        "text": "Paralipomena of Jeremiah (4 Baruch), Longer Version, Greek",
+        "licence": "public domain",
+        "note": "English translation produced for this graph by an AI agent from this Greek text; not a scholarly critical edition; verse division per the Penn/CCAT Longer Version (9 chapters, 197 verses)"
+      },
+      "extractor": "html-greek+agent-translation",
+      "fetched_at": "2026-12-12T20:33:30Z",
+      "doc_count": 1
     },
     {
       "kind": "web",
@@ -56,7 +80,7 @@
         "licence": "public domain in the USA"
       },
       "extractor": "plain-text",
-      "fetched_at": "2026-12-12T12:45:36Z",
+      "fetched_at": "2026-12-12T20:33:30Z",
       "doc_count": 1
     },
     {
@@ -67,7 +91,7 @@
         "licence": "public domain (published before 1931)"
       },
       "extractor": "html-chapter-pages",
-      "fetched_at": "2026-12-12T12:45:36Z",
+      "fetched_at": "2026-12-12T20:33:30Z",
       "doc_count": 1
     },
     {
@@ -79,7 +103,7 @@
         "note": "Modern devotional/apologetics claim about the 1531 Guadalupe tilma; cited, not reproduced; recorded at the owner's request."
       },
       "extractor": "manual-citation",
-      "fetched_at": "2026-12-12T12:45:36Z",
+      "fetched_at": "2026-12-12T20:33:30Z",
       "doc_count": 1
     },
     {
@@ -89,8 +113,8 @@
         "cards": "canon--ethiopian-canonical-registry, canon--exclusion-ledger, kg--chronology, kg--prophecy, kg--genealogy, kg--christological-titles, kg--geography, kg--interfaith, kg--ancient-witnesses"
       },
       "extractor": "corpus-mining",
-      "fetched_at": "2026-12-12T12:45:36Z",
-      "doc_count": 64
+      "fetched_at": "2026-12-12T20:33:30Z",
+      "doc_count": 66
     }
   ],
   "files": [
@@ -141,13 +165,13 @@
     },
     {
       "path": "reference/canon--ethiopian-canonical-registry.md",
-      "sha256": "sha256:2ab3c756275cf4486182cf9c0e4cc523a4dd4d026d8f20a7a587574cfe4b9de4",
-      "bytes": 13515
+      "sha256": "sha256:45563d9053af16e5096f6fdfe4f57fb3874a9fe9247c748c9b21f1a579c8a483",
+      "bytes": 13623
     },
     {
       "path": "reference/canon--exclusion-ledger.md",
-      "sha256": "sha256:1cbb583c3b7894982ec416db61e0463dffb51ccfc7e57fd5fbc7fd7432ca2291",
-      "bytes": 2150
+      "sha256": "sha256:eae58d1bfa16520791b1baea984c36c75b4a43e023548f6577e4ff328734ae54",
+      "bytes": 1368
     },
     {
       "path": "reference/catalog--master-catalog.md",
@@ -1860,6 +1884,11 @@
       "bytes": 217184
     },
     {
+      "path": "reference/scripture--old-testament--18-2-enoch.md",
+      "sha256": "sha256:ba8b8ee0df9e90e0cc6cadb88eb39338314e6501a049c2203db2854995344915",
+      "bytes": 64078
+    },
+    {
       "path": "reference/scripture--old-testament--19-ezra.md",
       "sha256": "sha256:14eab0d1da9e566ce8d75a0f3621e28fde3a17a04b3303cf26e73d8dc15fe005",
       "bytes": 41508
@@ -1963,6 +1992,11 @@
       "path": "reference/scripture--old-testament--42-letter-of-jeremiah.md",
       "sha256": "sha256:65579c0c674b4db9dda75563cbe269d5e9d0b75a87867109a7b98cd650f7c4a5",
       "bytes": 9769
+    },
+    {
+      "path": "reference/scripture--old-testament--43-4-baruch.md",
+      "sha256": "sha256:af29bc7863671507dc9f9bf4d834674e7afb31e5aedcd0ee1ab6415e28c73f59",
+      "bytes": 29060
     },
     {
       "path": "reference/scripture--old-testament--44-ezekiel.md",

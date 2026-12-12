@@ -17,7 +17,7 @@
     "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ScriptureTranslation"
   ],
   "source_url": "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ",
-  "file_count": 404,
+  "file_count": 406,
   "groups": {
     "archaeology": 9,
     "canon": 2,
@@ -32,7 +32,7 @@
     "provenance": 1,
     "references": 3,
     "registry": 1,
-    "scripture": 87,
+    "scripture": 89,
     "upstream": 1,
     "witnesses": 8
   },
@@ -122,7 +122,7 @@
       "path": "reference/canon--ethiopian-canonical-registry.md",
       "title": "The Ethiopian Orthodox canon: 88-book registry",
       "group": "canon",
-      "bytes": 13515,
+      "bytes": 13623,
       "headings": [
         "The Ethiopian Orthodox canon: 88-book registry"
       ]
@@ -131,7 +131,7 @@
       "path": "reference/canon--exclusion-ledger.md",
       "title": "Exclusion ledger: canon books without a public-domain text",
       "group": "canon",
-      "bytes": 2150,
+      "bytes": 1368,
       "headings": [
         "Exclusion ledger: canon books without a public-domain text"
       ]
@@ -3841,6 +3841,26 @@
       ]
     },
     {
+      "path": "reference/scripture--old-testament--18-2-enoch.md",
+      "title": "The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch",
+      "group": "scripture",
+      "bytes": 64078,
+      "headings": [
+        "The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
       "path": "reference/scripture--old-testament--19-ezra.md",
       "title": "The Book of Ezra",
       "group": "scripture",
@@ -4219,6 +4239,24 @@
       "headings": [
         "The Letter of Jeremiah",
         "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--43-4-baruch.md",
+      "title": "4 Baruch, or Paralipomena of Jeremiah",
+      "group": "scripture",
+      "bytes": 29060,
+      "headings": [
+        "4 Baruch, or Paralipomena of Jeremiah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9"
       ]
     },
     {

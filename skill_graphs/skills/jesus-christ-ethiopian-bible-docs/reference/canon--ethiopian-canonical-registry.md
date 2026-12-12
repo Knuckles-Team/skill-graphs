@@ -30,7 +30,7 @@ Categories: `protocanonical` (books also in the 39-book Western Old Testament), 
 | 15 | The Prayer of Manasses | ethiopian-addition | included | World English Bible | scripture--old-testament--15-prayer-of-manasses.md |
 | 16 | The Book of Jubilees, or The Little Genesis | ethiopian-addition | included | R. H. Charles translation | scripture--old-testament--16-jubilees.md |
 | 17 | The Book of Enoch | ethiopian-addition | included | R. H. Charles translation | scripture--old-testament--17-book-of-enoch.md |
-| 18 | The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch | ethiopian-addition | excluded | 2 Enoch (Slavonic Enoch) | — |
+| 18 | The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch | ethiopian-addition | included | Forgotten Books of Eden 1926 (Platt), scan text | scripture--old-testament--18-2-enoch.md |
 | 19 | The Book of Ezra | protocanonical | included | World English Bible | scripture--old-testament--19-ezra.md |
 | 20 | The Book of Nehemiah | protocanonical | included | World English Bible | scripture--old-testament--20-nehemiah.md |
 | 21 | The First Book of Esdras, or Ezra Kali | ethiopian-addition | included | World English Bible | scripture--old-testament--21-1-esdras.md |
@@ -55,7 +55,7 @@ Categories: `protocanonical` (books also in the 39-book Western Old Testament), 
 | 40 | The Lamentations of Jeremiah | protocanonical | included | World English Bible | scripture--old-testament--40-lamentations.md |
 | 41 | The Book of Baruch | ethiopian-addition | included | World English Bible | scripture--old-testament--41-baruch.md |
 | 42 | The Letter of Jeremiah | ethiopian-addition | included | WEB (Baruch chapter 6) | scripture--old-testament--42-letter-of-jeremiah.md |
-| 43 | 4 Baruch, or Paralipomena of Jeremiah | ethiopian-addition | excluded | 4 Baruch (Paralipomena of Jeremiah) | — |
+| 43 | 4 Baruch, or Paralipomena of Jeremiah | ethiopian-addition | included | agent translation from the PD Greek (Penn CCAT) | scripture--old-testament--43-4-baruch.md |
 | 44 | The Book of Ezekiel | protocanonical | included | World English Bible | scripture--old-testament--44-ezekiel.md |
 | 45 | The Book of Daniel | protocanonical | included | World English Bible | scripture--old-testament--45-daniel.md |
 | 46 | The Song of the Three Holy Children, or The Prayer of Azariah | ethiopian-addition | included | King James Version | scripture--old-testament--46-song-of-the-three.md |
@@ -102,4 +102,4 @@ Categories: `protocanonical` (books also in the 39-book Western Old Testament), 
 | 87 | Revelation | new-testament | included | corpus New Testament (World English Bible text) | scripture--new-testament--27-revelation.md |
 | 88 | The First Epistle of Clement to the Corinthians | apostolic-father | included | Ante-Nicene Fathers vol. 1 (Roberts-Donaldson), via CCEL | fathers--1-clement.md |
 
-**Coverage**: 83 of 88 books carry a public-domain text in this graph; 5 are excluded for lack of a public-domain translation (see `canon--exclusion-ledger.md`). The New Testament (books 61–87) uses the corpus's own World English Bible text; book 88 (1 Clement) uses the Ante-Nicene Fathers text already held in the `fathers` collection.
+**Coverage**: 85 of 88 books carry a public-domain text in this graph; 3 are excluded for lack of a public-domain translation (see `canon--exclusion-ledger.md`). The New Testament (books 61–87) uses the corpus's own World English Bible text; book 88 (1 Clement) uses the Ante-Nicene Fathers text already held in the `fathers` collection.

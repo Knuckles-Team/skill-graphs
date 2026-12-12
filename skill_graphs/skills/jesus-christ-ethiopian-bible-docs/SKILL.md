@@ -2,13 +2,13 @@
 name: jesus-christ-ethiopian-bible-docs
 license: CC0-1.0
 skill_type: graph
-description: "Merged skill-graph of the historical-evidence archive for Jesus of Nazareth and the complete 88-book Ethiopian Orthodox canon: the chronological research dossier (175 life entries, 100 prophecy connections, 238 numbered references), the Old Testament and Ethiopian additions in public-domain translations (World English Bible, KJV Apocrypha, R. H. Charles 1913/1917), the New Testament, 1 Clement (canon book 88), extracanonical and gnostic gospels, the Church Fathers, ancient witnesses, archaeology, and nine mined knowledge graphs (canon registry, exclusion ledger, chronology, prophecy, genealogy, christological titles, geography, interfaith, witnesses)."
+description: "Merged skill-graph of the historical-evidence archive for Jesus of Nazareth and the complete 88-book Ethiopian Orthodox canon: the chronological research dossier (175 life entries, 100 prophecy connections, 238 numbered references), the Old Testament and Ethiopian additions in public-domain translations (World English Bible, KJV Apocrypha, R. H. Charles 1913/1917, the verbatim 1926 Forgotten Books of Eden scan text for 2 Enoch, and an agent translation of 4 Baruch from the Greek), the New Testament, 1 Clement (canon book 88), extracanonical and gnostic gospels, the Church Fathers, ancient witnesses, archaeology, and nine mined knowledge graphs (canon registry, exclusion ledger, chronology, prophecy, genealogy, christological titles, geography, interfaith, witnesses)."
 skill_graph_version: 1.0.0
 source_types: [web, generated]
 source_url: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ"
-built_at: "2026-12-12T12:45:36Z"
+built_at: "2026-12-12T20:33:30Z"
 builder_version: "jesus-ethiopian-merge/1.0.0"
-file_count: 404
+file_count: 406
 kg_ingested: false
 kg_ontology: jesus-christ-ethiopian-bible-docs
 index: index.json
@@ -28,11 +28,13 @@ tags: [docs, reference, jesus-christ, ethiopian-orthodox, ethiopian-canonical, 8
 - King James Version (1769), Apocrypha — Song of the Three, Susanna, Bel and the Dragon
 - R. H. Charles, *The Book of Jubilees* (Clarendon Press, 1913) — via pseudepigrapha.com
 - R. H. Charles, *The Book of Enoch* (SPCK, 1917) — via Project Gutenberg #77935
+- *The Book of the Secrets of Enoch* (2 Enoch): *The Forgotten Books of Eden*, ed. R. H. Platt, Jr. (Alpha Books, 1926) — verbatim text from the archive.org scan (forgotten-books-of-eden-the), with a curated OCR-correction pass
+- *4 Baruch*: fresh English translation from the public-domain Greek (Penn/CCAT Longer Version), produced by an AI agent for this graph
 - 1 Clement: Ante-Nicene Fathers vol. 1 (already in the corpus `fathers` collection)
 
-**Canon coverage**: 83 of the 88 canon books carry a public-domain text here. Five books (2 Enoch, Meqabyan I–III, 4 Baruch) have no verifiable public-domain English translation; they are recorded in `canon--ethiopian-canonical-registry.md` and `canon--exclusion-ledger.md`, and their text lives only in the local-only companion built from the user's Wilson compilation.
+**Canon coverage**: 85 of the 88 canon books carry a public-domain text here. Three books (Meqabyan I–III) have no verifiable public-domain English translation; they are recorded in `canon--ethiopian-canonical-registry.md` and `canon--exclusion-ledger.md`, and their text lives only in the local-only companion built from the user's Wilson compilation.
 
-**Contains**: 404 markdown files.
+**Contains**: 406 markdown files.
 *Last updated: 2026-12-12*
 
 ## 📚 Table of Contents
@@ -87,6 +89,7 @@ tags: [docs, reference, jesus-christ, ethiopian-orthodox, ethiopian-canonical, 8
   - [The Prayer of Manasses](reference/scripture--old-testament--15-prayer-of-manasses.md)
   - [The Book of Jubilees, or The Little Genesis](reference/scripture--old-testament--16-jubilees.md)
   - [The Book of Enoch](reference/scripture--old-testament--17-book-of-enoch.md)
+  - [The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch](reference/scripture--old-testament--18-2-enoch.md)
   - [The Book of Ezra](reference/scripture--old-testament--19-ezra.md)
   - [The Book of Nehemiah](reference/scripture--old-testament--20-nehemiah.md)
   - [The First Book of Esdras, or Ezra Kali](reference/scripture--old-testament--21-1-esdras.md)
@@ -108,6 +111,7 @@ tags: [docs, reference, jesus-christ, ethiopian-orthodox, ethiopian-canonical, 8
   - [The Lamentations of Jeremiah](reference/scripture--old-testament--40-lamentations.md)
   - [The Book of Baruch](reference/scripture--old-testament--41-baruch.md)
   - [The Letter of Jeremiah](reference/scripture--old-testament--42-letter-of-jeremiah.md)
+  - [4 Baruch, or Paralipomena of Jeremiah](reference/scripture--old-testament--43-4-baruch.md)
   - [The Book of Ezekiel](reference/scripture--old-testament--44-ezekiel.md)
   - [The Book of Daniel](reference/scripture--old-testament--45-daniel.md)
   - [The Song of the Three Holy Children, or The Prayer of Azariah](reference/scripture--old-testament--46-song-of-the-three.md)
