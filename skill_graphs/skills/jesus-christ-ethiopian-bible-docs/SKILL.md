@@ -6,7 +6,7 @@ description: "Merged skill-graph of the historical-evidence archive for Jesus of
 skill_graph_version: 1.0.0
 source_types: [web, generated]
 source_url: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ"
-built_at: "2026-12-12T05:44:06Z"
+built_at: "2026-12-12T12:45:36Z"
 builder_version: "jesus-ethiopian-merge/1.0.0"
 file_count: 404
 kg_ingested: false

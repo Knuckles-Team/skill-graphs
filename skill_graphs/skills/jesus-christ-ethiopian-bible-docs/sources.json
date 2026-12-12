@@ -2,7 +2,7 @@
   "schema": "skill-graph-sources/v1",
   "name": "jesus-christ-ethiopian-bible-docs",
   "skill_graph_version": "1.0.0",
-  "built_at": "2026-12-12T05:44:06Z",
+  "built_at": "2026-12-12T12:45:36Z",
   "builder_version": "jesus-ethiopian-merge/1.0.0",
   "kg_ingested": false,
   "kg_manifest": null,
@@ -22,7 +22,7 @@
   "stats": {
     "file_count": 404,
     "source_count": 6,
-    "total_bytes": 12876266
+    "total_bytes": 12882718
   },
   "sources": [
     {
@@ -45,7 +45,7 @@
         "dataset_license": "Unlicense"
       },
       "extractor": "json-dataset",
-      "fetched_at": "2026-12-12T05:44:06Z",
+      "fetched_at": "2026-12-12T12:45:36Z",
       "doc_count": 55
     },
     {
@@ -56,7 +56,7 @@
         "licence": "public domain in the USA"
       },
       "extractor": "plain-text",
-      "fetched_at": "2026-12-12T05:44:06Z",
+      "fetched_at": "2026-12-12T12:45:36Z",
       "doc_count": 1
     },
     {
@@ -67,7 +67,7 @@
         "licence": "public domain (published before 1931)"
       },
       "extractor": "html-chapter-pages",
-      "fetched_at": "2026-12-12T05:44:06Z",
+      "fetched_at": "2026-12-12T12:45:36Z",
       "doc_count": 1
     },
     {
@@ -79,7 +79,7 @@
         "note": "Modern devotional/apologetics claim about the 1531 Guadalupe tilma; cited, not reproduced; recorded at the owner's request."
       },
       "extractor": "manual-citation",
-      "fetched_at": "2026-12-12T05:44:06Z",
+      "fetched_at": "2026-12-12T12:45:36Z",
       "doc_count": 1
     },
     {
@@ -89,7 +89,7 @@
         "cards": "canon--ethiopian-canonical-registry, canon--exclusion-ledger, kg--chronology, kg--prophecy, kg--genealogy, kg--christological-titles, kg--geography, kg--interfaith, kg--ancient-witnesses"
       },
       "extractor": "corpus-mining",
-      "fetched_at": "2026-12-12T05:44:06Z",
+      "fetched_at": "2026-12-12T12:45:36Z",
       "doc_count": 64
     }
   ],
@@ -1586,8 +1586,8 @@
     },
     {
       "path": "reference/kg--interfaith.md",
-      "sha256": "sha256:4ed79df2d448f92263ebaba6494ca16f4e991e0d5a740243735f4e5fb6409dcc",
-      "bytes": 1548
+      "sha256": "sha256:1ef7b93d2c37b7988ff3e63636fbf31fc048b037de91992436f02a95057f58bf",
+      "bytes": 8000
     },
     {
       "path": "reference/kg--prophecy.md",
