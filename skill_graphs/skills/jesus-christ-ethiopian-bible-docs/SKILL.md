@@ -6,9 +6,9 @@ description: "Merged skill-graph of the historical-evidence archive for Jesus of
 skill_graph_version: 1.0.0
 source_types: [web, generated]
 source_url: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ"
-built_at: "2026-12-12T04:24:56Z"
+built_at: "2026-12-12T05:44:06Z"
 builder_version: "jesus-ethiopian-merge/1.0.0"
-file_count: 403
+file_count: 404
 kg_ingested: false
 kg_ontology: jesus-christ-ethiopian-bible-docs
 index: index.json
@@ -32,7 +32,7 @@ tags: [docs, reference, jesus-christ, ethiopian-orthodox, ethiopian-canonical, 8
 
 **Canon coverage**: 83 of the 88 canon books carry a public-domain text here. Five books (2 Enoch, Meqabyan I–III, 4 Baruch) have no verifiable public-domain English translation; they are recorded in `canon--ethiopian-canonical-registry.md` and `canon--exclusion-ledger.md`, and their text lives only in the local-only companion built from the user's Wilson compilation.
 
-**Contains**: 403 markdown files.
+**Contains**: 404 markdown files.
 *Last updated: 2026-12-12*
 
 ## 📚 Table of Contents
@@ -197,6 +197,9 @@ tags: [docs, reference, jesus-christ, ethiopian-orthodox, ethiopian-canonical, 8
   - [Tacitus, Annals 15.44](reference/witnesses--tacitus-annals-15-44.md)
   - [Babylonian Talmud, Sanhedrin 43a (baraita on the execution of Jesus the Nazarene)](reference/witnesses--talmud-sanhedrin-43a.md)
   - [Julius Africanus, Extant Fragments of the Chronography (incl. Thallus & Phlegon notices)](reference/witnesses--thallus-phlegon-fragments.md)
+
+- 📁 **modern — modern devotional and apologetics claims, cited for completeness (not ancient evidence)**
+  - [Our Lady of Guadalupe: the tilma claim in modern apologetics (Truthly video)](reference/modern--guadalupe-tilma-claim.md)
 
 - 📁 **citations — the 238-entry reference register of the dossier**
   - [A01 — NASSCAL, e-Clavis: Christian Apocrypha](reference/citations--A01.md)

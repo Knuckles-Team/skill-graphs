@@ -2,7 +2,7 @@
   "schema": "skill-graph-sources/v1",
   "name": "jesus-christ-ethiopian-bible-docs",
   "skill_graph_version": "1.0.0",
-  "built_at": "2026-12-12T04:24:56Z",
+  "built_at": "2026-12-12T05:44:06Z",
   "builder_version": "jesus-ethiopian-merge/1.0.0",
   "kg_ingested": false,
   "kg_manifest": null,
@@ -20,9 +20,9 @@
     "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ScriptureTranslation"
   ],
   "stats": {
-    "file_count": 403,
-    "source_count": 5,
-    "total_bytes": 12873658
+    "file_count": 404,
+    "source_count": 6,
+    "total_bytes": 12876266
   },
   "sources": [
     {
@@ -45,7 +45,7 @@
         "dataset_license": "Unlicense"
       },
       "extractor": "json-dataset",
-      "fetched_at": "2026-12-12T04:24:56Z",
+      "fetched_at": "2026-12-12T05:44:06Z",
       "doc_count": 55
     },
     {
@@ -56,7 +56,7 @@
         "licence": "public domain in the USA"
       },
       "extractor": "plain-text",
-      "fetched_at": "2026-12-12T04:24:56Z",
+      "fetched_at": "2026-12-12T05:44:06Z",
       "doc_count": 1
     },
     {
@@ -67,7 +67,19 @@
         "licence": "public domain (published before 1931)"
       },
       "extractor": "html-chapter-pages",
-      "fetched_at": "2026-12-12T04:24:56Z",
+      "fetched_at": "2026-12-12T05:44:06Z",
+      "doc_count": 1
+    },
+    {
+      "kind": "web",
+      "uri": "https://www.youtube.com/watch?v=S49wNu45Bw8",
+      "options": {
+        "channel": "Truthly (youtube.com/@truthlystudios)",
+        "video": "This Image Is Scientifically Impossible (Our Lady of Guadalupe), 22:04, posted about 2026-12-09",
+        "note": "Modern devotional/apologetics claim about the 1531 Guadalupe tilma; cited, not reproduced; recorded at the owner's request."
+      },
+      "extractor": "manual-citation",
+      "fetched_at": "2026-12-12T05:44:06Z",
       "doc_count": 1
     },
     {
@@ -77,7 +89,7 @@
         "cards": "canon--ethiopian-canonical-registry, canon--exclusion-ledger, kg--chronology, kg--prophecy, kg--genealogy, kg--christological-titles, kg--geography, kg--interfaith, kg--ancient-witnesses"
       },
       "extractor": "corpus-mining",
-      "fetched_at": "2026-12-12T04:24:56Z",
+      "fetched_at": "2026-12-12T05:44:06Z",
       "doc_count": 64
     }
   ],
@@ -1591,6 +1603,11 @@
       "path": "reference/legal--pliny-trajan-letters-10-96-97.md",
       "sha256": "sha256:dd717ad717a07fc7c91f521264d5283cf64695562ef2c6f8ebd013867bbbb88f",
       "bytes": 49005
+    },
+    {
+      "path": "reference/modern--guadalupe-tilma-claim.md",
+      "sha256": "sha256:0c0f0e9c8a91ad8740ededa31b7d7b3654eee2f3407a8f39bf00e7cf4b2fa357",
+      "bytes": 2608
     },
     {
       "path": "reference/provenance.md",
