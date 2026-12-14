@@ -39,9 +39,9 @@ Categories: `protocanonical` (books also in the 39-book Western Old Testament), 
 | 24 | The Book of Judith | ethiopian-addition | included | World English Bible | scripture--old-testament--24-judith.md |
 | 25 | The Book of Esther | protocanonical | included | World English Bible | scripture--old-testament--25-esther.md |
 | 26 | Additions to Esther, translated from the Greek Septuagint | ethiopian-addition | included | World English Bible | scripture--old-testament--26-additions-to-esther.md |
-| 27 | The Book of Meqabyan I | ethiopian-addition | excluded | Meqabyan I | — |
-| 28 | The Book of Meqabyan II | ethiopian-addition | excluded | Meqabyan II | — |
-| 29 | The Book of Meqabyan III | ethiopian-addition | excluded | Meqabyan III | — |
+| 27 | The Book of Meqabyan I | ethiopian-addition | included | agent translation from our digitized Ge'ez base (EMML 515 + EMML 652) | scripture--old-testament--27-meqabyan-i.md |
+| 28 | The Book of Meqabyan II | ethiopian-addition | included | agent translation from our digitized Ge'ez base (EMML 515 + EMML 652) | scripture--old-testament--28-meqabyan-ii.md |
+| 29 | The Book of Meqabyan III | ethiopian-addition | included | agent translation from our digitized Ge'ez base (EMML 515 + EMML 652) | scripture--old-testament--29-meqabyan-iii.md |
 | 30 | The Book of Job | protocanonical | included | World English Bible | scripture--old-testament--30-job.md |
 | 31 | The Psalms | protocanonical | included | World English Bible | scripture--old-testament--31-psalms.md |
 | 32 | Psalm 151 | ethiopian-addition | included | World English Bible | scripture--old-testament--32-psalm-151.md |
@@ -102,4 +102,5 @@ Categories: `protocanonical` (books also in the 39-book Western Old Testament), 
 | 87 | Revelation | new-testament | included | corpus New Testament (World English Bible text) | scripture--new-testament--27-revelation.md |
 | 88 | The First Epistle of Clement to the Corinthians | apostolic-father | included | Ante-Nicene Fathers vol. 1 (Roberts-Donaldson), via CCEL | fathers--1-clement.md |
 
-**Coverage**: 85 of 88 books carry a public-domain text in this graph; 3 are excluded for lack of a public-domain translation (see `canon--exclusion-ledger.md`). The New Testament (books 61–87) uses the corpus's own World English Bible text; book 88 (1 Clement) uses the Ante-Nicene Fathers text already held in the `fathers` collection.
+**Coverage**: 88 of 88 books carry a text in this graph. Meqabyan I–III (books 27–29) are fresh agent translations from our digitized Ge'ez base witness (EMML 515, with the EMML 652 gap witness for 2 Meqabyan 20:1–21:3), so no book is excluded. 
+ The New Testament (books 61–87) uses the corpus's own World English Bible text; book 88 (1 Clement) uses the Ante-Nicene Fathers text already held in the `fathers` collection.

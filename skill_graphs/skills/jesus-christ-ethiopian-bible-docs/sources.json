@@ -2,7 +2,7 @@
   "schema": "skill-graph-sources/v1",
   "name": "jesus-christ-ethiopian-bible-docs",
   "skill_graph_version": "1.0.0",
-  "built_at": "2026-12-12T20:33:30Z",
+  "built_at": "2026-12-14T05:34:45Z",
   "builder_version": "jesus-ethiopian-merge/1.0.0",
   "kg_ingested": false,
   "kg_manifest": null,
@@ -20,9 +20,9 @@
     "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ScriptureTranslation"
   ],
   "stats": {
-    "file_count": 406,
-    "source_count": 8,
-    "total_bytes": 12975182
+    "file_count": 409,
+    "source_count": 9,
+    "total_bytes": 13254201
   },
   "sources": [
     {
@@ -45,7 +45,7 @@
         "dataset_license": "Unlicense"
       },
       "extractor": "json-dataset",
-      "fetched_at": "2026-12-12T20:33:30Z",
+      "fetched_at": "2026-12-14T05:34:45Z",
       "doc_count": 53
     },
     {
@@ -57,7 +57,7 @@
         "extraction": "djvu.txt (md5 d0c1650307c6d75d25036bd768e44929); verbatim scan text plus curated OCR corrections verified against archive.org bwb_Y0-DTC-326 and the Wikisource transcription; scan's printed verse division kept"
       },
       "extractor": "scan-djvu-text+curated-ocr-corrections",
-      "fetched_at": "2026-12-12T20:33:30Z",
+      "fetched_at": "2026-12-14T05:34:45Z",
       "doc_count": 1
     },
     {
@@ -69,8 +69,20 @@
         "note": "English translation produced for this graph by an AI agent from this Greek text; not a scholarly critical edition; verse division per the Penn/CCAT Longer Version (9 chapters, 197 verses)"
       },
       "extractor": "html-greek+agent-translation",
-      "fetched_at": "2026-12-12T20:33:30Z",
+      "fetched_at": "2026-12-14T05:34:45Z",
       "doc_count": 1
+    },
+    {
+      "kind": "web",
+      "uri": "https://www.vhmml.org/readingRoom/view/202354",
+      "options": {
+        "text": "Meqabyan I-III, Ge'ez base witness EMML 515 (vHMML record 202354, 154 canvases), with EMML 652 (record 202935, 164 canvases) as gap witness for 2 Meqabyan 20:1-21:3; collation keys: BetaMasaheft LIT1819 Maccabees edition (verification only)",
+        "licence": "images CC BY-NC via vHMML (research intermediates, NOT redistributed); underlying Ge'ez text ancient / public domain; English renderings are new agent works, public domain",
+        "note": "Digitized under the owner's authenticated vHMML account for internal research; English translations produced for this graph by an AI agent directly from the Ge'ez manuscript text; no published/compiled English version was used"
+      },
+      "extractor": "iiif-manifest+agent-translation",
+      "fetched_at": "2026-12-14T05:34:45Z",
+      "doc_count": 3
     },
     {
       "kind": "web",
@@ -80,7 +92,7 @@
         "licence": "public domain in the USA"
       },
       "extractor": "plain-text",
-      "fetched_at": "2026-12-12T20:33:30Z",
+      "fetched_at": "2026-12-14T05:34:45Z",
       "doc_count": 1
     },
     {
@@ -91,7 +103,7 @@
         "licence": "public domain (published before 1931)"
       },
       "extractor": "html-chapter-pages",
-      "fetched_at": "2026-12-12T20:33:30Z",
+      "fetched_at": "2026-12-14T05:34:45Z",
       "doc_count": 1
     },
     {
@@ -103,7 +115,7 @@
         "note": "Modern devotional/apologetics claim about the 1531 Guadalupe tilma; cited, not reproduced; recorded at the owner's request."
       },
       "extractor": "manual-citation",
-      "fetched_at": "2026-12-12T20:33:30Z",
+      "fetched_at": "2026-12-14T05:34:45Z",
       "doc_count": 1
     },
     {
@@ -113,8 +125,8 @@
         "cards": "canon--ethiopian-canonical-registry, canon--exclusion-ledger, kg--chronology, kg--prophecy, kg--genealogy, kg--christological-titles, kg--geography, kg--interfaith, kg--ancient-witnesses"
       },
       "extractor": "corpus-mining",
-      "fetched_at": "2026-12-12T20:33:30Z",
-      "doc_count": 66
+      "fetched_at": "2026-12-14T05:34:45Z",
+      "doc_count": 69
     }
   ],
   "files": [
@@ -165,13 +177,13 @@
     },
     {
       "path": "reference/canon--ethiopian-canonical-registry.md",
-      "sha256": "sha256:45563d9053af16e5096f6fdfe4f57fb3874a9fe9247c748c9b21f1a579c8a483",
-      "bytes": 13623
+      "sha256": "sha256:148fca35967f02c2d75b3bfe8c6cefbe9a599a26415c8de89c19cde2d624d474",
+      "bytes": 14008
     },
     {
       "path": "reference/canon--exclusion-ledger.md",
-      "sha256": "sha256:eae58d1bfa16520791b1baea984c36c75b4a43e023548f6577e4ff328734ae54",
-      "bytes": 1368
+      "sha256": "sha256:c8762ffda6d2f584ca878d12051f82c09fa04b9a8b8fb1686c1a74b91f7169fc",
+      "bytes": 1274
     },
     {
       "path": "reference/catalog--master-catalog.md",
@@ -1927,6 +1939,21 @@
       "path": "reference/scripture--old-testament--26-additions-to-esther.md",
       "sha256": "sha256:af61854328590c397e6db2a171e89d49b90b7e74c5931280b9eb245a737053e3",
       "bytes": 41269
+    },
+    {
+      "path": "reference/scripture--old-testament--27-meqabyan-i.md",
+      "sha256": "sha256:1e93a9ad52b89cdfca46cf03ff85c6957724d52cdd57d37d0088fa62c75cd33b",
+      "bytes": 147750
+    },
+    {
+      "path": "reference/scripture--old-testament--28-meqabyan-ii.md",
+      "sha256": "sha256:f29a4c1e58da90b0ffeaee8b790b5701167f82da8c32ae06663750b67b286bc4",
+      "bytes": 86946
+    },
+    {
+      "path": "reference/scripture--old-testament--29-meqabyan-iii.md",
+      "sha256": "sha256:93ad3cf9bb59a849f8233059974cf3f4cc7cc43e52cf5cd9a16cc2884a676985",
+      "bytes": 44032
     },
     {
       "path": "reference/scripture--old-testament--30-job.md",

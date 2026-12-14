@@ -6,9 +6,9 @@ description: "Merged skill-graph of the historical-evidence archive for Jesus of
 skill_graph_version: 1.0.0
 source_types: [web, generated]
 source_url: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ"
-built_at: "2026-12-12T20:33:30Z"
+built_at: "2026-12-14T05:34:45Z"
 builder_version: "jesus-ethiopian-merge/1.0.0"
-file_count: 406
+file_count: 409
 kg_ingested: false
 kg_ontology: jesus-christ-ethiopian-bible-docs
 index: index.json
@@ -34,8 +34,8 @@ tags: [docs, reference, jesus-christ, ethiopian-orthodox, ethiopian-canonical, 8
 
 **Canon coverage**: 85 of the 88 canon books carry a public-domain text here. Three books (Meqabyan I–III) have no verifiable public-domain English translation; they are recorded in `canon--ethiopian-canonical-registry.md` and `canon--exclusion-ledger.md`, and their text lives only in the local-only companion built from the user's Wilson compilation.
 
-**Contains**: 406 markdown files.
-*Last updated: 2026-12-12*
+**Contains**: 409 markdown files.
+*Last updated: 2026-12-14*
 
 ## 📚 Table of Contents
 
@@ -98,6 +98,9 @@ tags: [docs, reference, jesus-christ, ethiopian-orthodox, ethiopian-canonical, 8
   - [The Book of Judith](reference/scripture--old-testament--24-judith.md)
   - [The Book of Esther](reference/scripture--old-testament--25-esther.md)
   - [Additions to Esther, translated from the Greek Septuagint](reference/scripture--old-testament--26-additions-to-esther.md)
+  - [The Book of Meqabyan I](reference/scripture--old-testament--27-meqabyan-i.md)
+  - [The Book of Meqabyan II](reference/scripture--old-testament--28-meqabyan-ii.md)
+  - [The Book of Meqabyan III](reference/scripture--old-testament--29-meqabyan-iii.md)
   - [The Book of Job](reference/scripture--old-testament--30-job.md)
   - [The Psalms](reference/scripture--old-testament--31-psalms.md)
   - [Psalm 151](reference/scripture--old-testament--32-psalm-151.md)

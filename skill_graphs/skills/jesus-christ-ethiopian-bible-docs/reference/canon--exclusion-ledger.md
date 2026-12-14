@@ -7,12 +7,6 @@ license: "Public domain"
 
 # Exclusion ledger: canon books without a public-domain text
 
-Three of the 88 canon books have no public-domain English translation that could be verified and redistributed under this graph's licence. They are recorded here with the reason for exclusion and the local-only disposition. Their structural data (canonical position, title, category) is public; their text is not.
+**No canon book is currently excluded** — all 88 books carry a text in this graph.
 
-| # | Book | Reason | Disposition |
-|---|------|--------|-------------|
-| 27 | Meqabyan I | The Meqabyan are Ethiopian-original works with no English translation older than the 2024 Wilson compilation (Asher Wilson, Holy Word Press), which is commercial and copyrighted. Kept in the local-only companion. | Local-only companion |
-| 28 | Meqabyan II | See Meqabyan I. Kept in the local-only companion. | Local-only companion |
-| 29 | Meqabyan III | See Meqabyan I. Kept in the local-only companion. | Local-only companion |
-
-The local-only companion is built from the user's own copy of the Wilson compilation (Asher Wilson, *The Complete Ethiopian Bible in English: 88 Scriptures*, Holy Word Press, 2024 — commercial, copyrighted) and is not part of this redistributable graph. Its full text extraction is retained outside the repository.
+History: Meqabyan I–III (books 27–29) were originally recorded here as excluded, because the Meqabyan are Ethiopian-original works with no English translation older than the 2024 Wilson compilation (Asher Wilson, Holy Word Press), which is commercial and copyrighted. In December 2026 that exclusion was lifted: fresh agent translations were produced for this graph directly from the Ge'ez manuscripts — base witness EMML 515 (vHMML Reading Room record 202354), digitized under the owner's authenticated vHMML account for internal research, with the EMML 652 gap witness (record 202935) covering 2 Meqabyan 20:1–21:3. The Ge'ez base text is ancient and public domain; the English renderings are new works made for this graph and are released as public domain. The Wilson compilation was not used at any point. The digitized manuscript images themselves are research intermediates (© the holding libraries via vHMML, CC BY-NC) and are not redistributed in this graph.

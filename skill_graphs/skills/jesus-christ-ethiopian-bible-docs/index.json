@@ -17,7 +17,7 @@
     "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ScriptureTranslation"
   ],
   "source_url": "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ",
-  "file_count": 406,
+  "file_count": 409,
   "groups": {
     "archaeology": 9,
     "canon": 2,
@@ -32,7 +32,7 @@
     "provenance": 1,
     "references": 3,
     "registry": 1,
-    "scripture": 89,
+    "scripture": 92,
     "upstream": 1,
     "witnesses": 8
   },
@@ -122,7 +122,7 @@
       "path": "reference/canon--ethiopian-canonical-registry.md",
       "title": "The Ethiopian Orthodox canon: 88-book registry",
       "group": "canon",
-      "bytes": 13623,
+      "bytes": 14008,
       "headings": [
         "The Ethiopian Orthodox canon: 88-book registry"
       ]
@@ -131,7 +131,7 @@
       "path": "reference/canon--exclusion-ledger.md",
       "title": "Exclusion ledger: canon books without a public-domain text",
       "group": "canon",
-      "bytes": 1368,
+      "bytes": 1274,
       "headings": [
         "Exclusion ledger: canon books without a public-domain text"
       ]
@@ -4003,6 +4003,65 @@
       "bytes": 41269,
       "headings": [
         "Additions to Esther, translated from the Greek Septuagint",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--27-meqabyan-i.md",
+      "title": "The Book of Meqabyan I",
+      "group": "scripture",
+      "bytes": 147750,
+      "headings": [
+        "The Book of Meqabyan I",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--28-meqabyan-ii.md",
+      "title": "The Book of Meqabyan II",
+      "group": "scripture",
+      "bytes": 86946,
+      "headings": [
+        "The Book of Meqabyan II",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--29-meqabyan-iii.md",
+      "title": "The Book of Meqabyan III",
+      "group": "scripture",
+      "bytes": 44032,
+      "headings": [
+        "The Book of Meqabyan III",
         "Chapter 1",
         "Chapter 2",
         "Chapter 3",
