@@ -46,7 +46,7 @@ python3 -m http.server -d docs 8123   # then open http://127.0.0.1:8123/
 | [references](collections/references/) | 238 | `refs.json` (exact link destinations from the PDF), `links.json` (mirrored entries), `links-report.md` (the verified match for each) |
 <!-- collections:end -->
 
-Also: [the gospel registry](collections/registry/gospel-registry.md), a register of 52 gospels and gospel-type texts with dates, manuscripts, ancient verdicts, and canonical status by tradition.
+Also: [the gospel registry](registry--gospel-registry.md), a register of 52 gospels and gospel-type texts with dates, manuscripts, ancient verdicts, and canonical status by tradition.
 
 ## How the reference layer works
 
@@ -84,7 +84,7 @@ Mirrored texts are public domain: the World English Bible (public domain; "World
 
 Two exceptions are labelled in their own metadata and in the site:
 
-- **Talmud, Sanhedrin 43a** ([collections/witnesses/talmud-sanhedrin-43a.md](collections/witnesses/talmud-sanhedrin-43a.md)) is the William Davidson edition, **CC BY-NC 4.0**. The public-domain English translation of Sanhedrin (Rodkinson, 1918) omits this passage entirely.
+- **Talmud, Sanhedrin 43a** ([collections/witnesses/talmud-sanhedrin-43a.md](witnesses--talmud-sanhedrin-43a.md)) is the William Davidson edition, **CC BY-NC 4.0**. The public-domain English translation of Sanhedrin (Rodkinson, 1918) omits this passage entirely.
 - **Holy See documents are linked, not copied.** Nostra aetate, Dilexit nos, the 2024 norms on alleged supernatural phenomena, the 1994 Common Christological Declaration, and the Catechism paragraphs are recorded as citation cards with a summary and a link to vatican.va. The Vatican asserts copyright over its documents, so no full text is mirrored here.
 
 Copyrighted scholarship is **linked, never copied**. Museum and archaeology entries are original summaries written for this archive, with links to the holding institution; no inscription text or photograph is reproduced where its translation or image is still in copyright.

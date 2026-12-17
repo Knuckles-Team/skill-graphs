@@ -2,48 +2,105 @@
 name: jesus-christ-ethiopian-bible-docs
 license: CC0-1.0
 skill_type: graph
-description: "Merged skill-graph of the historical-evidence archive for Jesus of Nazareth and the complete 88-book Ethiopian Orthodox canon: the chronological research dossier (175 life entries, 100 prophecy connections, 238 numbered references), the Old Testament and Ethiopian additions in public-domain translations (World English Bible, KJV Apocrypha, R. H. Charles 1913/1917, the verbatim 1926 Forgotten Books of Eden scan text for 2 Enoch, and an agent translation of 4 Baruch from the Greek), the New Testament, 1 Clement (canon book 88), extracanonical and gnostic gospels, the Church Fathers, ancient witnesses, archaeology, and nine mined knowledge graphs (canon registry, exclusion ledger, chronology, prophecy, genealogy, christological titles, geography, interfaith, witnesses)."
+description: "Merged skill-graph of the historical-evidence archive for Jesus of Nazareth and the Bible of the Ethiopian Orthodox Tewahedo Church as published by the Open Ethiopian Bible (81-book canon, plus broader-canon and supplementary texts): the chronological research dossier (175 life entries, 100 prophecy connections, 238 numbered references), 91 Bible files mirrored from the Open Ethiopian Bible (World English Bible, R. H. Charles 1913/1917, Meqabyan I-III translated from the Ge'ez and 4 Baruch translated from the Greek by Audel Rouhi, the Te'ezaz of the Sinodos, a Syriac parallel to the Book of the Covenant, the Ethiopic Didascalia, and the non-canonical 2 Enoch and 1 Clement), extracanonical and gnostic gospels, the Church Fathers, ancient witnesses, archaeology, and nine mined knowledge graphs (canon registry, exclusion ledger, chronology, prophecy, genealogy, christological titles, geography, interfaith, witnesses)."
 skill_graph_version: 1.0.0
 source_types: [web, generated]
 source_url: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ"
 built_at: "2026-12-14T05:34:45Z"
 builder_version: "jesus-ethiopian-merge/1.0.0"
-file_count: 409
+file_count: 412
 kg_ingested: false
 kg_ontology: jesus-christ-ethiopian-bible-docs
 index: index.json
 categories: [Documentation, Knowledge Base, Reference]
-tags: [docs, reference, jesus-christ, ethiopian-orthodox, ethiopian-canonical, 88-book-bible, knowledge-graph, biblical-studies, historical-evidence]
+tags: [docs, reference, jesus-christ, ethiopian-orthodox, ethiopian-canonical, 81-book-canon, open-ethiopian-bible, knowledge-graph, biblical-studies, historical-evidence]
 ---
 
 # jesus-christ-ethiopian-bible-docs
 
-> Merged skill-graph: the historical-evidence archive for Jesus of Nazareth plus the complete 88-book Ethiopian Orthodox canon, rebuilt from public-domain sources after the upstream graph was removed for licence violations.
+> Merged skill-graph: the historical-evidence archive for Jesus of Nazareth plus the Bible of the Ethiopian Orthodox Tewahedo Church, rebuilt from public-domain sources after the upstream graph was removed for licence violations.
 
 **Original evidence sources**:
 - [https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ](https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ) (pinned commit 00f96e5f9df5; markdown bodies verbatim, provenance folded into frontmatter)
 
-**Canon text sources (all public domain)**:
-- World English Bible (Old Testament + Ethiopian additions) — via the swvincent/BibleInJson dataset (Unlicense)
-- King James Version (1769), Apocrypha — Song of the Three, Susanna, Bel and the Dragon
-- R. H. Charles, *The Book of Jubilees* (Clarendon Press, 1913) — via pseudepigrapha.com
-- R. H. Charles, *The Book of Enoch* (SPCK, 1917) — via Project Gutenberg #77935
-- *The Book of the Secrets of Enoch* (2 Enoch): *The Forgotten Books of Eden*, ed. R. H. Platt, Jr. (Alpha Books, 1926) — verbatim text from the archive.org scan (forgotten-books-of-eden-the), with a curated OCR-correction pass
-- *4 Baruch*: fresh English translation from the public-domain Greek (Penn/CCAT Longer Version), produced by an AI agent for this graph
-- 1 Clement: Ante-Nicene Fathers vol. 1 (already in the corpus `fathers` collection)
+**Bible text source**: the [Open Ethiopian Bible](https://github.com/Knucklessg1/open-ethiopian-bible), a public-domain (CC0 1.0) English Bible following the Ethiopian Orthodox Tewahedo canon. Every `scripture--old-testament--*`, `scripture--new-testament--*`, `scripture--broader-canon--*` and `scripture--supplementary--*` file mirrors one book file of that repository, text unchanged; its frontmatter (`canon_book`, `canonical_section`, `ethiopian_canon_order`, `ethiopian_canon`, `text_source`, `license`, `chapters`, `words`, `note`) is copied and `source_repo`, `source_commit` and `source_path` record where it came from. The files are regenerated with `python scripts/sync_open_ethiopian_bible.py <checkout>`, which also rebuilds the canon registry, the Bible-texts table of `provenance.md`, `index.json` and `sources.json`. Each file's `text_source` names its edition:
+- World English Bible (public domain), via the swvincent/BibleInJson dataset — most of the Old Testament and all 27 New Testament books
+- R. H. Charles, *The Book of Jubilees* (1913) and *The Book of Enoch* (1917)
+- Meqabyan I–III: translated from the Ge'ez by Audel Rouhi (Ge'ez base: the Beta maṣāḥǝft text, records LIT1819, LIT5840 and LIT5839); 4 Baruch: translated from the Greek by Audel Rouhi (Penn/CCAT Greek text). Both are dedicated to the public domain (CC0 1.0) and pending independent review.
+- Broader canon: the Te'ezaz of the Sinodos (G. W. Horner, 1904), *The Testament of Our Lord* as a Syriac parallel to the Book of the Covenant (Cooper and Maclean, 1902), the Ethiopic Didascalia (J. M. Harden, 1920)
+- Supplementary, outside the canon: 2 Enoch (*The Forgotten Books of Eden*, ed. R. H. Platt, 1926) and the Greek First Epistle of Clement (Ante-Nicene Fathers, vol. 1)
 
-**Canon coverage**: 85 of the 88 canon books carry a public-domain text here. Three books (Meqabyan I–III) have no verifiable public-domain English translation; they are recorded in `canon--ethiopian-canonical-registry.md` and `canon--exclusion-ledger.md`, and their text lives only in the local-only companion built from the user's Wilson compilation.
+**Canon**: the Ethiopian Orthodox Tewahedo canon has 81 books, counted by scholars as 54 Old Testament and 27 New Testament books, and by the church as 46 Old Testament and 35 New Testament books (the church's New Testament count includes eight church-order books, the *broader canon*). `canon--ethiopian-canonical-registry.md` lists every Bible file with its `canon_book`, section, canon status and text source; 2 Enoch and the Greek 1 Clement are listed there as outside the canon. `canon--exclusion-ledger.md` lists the canon books that still have no English text: Josippon, the Ethiopic Clement (*Qälēmentos*), three of the four books of the Sinodos, and the Ge'ez Book of the Covenant itself.
 
-**Contains**: 409 markdown files.
-*Last updated: 2026-12-14*
+**Contains**: 412 markdown files.
+*Last updated: 2026-12-17*
 
 ## 📚 Table of Contents
 
-- 📁 **canon — the 88-book Ethiopian Orthodox canon registry and exclusion ledger**
-  - [The Ethiopian Orthodox canon: 88-book registry](reference/canon--ethiopian-canonical-registry.md)
-  - [Exclusion ledger: canon books without a public-domain text](reference/canon--exclusion-ledger.md)
+- 📁 **canon — the Ethiopian Orthodox canon registry and exclusion ledger**
+  - [The Ethiopian Orthodox canon: registry](reference/canon--ethiopian-canonical-registry.md)
+  - [Exclusion ledger: canon books without an English text](reference/canon--exclusion-ledger.md)
 
-- 📁 **scripture — the Ethiopian canon's public-domain texts (Old Testament, Ethiopian additions, New Testament, Qur'an)**
+- 📁 **scripture — the Open Ethiopian Bible (Old Testament, New Testament, broader canon, supplementary) and the Qur'an surahs**
+  - [The First Book of Moses, Genesis](reference/scripture--old-testament--01-genesis.md)
+  - [The Second Book of Moses, Exodus](reference/scripture--old-testament--02-exodus.md)
+  - [The Third Book of Moses, Leviticus](reference/scripture--old-testament--03-leviticus.md)
+  - [The Fourth Book of Moses, Numbers](reference/scripture--old-testament--04-numbers.md)
+  - [The Fifth Book of Moses, Deuteronomy](reference/scripture--old-testament--05-deuteronomy.md)
+  - [The Book of Joshua](reference/scripture--old-testament--06-joshua.md)
+  - [The Book of Judges](reference/scripture--old-testament--07-judges.md)
+  - [The Book of Ruth](reference/scripture--old-testament--08-ruth.md)
+  - [The First Book of Samuel](reference/scripture--old-testament--09-1-samuel.md)
+  - [The Second Book of Samuel](reference/scripture--old-testament--10-2-samuel.md)
+  - [The First Book of Kings](reference/scripture--old-testament--11-1-kings.md)
+  - [The Second Book of Kings](reference/scripture--old-testament--12-2-kings.md)
+  - [The First Book of Chronicles](reference/scripture--old-testament--13-1-chronicles.md)
+  - [The Second Book of Chronicles](reference/scripture--old-testament--14-2-chronicles.md)
+  - [The Prayer of Manasses](reference/scripture--old-testament--15-prayer-of-manasses.md)
+  - [The Book of Jubilees, or The Little Genesis](reference/scripture--old-testament--16-jubilees.md)
+  - [The Book of Enoch](reference/scripture--old-testament--17-book-of-enoch.md)
+  - [The Book of Ezra](reference/scripture--old-testament--18-ezra.md)
+  - [The Book of Nehemiah](reference/scripture--old-testament--19-nehemiah.md)
+  - [The First Book of Esdras, or Ezra Kali](reference/scripture--old-testament--20-1-esdras.md)
+  - [The Second Book of Esdras, or Ezra Sutu'el](reference/scripture--old-testament--21-2-esdras.md)
+  - [The Book of Tobit](reference/scripture--old-testament--22-tobit.md)
+  - [The Book of Judith](reference/scripture--old-testament--23-judith.md)
+  - [Esther (Hebrew text)](reference/scripture--old-testament--24-esther.md)
+  - [Esther (Greek text, including the Additions)](reference/scripture--old-testament--25-additions-to-esther.md)
+  - [The Book of Meqabyan I](reference/scripture--old-testament--26-meqabyan-i.md)
+  - [The Book of Meqabyan II](reference/scripture--old-testament--27-meqabyan-ii.md)
+  - [The Book of Meqabyan III](reference/scripture--old-testament--28-meqabyan-iii.md)
+  - [The Book of Job](reference/scripture--old-testament--29-job.md)
+  - [The Psalms](reference/scripture--old-testament--30-psalms.md)
+  - [Psalm 151](reference/scripture--old-testament--31-psalm-151.md)
+  - [The Proverbs](reference/scripture--old-testament--32-proverbs.md)
+  - [The Wisdom of Solomon](reference/scripture--old-testament--33-wisdom-of-solomon.md)
+  - [Ecclesiastes or, The Preacher](reference/scripture--old-testament--34-ecclesiastes.md)
+  - [The Song of Songs, or Song of Solomon](reference/scripture--old-testament--35-song-of-songs.md)
+  - [The Wisdom of Jesus the Son of Sirach, or Ecclesiasticus](reference/scripture--old-testament--36-sirach.md)
+  - [The Book of the Prophet Isaiah](reference/scripture--old-testament--37-isaiah.md)
+  - [The Book of Jeremiah](reference/scripture--old-testament--38-jeremiah.md)
+  - [The Lamentations of Jeremiah](reference/scripture--old-testament--39-lamentations.md)
+  - [The Book of Baruch](reference/scripture--old-testament--40-baruch.md)
+  - [The Letter of Jeremiah](reference/scripture--old-testament--41-letter-of-jeremiah.md)
+  - [4 Baruch, or Paralipomena of Jeremiah](reference/scripture--old-testament--42-4-baruch.md)
+  - [The Book of Ezekiel](reference/scripture--old-testament--43-ezekiel.md)
+  - [The Book of Daniel](reference/scripture--old-testament--44-daniel.md)
+  - [The Song of the Three Holy Children, or The Prayer of Azariah](reference/scripture--old-testament--45-song-of-the-three.md)
+  - [The History of Susanna](reference/scripture--old-testament--46-susanna.md)
+  - [Bel and the Dragon](reference/scripture--old-testament--47-bel-and-the-dragon.md)
+  - [The Book of Hosea](reference/scripture--old-testament--48-hosea.md)
+  - [The Book of Joel](reference/scripture--old-testament--49-joel.md)
+  - [The Book of Amos](reference/scripture--old-testament--50-amos.md)
+  - [The Book of Obadiah](reference/scripture--old-testament--51-obadiah.md)
+  - [The Book of Jonah](reference/scripture--old-testament--52-jonah.md)
+  - [The Book of Micah](reference/scripture--old-testament--53-micah.md)
+  - [The Book of Nahum](reference/scripture--old-testament--54-nahum.md)
+  - [The Book of Habakkuk](reference/scripture--old-testament--55-habakkuk.md)
+  - [The Book of Zephaniah](reference/scripture--old-testament--56-zephaniah.md)
+  - [The Book of Haggai](reference/scripture--old-testament--57-haggai.md)
+  - [The Book of Zechariah](reference/scripture--old-testament--58-zechariah.md)
+  - [The Book of Malachi](reference/scripture--old-testament--59-malachi.md)
   - [The Good News According to Matthew](reference/scripture--new-testament--01-matthew.md)
   - [The Good News According to Mark](reference/scripture--new-testament--02-mark.md)
   - [The Good News According to Luke](reference/scripture--new-testament--03-luke.md)
@@ -71,67 +128,11 @@ tags: [docs, reference, jesus-christ, ethiopian-orthodox, ethiopian-canonical, 8
   - [John’s Third Letter](reference/scripture--new-testament--25-3-john.md)
   - [The Letter from Jude](reference/scripture--new-testament--26-jude.md)
   - [The Revelation to John](reference/scripture--new-testament--27-revelation.md)
-  - [New Testament — World English Bible (WEB)](reference/scripture--new-testament--README.md)
-  - [The First Book of Moses, Genesis](reference/scripture--old-testament--01-genesis.md)
-  - [The Second Book of Moses, Exodus](reference/scripture--old-testament--02-exodus.md)
-  - [The Third Book of Moses, Leviticus](reference/scripture--old-testament--03-leviticus.md)
-  - [The Fourth Book of Moses, Numbers](reference/scripture--old-testament--04-numbers.md)
-  - [The Fifth Book of Moses, Deuteronomy](reference/scripture--old-testament--05-deuteronomy.md)
-  - [The Book of Joshua](reference/scripture--old-testament--06-joshua.md)
-  - [The Book of Judges](reference/scripture--old-testament--07-judges.md)
-  - [The Book of Ruth](reference/scripture--old-testament--08-ruth.md)
-  - [The First Book of Samuel](reference/scripture--old-testament--09-1-samuel.md)
-  - [The Second Book of Samuel](reference/scripture--old-testament--10-2-samuel.md)
-  - [The First Book of Kings](reference/scripture--old-testament--11-1-kings.md)
-  - [The Second Book of Kings](reference/scripture--old-testament--12-2-kings.md)
-  - [The First Book of Chronicles](reference/scripture--old-testament--13-1-chronicles.md)
-  - [The Second Book of Chronicles](reference/scripture--old-testament--14-2-chronicles.md)
-  - [The Prayer of Manasses](reference/scripture--old-testament--15-prayer-of-manasses.md)
-  - [The Book of Jubilees, or The Little Genesis](reference/scripture--old-testament--16-jubilees.md)
-  - [The Book of Enoch](reference/scripture--old-testament--17-book-of-enoch.md)
-  - [The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch](reference/scripture--old-testament--18-2-enoch.md)
-  - [The Book of Ezra](reference/scripture--old-testament--19-ezra.md)
-  - [The Book of Nehemiah](reference/scripture--old-testament--20-nehemiah.md)
-  - [The First Book of Esdras, or Ezra Kali](reference/scripture--old-testament--21-1-esdras.md)
-  - [The Second Book of Esdras, or Ezra Sutu'el](reference/scripture--old-testament--22-2-esdras.md)
-  - [The Book of Tobit](reference/scripture--old-testament--23-tobit.md)
-  - [The Book of Judith](reference/scripture--old-testament--24-judith.md)
-  - [The Book of Esther](reference/scripture--old-testament--25-esther.md)
-  - [Additions to Esther, translated from the Greek Septuagint](reference/scripture--old-testament--26-additions-to-esther.md)
-  - [The Book of Meqabyan I](reference/scripture--old-testament--27-meqabyan-i.md)
-  - [The Book of Meqabyan II](reference/scripture--old-testament--28-meqabyan-ii.md)
-  - [The Book of Meqabyan III](reference/scripture--old-testament--29-meqabyan-iii.md)
-  - [The Book of Job](reference/scripture--old-testament--30-job.md)
-  - [The Psalms](reference/scripture--old-testament--31-psalms.md)
-  - [Psalm 151](reference/scripture--old-testament--32-psalm-151.md)
-  - [The Proverbs](reference/scripture--old-testament--33-proverbs.md)
-  - [The Wisdom of Solomon](reference/scripture--old-testament--34-wisdom-of-solomon.md)
-  - [Ecclesiastes or, The Preacher](reference/scripture--old-testament--35-ecclesiastes.md)
-  - [The Song of Songs, or Song of Solomon](reference/scripture--old-testament--36-song-of-songs.md)
-  - [The Wisdom of Jesus the Son of Sirach, or Ecclesiasticus](reference/scripture--old-testament--37-sirach.md)
-  - [The Book of the Prophet Isaiah](reference/scripture--old-testament--38-isaiah.md)
-  - [The Book of Jeremiah](reference/scripture--old-testament--39-jeremiah.md)
-  - [The Lamentations of Jeremiah](reference/scripture--old-testament--40-lamentations.md)
-  - [The Book of Baruch](reference/scripture--old-testament--41-baruch.md)
-  - [The Letter of Jeremiah](reference/scripture--old-testament--42-letter-of-jeremiah.md)
-  - [4 Baruch, or Paralipomena of Jeremiah](reference/scripture--old-testament--43-4-baruch.md)
-  - [The Book of Ezekiel](reference/scripture--old-testament--44-ezekiel.md)
-  - [The Book of Daniel](reference/scripture--old-testament--45-daniel.md)
-  - [The Song of the Three Holy Children, or The Prayer of Azariah](reference/scripture--old-testament--46-song-of-the-three.md)
-  - [The History of Susanna](reference/scripture--old-testament--47-susanna.md)
-  - [Bel and the Dragon](reference/scripture--old-testament--48-bel-and-the-dragon.md)
-  - [The Book of Hosea](reference/scripture--old-testament--49-hosea.md)
-  - [The Book of Joel](reference/scripture--old-testament--50-joel.md)
-  - [The Book of Amos](reference/scripture--old-testament--51-amos.md)
-  - [The Book of Obadiah](reference/scripture--old-testament--52-obadiah.md)
-  - [The Book of Jonah](reference/scripture--old-testament--53-jonah.md)
-  - [The Book of Micah](reference/scripture--old-testament--54-micah.md)
-  - [The Book of Nahum](reference/scripture--old-testament--55-nahum.md)
-  - [The Book of Habakkuk](reference/scripture--old-testament--56-habakkuk.md)
-  - [The Book of Zephaniah](reference/scripture--old-testament--57-zephaniah.md)
-  - [The Book of Haggai](reference/scripture--old-testament--58-haggai.md)
-  - [The Book of Zechariah](reference/scripture--old-testament--59-zechariah.md)
-  - [The Book of Malachi](reference/scripture--old-testament--60-malachi.md)
+  - [Sinodos — Te'ezaz (Book of Canons)](reference/scripture--broader-canon--01-sinodos-teezaz.md)
+  - [The Testament of Our Lord — Syriac Parallel to the Book of the Covenant (Part 1)](reference/scripture--broader-canon--02-book-of-the-covenant-syriac-parallel.md)
+  - [Didascalia (Didesqelya) — The Ethiopic Didascalia](reference/scripture--broader-canon--03-didascalia.md)
+  - [The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch](reference/scripture--supplementary--01-2-enoch.md)
+  - [First Epistle of Clement to the Corinthians](reference/scripture--supplementary--02-1-clement.md)
   - [Qur'an, Surah 3 (Al-Imran), Palmer translation (1880)](reference/scripture--quran--surah-03.md)
   - [Qur'an, Surah 4 (An-Nisa), Palmer translation (1880)](reference/scripture--quran--surah-04.md)
   - [Qur'an, Surah 5 (Al-Maidah), Palmer translation (1880)](reference/scripture--quran--surah-05.md)
@@ -179,7 +180,7 @@ tags: [docs, reference, jesus-christ, ethiopian-orthodox, ethiopian-canonical, 8
   - [The Secret Gospel of Mark](reference/gospels--secret-gospel-of-mark.md)
   - [The Stranger’s Book](reference/gospels--strangers-book.md)
 
-- 📁 **fathers — the Church Fathers (incl. 1 Clement, canon book 88)**
+- 📁 **fathers — the Church Fathers (incl. 1 Clement)**
   - [First Epistle of Clement to the Corinthians](reference/fathers--1-clement.md)
   - [Athanasius, Festal Letter 39 (367)](reference/fathers--athanasius-festal-39.md)
   - [The Didache (Teaching of the Twelve Apostles)](reference/fathers--didache.md)

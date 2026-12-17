@@ -1,14 +1,17 @@
 ---
 title: "Paul’s Second Letter to the Corinthians"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/08-2-corinthians.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/08-2-corinthians.md"
-upstream_sha256: "sha256:4c91f3db508f5a5d951ab539b967362d4be0c2424fdc35224fbf739bdaefcd82"
-kind: "primary"
-words: 6452
-chars: 34466
-prev: "scripture/new-testament/07-1-corinthians"
-next: "scripture/new-testament/09-galatians"
+canon_book: "2 Corinthians"
+canonical_section: "new-testament"
+ethiopian_canon_order: 8
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
+license: "Public domain"
+chapters: 13
+words: 6181
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/new-testament/08-2-corinthians.md"
 ---
 
 # Paul’s Second Letter to the Corinthians

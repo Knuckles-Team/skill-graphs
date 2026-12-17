@@ -1,14 +1,18 @@
 ---
 title: "The Book of Jubilees, or The Little Genesis"
 collection: "scripture"
+canon_book: "Jubilees"
 canonical_section: "old-testament"
 ethiopian_canon_order: 16
-text_source: "The Book of Jubilees, translated by R. H. Charles (Oxford: Clarendon Press, 1913) — via pseudepigrapha.com (public domain; published before 1931)"
 ethiopian_canon: "included"
-chapters: 50
-words: 51714
-note: "Ethiopic Jubilees (the little Genesis); this web edition presents the Charles text in paragraphs without verse numbers — verse-level numbering follows the printed 1913 Clarendon edition and is not reproduced here"
+text_source: "The Book of Jubilees, translated by R. H. Charles (Oxford: Clarendon Press, 1913) — via pseudepigrapha.com (public domain; published before 1931)"
 license: "Public domain"
+chapters: 50
+words: 51671
+note: "Ethiopic Jubilees (the little Genesis); this web edition presents the Charles text in paragraphs without verse numbers — verse-level numbering follows the printed 1913 Clarendon edition and is not reproduced here"
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/old-testament/16-jubilees.md"
 ---
 
 # The Book of Jubilees, or The Little Genesis

@@ -1,13 +1,17 @@
 ---
 title: "The Third Book of Moses, Leviticus"
 collection: "scripture"
+canon_book: "Leviticus"
 canonical_section: "old-testament"
 ethiopian_canon_order: 3
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 27
-words: 24122
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 27
+words: 23242
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/old-testament/03-leviticus.md"
 ---
 
 # The Third Book of Moses, Leviticus

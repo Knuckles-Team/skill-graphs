@@ -1,13 +1,17 @@
 ---
 title: "The Second Book of Chronicles"
 collection: "scripture"
+canon_book: "2 Chronicles"
 canonical_section: "old-testament"
 ethiopian_canon_order: 14
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 36
-words: 25236
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 36
+words: 24383
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/old-testament/14-2-chronicles.md"
 ---
 
 # The Second Book of Chronicles

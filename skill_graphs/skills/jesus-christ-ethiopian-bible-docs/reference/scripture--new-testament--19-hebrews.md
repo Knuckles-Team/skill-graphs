@@ -1,15 +1,17 @@
 ---
 title: "The Letter to the Hebrews"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/19-hebrews.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/19-hebrews.md"
-upstream_sha256: "sha256:2993243c21867887bc931ee3d94c72eeb5fca06b1ae2d499bd25444aa14076a9"
-kind: "primary"
-words: 7433
-chars: 41001
-cited_by: ["P04", "P27", "P28", "P34"]
-prev: "scripture/new-testament/18-philemon"
-next: "scripture/new-testament/20-james"
+canon_book: "Hebrews"
+canonical_section: "new-testament"
+ethiopian_canon_order: 19
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
+license: "Public domain"
+chapters: 13
+words: 7121
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/new-testament/19-hebrews.md"
 ---
 
 # The Letter to the Hebrews

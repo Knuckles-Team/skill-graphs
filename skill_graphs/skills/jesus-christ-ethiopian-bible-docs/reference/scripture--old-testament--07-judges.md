@@ -1,13 +1,17 @@
 ---
 title: "The Book of Judges"
 collection: "scripture"
+canon_book: "Judges"
 canonical_section: "old-testament"
 ethiopian_canon_order: 7
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 21
-words: 18430
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 21
+words: 17795
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/old-testament/07-judges.md"
 ---
 
 # The Book of Judges

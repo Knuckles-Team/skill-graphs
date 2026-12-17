@@ -1,14 +1,17 @@
 ---
 title: "Paul’s Letter to the Colossians"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/12-colossians.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/12-colossians.md"
-upstream_sha256: "sha256:00d3b5d506f46949c533c0690df4b1c333df3943a1a397d625d4e19a012a0bd8"
-kind: "primary"
-words: 2143
-chars: 11763
-prev: "scripture/new-testament/11-philippians"
-next: "scripture/new-testament/13-1-thessalonians"
+canon_book: "Colossians"
+canonical_section: "new-testament"
+ethiopian_canon_order: 12
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
+license: "Public domain"
+chapters: 4
+words: 2043
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/new-testament/12-colossians.md"
 ---
 
 # Paul’s Letter to the Colossians

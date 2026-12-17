@@ -20,9 +20,9 @@
     "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ScriptureTranslation"
   ],
   "stats": {
-    "file_count": 409,
-    "source_count": 9,
-    "total_bytes": 13254201
+    "file_count": 412,
+    "source_count": 4,
+    "total_bytes": 13992086
   },
   "sources": [
     {
@@ -30,81 +30,24 @@
       "uri": "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ",
       "options": {
         "commit": "00f96e5f9df5197225aa405f411ce2aad5cdd136",
-        "paths": "collections/**, README.md"
+        "paths": "collections/** (except collections/scripture/new-testament/**), README.md"
       },
       "extractor": "git-clone+markdown-provenance-fold",
       "fetched_at": "2026-10-26T00:00:00Z",
-      "doc_count": 339
+      "doc_count": 311
     },
     {
       "kind": "web",
-      "uri": "https://github.com/swvincent/BibleInJson",
+      "uri": "https://github.com/Knucklessg1/open-ethiopian-bible",
       "options": {
-        "files": "chapters.json, books.json, translations.json",
-        "translations": "World English Bible; King James Version (1769) Apocrypha",
-        "dataset_license": "Unlicense"
+        "commit": "ed8d96674715cc410b8637249fd17d9e78d42b16",
+        "paths": "books/old-testament/**, books/new-testament/**, books/broader-canon/**, books/supplementary/**",
+        "licence": "CC0-1.0 (repository); every source text public domain, see each file's text_source",
+        "regenerate": "python scripts/sync_open_ethiopian_bible.py <checkout>"
       },
-      "extractor": "json-dataset",
-      "fetched_at": "2026-12-14T05:34:45Z",
-      "doc_count": 53
-    },
-    {
-      "kind": "web",
-      "uri": "https://archive.org/details/forgotten-books-of-eden-the",
-      "options": {
-        "text": "The Book of the Secrets of Enoch (2 Enoch), in The Forgotten Books of Eden, ed. R. H. Platt, Jr. (Alpha Books, 1926)",
-        "licence": "public domain (published before 1931)",
-        "extraction": "djvu.txt (md5 d0c1650307c6d75d25036bd768e44929); verbatim scan text plus curated OCR corrections verified against archive.org bwb_Y0-DTC-326 and the Wikisource transcription; scan's printed verse division kept"
-      },
-      "extractor": "scan-djvu-text+curated-ocr-corrections",
-      "fetched_at": "2026-12-14T05:34:45Z",
-      "doc_count": 1
-    },
-    {
-      "kind": "web",
-      "uri": "https://ccat.sas.upenn.edu/rak/publics/pseudepig/ParJer-Greek.html",
-      "options": {
-        "text": "Paralipomena of Jeremiah (4 Baruch), Longer Version, Greek",
-        "licence": "public domain",
-        "note": "English translation produced for this graph by an AI agent from this Greek text; not a scholarly critical edition; verse division per the Penn/CCAT Longer Version (9 chapters, 197 verses)"
-      },
-      "extractor": "html-greek+agent-translation",
-      "fetched_at": "2026-12-14T05:34:45Z",
-      "doc_count": 1
-    },
-    {
-      "kind": "web",
-      "uri": "https://www.vhmml.org/readingRoom/view/202354",
-      "options": {
-        "text": "Meqabyan I-III, Ge'ez base witness EMML 515 (vHMML record 202354, 154 canvases), with EMML 652 (record 202935, 164 canvases) as gap witness for 2 Meqabyan 20:1-21:3; collation keys: BetaMasaheft LIT1819 Maccabees edition (verification only)",
-        "licence": "images CC BY-NC via vHMML (research intermediates, NOT redistributed); underlying Ge'ez text ancient / public domain; English renderings are new agent works, public domain",
-        "note": "Digitized under the owner's authenticated vHMML account for internal research; English translations produced for this graph by an AI agent directly from the Ge'ez manuscript text; no published/compiled English version was used"
-      },
-      "extractor": "iiif-manifest+agent-translation",
-      "fetched_at": "2026-12-14T05:34:45Z",
-      "doc_count": 3
-    },
-    {
-      "kind": "web",
-      "uri": "https://www.gutenberg.org/ebooks/77935",
-      "options": {
-        "text": "The Book of Enoch, R. H. Charles (SPCK, 1917)",
-        "licence": "public domain in the USA"
-      },
-      "extractor": "plain-text",
-      "fetched_at": "2026-12-14T05:34:45Z",
-      "doc_count": 1
-    },
-    {
-      "kind": "web",
-      "uri": "https://www.pseudepigrapha.com/jubilees/",
-      "options": {
-        "text": "The Book of Jubilees, R. H. Charles (Clarendon Press, 1913)",
-        "licence": "public domain (published before 1931)"
-      },
-      "extractor": "html-chapter-pages",
-      "fetched_at": "2026-12-14T05:34:45Z",
-      "doc_count": 1
+      "extractor": "git-checkout+frontmatter-copy",
+      "fetched_at": "2026-12-17T17:25:42Z",
+      "doc_count": 91
     },
     {
       "kind": "web",
@@ -126,7 +69,7 @@
       },
       "extractor": "corpus-mining",
       "fetched_at": "2026-12-14T05:34:45Z",
-      "doc_count": 69
+      "doc_count": 9
     }
   ],
   "files": [
@@ -177,13 +120,13 @@
     },
     {
       "path": "reference/canon--ethiopian-canonical-registry.md",
-      "sha256": "sha256:148fca35967f02c2d75b3bfe8c6cefbe9a599a26415c8de89c19cde2d624d474",
-      "bytes": 14008
+      "sha256": "sha256:f525f41b69a00f6f3570da30a639a14eba2d88ff2891d197fae4d58d0b11253e",
+      "bytes": 26895
     },
     {
       "path": "reference/canon--exclusion-ledger.md",
-      "sha256": "sha256:c8762ffda6d2f584ca878d12051f82c09fa04b9a8b8fb1686c1a74b91f7169fc",
-      "bytes": 1274
+      "sha256": "sha256:916b517523daacfe217a690c60cb98acb4a7bae9d5953b525884e5a858a6e5cd",
+      "bytes": 2498
     },
     {
       "path": "reference/catalog--master-catalog.md",
@@ -1492,8 +1435,8 @@
     },
     {
       "path": "reference/gospels--README.md",
-      "sha256": "sha256:d9aa45aa5386c219b7c4fe2f70a15ccd804a60ef2eb38cb842bb4d14107646f6",
-      "bytes": 4691
+      "sha256": "sha256:eb333c79813cea1d51044411d12a3bc8109eb07916967b872fb49444931af7d8",
+      "bytes": 4821
     },
     {
       "path": "reference/gospels--apocryphal-gospels-anf08-walker-1870.md",
@@ -1597,43 +1540,43 @@
     },
     {
       "path": "reference/kg--ancient-witnesses.md",
-      "sha256": "sha256:1220f7cf75512d436d48732a41d53cd5da5ec0c9c6836940556d4aa3c96c874b",
-      "bytes": 1406
+      "sha256": "sha256:19c7183e0ed2b446a6d05a5e85d596dd4ab9ab6d45c419ef9bbb2bcf7968eb7b",
+      "bytes": 1793
     },
     {
       "path": "reference/kg--christological-titles.md",
-      "sha256": "sha256:472c8a56a6fc777e3e7269a9be2d095a3f16ce4678d1451888e633fe2af099be",
-      "bytes": 2677
+      "sha256": "sha256:61e0d65aaf9bb58c7456e89efa8a06fdf2532123a09632079a4302393f646154",
+      "bytes": 4339
     },
     {
       "path": "reference/kg--chronology.md",
-      "sha256": "sha256:ab4068005777b12ee1b6032ef7c6ed259c854bc5856c345bcaf47be20364964f",
-      "bytes": 23972
+      "sha256": "sha256:ee60dae346f9ab1fa568a9dd3931b8203b5b3fe8353832543f76186f562e5092",
+      "bytes": 26241
     },
     {
       "path": "reference/kg--genealogy.md",
-      "sha256": "sha256:f2978a4c3b727decfcdeee7f1ef28068ae8f6613f50cee43c9d6c7baa6c5aec5",
-      "bytes": 4587
+      "sha256": "sha256:deee4e6c45e82b81c8125e0f4bf80c000480b063797a70dbf23317f8ad02c24b",
+      "bytes": 4849
     },
     {
       "path": "reference/kg--geography.md",
-      "sha256": "sha256:dd1cc53841ca2eb6699d63f85f1b3edca20c5ba45581c49d8cb9d22f6deb4a81",
-      "bytes": 3767
+      "sha256": "sha256:20e39a575119765f426c4ff342f0fb622d72c0f56ce3dfc1f95c38fd1afdb9e8",
+      "bytes": 4512
     },
     {
       "path": "reference/kg--interfaith.md",
-      "sha256": "sha256:1ef7b93d2c37b7988ff3e63636fbf31fc048b037de91992436f02a95057f58bf",
-      "bytes": 8000
+      "sha256": "sha256:0f5f006769db0fd114507ea6ffb921d6d8dad2fa78797a4e84ed361e2cf8ab4a",
+      "bytes": 7694
     },
     {
       "path": "reference/kg--prophecy.md",
-      "sha256": "sha256:95d6330e746623dbc6c3eb3243d1fdb861bf1b3412bf3c1770b7c004dcb72d02",
-      "bytes": 14567
+      "sha256": "sha256:5450f7cc10362037a87b74459d6de712e3c8fcc27316a38c5a908ae9f9d7cc83",
+      "bytes": 16258
     },
     {
       "path": "reference/legal--hadrian-rescript-minucius-fundanus.md",
-      "sha256": "sha256:87cebd7ec0979b5632580ac22a4a6d655f9490e09696a094ff8d32c6d167c294",
-      "bytes": 4063
+      "sha256": "sha256:37f83bf69c02590afbbf016715e19cdf266cd8d47384e7e333ada3a8b0ddedb3",
+      "bytes": 4054
     },
     {
       "path": "reference/legal--pliny-trajan-letters-10-96-97.md",
@@ -1647,8 +1590,8 @@
     },
     {
       "path": "reference/provenance.md",
-      "sha256": "sha256:0c0c0ee6eea999e0cd7ecd17fd4a0fce23cedfdc26c9ddfe96f50f0493a195dd",
-      "bytes": 113683
+      "sha256": "sha256:699829f237ec0512e19ee8618331502ea931d6292472a473d0d86e293f40c9a3",
+      "bytes": 131672
     },
     {
       "path": "reference/references--links-report.md",
@@ -1657,8 +1600,8 @@
     },
     {
       "path": "reference/references--mirror-map.md",
-      "sha256": "sha256:7eb47a36a5202ac21c07dcd33f516ccfe2267a872cc4950c149fb9ef45b4b6fd",
-      "bytes": 9017
+      "sha256": "sha256:56d0b70a02d441b4f8b783a1a5616eb270109370094884106264dd22211de6f5",
+      "bytes": 8995
     },
     {
       "path": "reference/references--reference-register.md",
@@ -1667,448 +1610,453 @@
     },
     {
       "path": "reference/registry--gospel-registry.md",
-      "sha256": "sha256:523ea1b37e7426f99039c38909412dd70911a6ded0655e584067ada0043f98e2",
-      "bytes": 20465
+      "sha256": "sha256:1c93dc3b5763670b848651580fc86f291adfb53b342399872e38d136d41f0a02",
+      "bytes": 20393
+    },
+    {
+      "path": "reference/scripture--broader-canon--01-sinodos-teezaz.md",
+      "sha256": "sha256:a1a9a92447a9eac2a1bbd6ff1689c2be0e2aaba237fe26279c095246a2185f89",
+      "bytes": 163183
+    },
+    {
+      "path": "reference/scripture--broader-canon--02-book-of-the-covenant-syriac-parallel.md",
+      "sha256": "sha256:79010f761e2f07330266c52558616193cd3adc7bab2eef583b1f842ee5e22eff",
+      "bytes": 132465
+    },
+    {
+      "path": "reference/scripture--broader-canon--03-didascalia.md",
+      "sha256": "sha256:418f5a8f98239000a6f69792a39669d4c063e75be7e2efc3813a3110f155e260",
+      "bytes": 322677
     },
     {
       "path": "reference/scripture--new-testament--01-matthew.md",
-      "sha256": "sha256:520df0e37b960f359296d48fa58e78c2745c4be828d630369c73e7fb05221ed5",
-      "bytes": 139717
+      "sha256": "sha256:5487b8429e7ea28072d12f4c8974dc12cbf651ccde513fa16ade00cc672975d0",
+      "bytes": 139634
     },
     {
       "path": "reference/scripture--new-testament--02-mark.md",
-      "sha256": "sha256:ab6dad5108813966daecbdc6c8babb8654e6adb198fabcb36e1bb28c144cc951",
-      "bytes": 86282
+      "sha256": "sha256:a4d457ef8a522e79a451fd5a686ce7e94bd4638c40e8ab48cd6c6f79725b0c03",
+      "bytes": 86208
     },
     {
       "path": "reference/scripture--new-testament--03-luke.md",
-      "sha256": "sha256:b1ce72d99d915a4ece841ad897070b7fef2340c794d091a0290e9553bd30a795",
-      "bytes": 144351
+      "sha256": "sha256:c340f7c714f846e9afa5398c6e9592f6300c9ad4a9ad6f3870e37ac54601317d",
+      "bytes": 144279
     },
     {
       "path": "reference/scripture--new-testament--04-john.md",
-      "sha256": "sha256:1f731fd659ef3ec339f6ba87c2abd92532f16060d2979a972c7b7b8ffc0eb07d",
-      "bytes": 110162
+      "sha256": "sha256:836c3dc4957dc0bc6ea3198229ee4f6060ec07d37479917ec445d2c317f47e2a",
+      "bytes": 110076
     },
     {
       "path": "reference/scripture--new-testament--05-acts.md",
-      "sha256": "sha256:40bdbb7ff520895ee01d2e99936baa6955bbcc63aad63f4f45a76ff81fc6f153",
-      "bytes": 139749
+      "sha256": "sha256:60a3a46d89414061444aeb0ac204e2eb1a0cdb3cc018e1c8d491970955bd211f",
+      "bytes": 139703
     },
     {
       "path": "reference/scripture--new-testament--06-romans.md",
-      "sha256": "sha256:dc01ac19063b4dd4c8afba4bd8b586254c0a652a8fb3831619b401b2589aef70",
-      "bytes": 56845
+      "sha256": "sha256:cfe62e57af8a0c512223840caf7952cb7d97cbd7d74edd1d3057a51e31797e66",
+      "bytes": 56817
     },
     {
       "path": "reference/scripture--new-testament--07-1-corinthians.md",
-      "sha256": "sha256:3bc07c85da54d194a063985859d7f8a1707ed8c5cf894bbd386c96beb11511f8",
-      "bytes": 54374
+      "sha256": "sha256:b187bb28c3d176bd5cc9a07375cd5575006b7d65acdf1d3ec31b3e82d3a9792b",
+      "bytes": 54319
     },
     {
       "path": "reference/scripture--new-testament--08-2-corinthians.md",
-      "sha256": "sha256:b286859abe08080032c1f763d7417b1cdb192bcd22f43ceb89f5a723d3f0a51e",
-      "bytes": 35283
+      "sha256": "sha256:8e3916612a0cb98034791b8659629bc227fbaf9712469b855b19f2a3eee6a455",
+      "bytes": 35251
     },
     {
       "path": "reference/scripture--new-testament--09-galatians.md",
-      "sha256": "sha256:d384ae58260ef37231a74ce635e786cb1ed5577fe316e8c4bf94d1b4379c58e2",
-      "bytes": 18870
+      "sha256": "sha256:2928ec927d05957b707d4d475050c74e71237286ea31a0e7c6a51fa646f1e992",
+      "bytes": 18812
     },
     {
       "path": "reference/scripture--new-testament--10-ephesians.md",
-      "sha256": "sha256:d6a6daecbd10ae3701b1552ff4c283fbf9f870148737ecb6a70a60382861f0b6",
-      "bytes": 18612
+      "sha256": "sha256:18a077dde22574c3c2e44390f78a540fd58ba9f9e096ef4049a26d3da0a452fd",
+      "bytes": 18564
     },
     {
       "path": "reference/scripture--new-testament--11-philippians.md",
-      "sha256": "sha256:7029aa9bd218bd0c7e9643286da9d9823105aaada98a8e52ff7b19621de6aa31",
-      "bytes": 13478
+      "sha256": "sha256:f751ddc248101a744f8b7a445327d386b2e7ae179781d4890b7459935ab2efa6",
+      "bytes": 13449
     },
     {
       "path": "reference/scripture--new-testament--12-colossians.md",
-      "sha256": "sha256:98c20340e60e3851f8c3ff688424549e0c20895d5e8a4084b5bf9bc62b753718",
-      "bytes": 12398
+      "sha256": "sha256:8fe0b97449995d7d6cdabd0117b255d6c7c7fc9a94ffefb39364f80e0399b1fb",
+      "bytes": 12362
     },
     {
       "path": "reference/scripture--new-testament--13-1-thessalonians.md",
-      "sha256": "sha256:b2613dae94dbb786ef7504d2a8820b64d37db7f2eee2e23486240907b2929375",
-      "bytes": 11285
+      "sha256": "sha256:abbe04f686f5465322a92740667971e4dd85ac43dc9bab1ce3321bd4362469bf",
+      "bytes": 11250
     },
     {
       "path": "reference/scripture--new-testament--14-2-thessalonians.md",
-      "sha256": "sha256:54237b7c3b11faebd11c80783649abdfe98d04d2422b161bf75439e22e657431",
-      "bytes": 6701
+      "sha256": "sha256:1cc5c41bc8b00ff07a0154b140c7416c29c57aa5738f496e686501f67d959a59",
+      "bytes": 6668
     },
     {
       "path": "reference/scripture--new-testament--15-1-timothy.md",
-      "sha256": "sha256:0c7043c35967c3f208ca4a26991bb488d185716edaa3e4dd29f57edebf8fa08a",
-      "bytes": 14943
+      "sha256": "sha256:c3f12ead91c239b4b0ef2e3c23fbe5343f8b254917700c2d2e39855a65203501",
+      "bytes": 14909
     },
     {
       "path": "reference/scripture--new-testament--16-2-timothy.md",
-      "sha256": "sha256:9b6a3352390fa676da26a3c76888857caad908caa3cfc4b9158cb4b79717abf6",
-      "bytes": 10411
+      "sha256": "sha256:60d2042de1f24f72a81ae6b48bf4d5288899dcfab0cb93f1ca3016abcb3353be",
+      "bytes": 10388
     },
     {
       "path": "reference/scripture--new-testament--17-titus.md",
-      "sha256": "sha256:bdcb44a8df76f5167dd4db562456a8baa5135dce9f2973b2d6700c0d5658c965",
-      "bytes": 6168
+      "sha256": "sha256:305b55751da3bc8add8ce1ae7e55cca98418c42e3ee84378cf074f3b7b0e13d5",
+      "bytes": 6142
     },
     {
       "path": "reference/scripture--new-testament--18-philemon.md",
-      "sha256": "sha256:f068d38e253ebadb0ad2149e6c516da80c705c45e071adebe7719c5e3e35b566",
-      "bytes": 3157
+      "sha256": "sha256:393c69dce92f002a041c8dd82673906bac9b0e0f9182bbbd7705f38ac3beaea0",
+      "bytes": 3136
     },
     {
       "path": "reference/scripture--new-testament--19-hebrews.md",
-      "sha256": "sha256:f78942469268ee9fa92adb6f81bb1bf7ee264b09678ba4e932117352589b97b1",
-      "bytes": 42018
+      "sha256": "sha256:5a0af6aaa9dd82d2f7f12b3e8a9274d3a427ec601398f7d2271f022b9697a34f",
+      "bytes": 41957
     },
     {
       "path": "reference/scripture--new-testament--20-james.md",
-      "sha256": "sha256:2819f077a77e950c3e20282250d509635638651a3d1add133a79be708696624e",
-      "bytes": 13989
+      "sha256": "sha256:ce455505ccf316ddce904fb7532476235b972038395a6c11bb172ba6133c0656",
+      "bytes": 13965
     },
     {
       "path": "reference/scripture--new-testament--21-1-peter.md",
-      "sha256": "sha256:fb0ba1dff47880c8a8b576e91c046c54fea13b5d97e8674972f494e48eeba849",
-      "bytes": 15362
+      "sha256": "sha256:b5fb25233b397b7d3af9ab48ed029b75a568dc57eaf9c3df11251104276ac570",
+      "bytes": 15322
     },
     {
       "path": "reference/scripture--new-testament--22-2-peter.md",
-      "sha256": "sha256:b490dd54d2ddb8b1eb9ee48bb54749aab0db7f79946872791f6aff45c527a9d1",
-      "bytes": 9876
+      "sha256": "sha256:55eeb34c52f418f66b0dd54b59c3e3fcff17677918ae202f6594701fdcbb2759",
+      "bytes": 9854
     },
     {
       "path": "reference/scripture--new-testament--23-1-john.md",
-      "sha256": "sha256:8c99809f54a96fa402add71d2dd871f05b77c09cf957e54355cbd2dbf0624f70",
-      "bytes": 15031
+      "sha256": "sha256:7e78a9df56fbb45d1fcd7febdeae97dc24795f52e5f6c4f229b55656534b3741",
+      "bytes": 15008
     },
     {
       "path": "reference/scripture--new-testament--24-2-john.md",
-      "sha256": "sha256:7f34b84607ef088356a89419b6d7baeb50ded16342cd0491974b75460cdc4ef5",
-      "bytes": 2283
+      "sha256": "sha256:c2340a1153f2ffb5cf4579c31fa97b37fa62682944fc7bd57b821c5ebc1de766",
+      "bytes": 2262
     },
     {
       "path": "reference/scripture--new-testament--25-3-john.md",
-      "sha256": "sha256:5f4429034a48d58f9453ec44e14a629e460414112b8ce2175d6ce988a16e289d",
-      "bytes": 2210
+      "sha256": "sha256:8c4a4bf279e80d48952718b0b8e116cc1f4a7f4d87c7ff86ccb852776a0a7282",
+      "bytes": 2191
     },
     {
       "path": "reference/scripture--new-testament--26-jude.md",
-      "sha256": "sha256:18d3f26816cd308ecacfc79921ae8cde0b5316fd771338032259a23d613e31df",
-      "bytes": 4515
+      "sha256": "sha256:f6cbb02b95e873c221e78071bbd396fd579ca483bf03ba415f3cdf3d3a91cc57",
+      "bytes": 4490
     },
     {
       "path": "reference/scripture--new-testament--27-revelation.md",
-      "sha256": "sha256:0ecfc1656b098c9a3379f68fc3ebe1b982dc2aaf06b4f519aaa09b728e211895",
-      "bytes": 67192
-    },
-    {
-      "path": "reference/scripture--new-testament--README.md",
-      "sha256": "sha256:ecaee2357f16cf84c603594ef9a2517919341ef29a1777e8ada6999cde7dfc6a",
-      "bytes": 3328
+      "sha256": "sha256:ae64c6ecbc15bc56020d5ebd47027579b84376e5a5c5e8c01579ee6120a560d6",
+      "bytes": 67182
     },
     {
       "path": "reference/scripture--old-testament--01-genesis.md",
-      "sha256": "sha256:ec122636531507c09e7feb0fa66654bdc2000c0e35b480cf7890302b47d42a3e",
-      "bytes": 202021
+      "sha256": "sha256:06d0716ad4d270efd9d0235ac75a254d0bf15c4626510038f8ac9a9e4f13d672",
+      "bytes": 202231
     },
     {
       "path": "reference/scripture--old-testament--02-exodus.md",
-      "sha256": "sha256:f6867af206f95f4d093138def67f022afaa5dd58cf99049c78385ce91d084085",
-      "bytes": 171223
+      "sha256": "sha256:abe63ed13d512355fe99abf5f08ed47262547ad3a35830296cc2011e3bb2e872",
+      "bytes": 171431
     },
     {
       "path": "reference/scripture--old-testament--03-leviticus.md",
-      "sha256": "sha256:3ce69bb00457991be695f410ef76d7779c32b7c64fb21951cafa7ac7dea7f856",
-      "bytes": 128753
+      "sha256": "sha256:bee5c106361f4fbf797c36c6071287396e4733399090c77ba98af93b61c58950",
+      "bytes": 128967
     },
     {
       "path": "reference/scripture--old-testament--04-numbers.md",
-      "sha256": "sha256:5ca40872026e61559aa8593086fc7415a6d3b5425ceb13342faf2bb8718e6d56",
-      "bytes": 177552
+      "sha256": "sha256:784a4de8619b1cec1b885c413b353c42dd175895876539e94ec0ac04075ad5d9",
+      "bytes": 177762
     },
     {
       "path": "reference/scripture--old-testament--05-deuteronomy.md",
-      "sha256": "sha256:472e6ed49f3004effb597f8e307985ae4dd89228c2076791849f5dff08c4b5d4",
-      "bytes": 147783
+      "sha256": "sha256:7ad6d3f9df09eec90de2b11d25afc6135c637614f176f10daec062dcdc4ce015",
+      "bytes": 148001
     },
     {
       "path": "reference/scripture--old-testament--06-joshua.md",
-      "sha256": "sha256:1d6a93ef00c5af129584adef4b65f636f063b68f8945f9e775966c3f51fac059",
-      "bytes": 100930
+      "sha256": "sha256:467be4c9bf1eb367545298698c9637c2c5f43a9b8ac1a9869aff428ea88f31cd",
+      "bytes": 101138
     },
     {
       "path": "reference/scripture--old-testament--07-judges.md",
-      "sha256": "sha256:873adaf5ccf969e6c389a7a0f76129b396329c3fc0d3d87cf8662f0810f2e7b7",
-      "bytes": 100091
+      "sha256": "sha256:b16b97352975e0b137d844814dcd8028283373b48cb090ad93c5de89207e82fc",
+      "bytes": 100299
     },
     {
       "path": "reference/scripture--old-testament--08-ruth.md",
-      "sha256": "sha256:07e95df6b03afc97b8b7f11c2234d6d4a96128a2f470fd9f9fc8e6912c713b74",
-      "bytes": 13762
+      "sha256": "sha256:682c44be34fe38118baac11ea717a2873f9da1275437e591080610c76d27234a",
+      "bytes": 13966
     },
     {
       "path": "reference/scripture--old-testament--09-1-samuel.md",
-      "sha256": "sha256:1a89b519f821f4cbb2b0f22e994ba7dbce9864d9372acefb7218012d0b795ab7",
-      "bytes": 131104
+      "sha256": "sha256:9e0d7bc17d032c33917dc761939c7d424b99c21525c711f11de90604a053e0b2",
+      "bytes": 131316
     },
     {
       "path": "reference/scripture--old-testament--10-2-samuel.md",
-      "sha256": "sha256:96109df26249c88208f63cc2241a164851dbae25edcf98fb1fef3aafdac7f284",
-      "bytes": 108376
+      "sha256": "sha256:b176e9d67ab61f08a1a178b0cb7a287643ca081b8d188fa9312c9d57d2d38607",
+      "bytes": 108588
     },
     {
       "path": "reference/scripture--old-testament--11-1-kings.md",
-      "sha256": "sha256:09ad8978b230f1b8ecddb1b92c99b43cab3d21c3cc4026cc31f7fa46cbef9429",
-      "bytes": 128320
+      "sha256": "sha256:7665f325e3975d99c41647e34509c18dd081656a9ce6c9af3ef721d1302871c7",
+      "bytes": 128530
     },
     {
       "path": "reference/scripture--old-testament--12-2-kings.md",
-      "sha256": "sha256:33615e4c73350e3b7271f8b0736f0a692c2eeb0435e59b9099927f5ff6071dd4",
-      "bytes": 122964
+      "sha256": "sha256:a4a0a7bf21ae18d0de672897ec7667b5b353574e13f45442252546532cb2cc13",
+      "bytes": 123174
     },
     {
       "path": "reference/scripture--old-testament--13-1-chronicles.md",
-      "sha256": "sha256:f01e70ba6abf7c4c7da11004757f979797c6f052856d808dd68aeb29ac94153f",
-      "bytes": 114227
+      "sha256": "sha256:e64cadbb3c15d96ea7ccfb0c2ab1244e7f137fd81e6d4b8739ac8efc96189171",
+      "bytes": 114447
     },
     {
       "path": "reference/scripture--old-testament--14-2-chronicles.md",
-      "sha256": "sha256:ce325cf49bf52a28c2538d2eee839895ae84c72a17d0149840c328afec2152d9",
-      "bytes": 140810
+      "sha256": "sha256:8af9ca5a7588d54c9ccc0e214482d7687545e04fa28632c41a41fd39309585ac",
+      "bytes": 141030
     },
     {
       "path": "reference/scripture--old-testament--15-prayer-of-manasses.md",
-      "sha256": "sha256:726dfb95a98803c9a8b2d46e2395e81297099db5b36aef6f7b0ba14c22279962",
-      "bytes": 2731
+      "sha256": "sha256:32728f45bd1831ade11ead4daf145eb05b4779b6ddbad54f4f7a7ae51e223735",
+      "bytes": 2957
     },
     {
       "path": "reference/scripture--old-testament--16-jubilees.md",
-      "sha256": "sha256:d395cd56361363242ec4627e880f55dbaf9cf27859f80c28a00d7f3fa429b5f5",
-      "bytes": 269656
+      "sha256": "sha256:d759a5fdbc6330c1aa9acfb7db83c30af90df5f368bce286fe6a5e1fa40d267e",
+      "bytes": 269854
     },
     {
       "path": "reference/scripture--old-testament--17-book-of-enoch.md",
-      "sha256": "sha256:239d578a2758cb6f596615333a3fe89a6b49c52e7d6ce86c0ab3a677c0d8bd3c",
-      "bytes": 217184
+      "sha256": "sha256:f429748a9d20ea44e147a0811e81f6f04f458ec76915df106731c44ec5a8e449",
+      "bytes": 217386
     },
     {
-      "path": "reference/scripture--old-testament--18-2-enoch.md",
-      "sha256": "sha256:ba8b8ee0df9e90e0cc6cadb88eb39338314e6501a049c2203db2854995344915",
-      "bytes": 64078
+      "path": "reference/scripture--old-testament--18-ezra.md",
+      "sha256": "sha256:2e2cb550fcde8673809afe775093b8421059b92eeb109ab07c8997f408eec967",
+      "bytes": 41712
     },
     {
-      "path": "reference/scripture--old-testament--19-ezra.md",
-      "sha256": "sha256:14eab0d1da9e566ce8d75a0f3621e28fde3a17a04b3303cf26e73d8dc15fe005",
-      "bytes": 41508
+      "path": "reference/scripture--old-testament--19-nehemiah.md",
+      "sha256": "sha256:1da75662f2a0e6049283dda397e894421f1aa9a333cf7f1bbcd43c471a91e062",
+      "bytes": 59020
     },
     {
-      "path": "reference/scripture--old-testament--20-nehemiah.md",
-      "sha256": "sha256:abff97291ab55c24245b12c6def7e2723b7411a0b02246bdaa0b57cdc38e46f7",
-      "bytes": 58808
+      "path": "reference/scripture--old-testament--20-1-esdras.md",
+      "sha256": "sha256:085bfd0e79ec6f25ab73457660bf31b04f042f289c1306fcc826cc8fff1c58ec",
+      "bytes": 65885
     },
     {
-      "path": "reference/scripture--old-testament--21-1-esdras.md",
-      "sha256": "sha256:83cf14bc32e8031f2d9fdc5d7b02bbbcb2a7b5b08ed912837e1b8be445009ba7",
-      "bytes": 65658
+      "path": "reference/scripture--old-testament--21-2-esdras.md",
+      "sha256": "sha256:5ec0f102e9d447b19ff35c5976b42be4e5fd9d560cdce1603c50f40a2e9381f5",
+      "bytes": 124167
     },
     {
-      "path": "reference/scripture--old-testament--22-2-esdras.md",
-      "sha256": "sha256:04e2ae6ab60321eff7799d7b713e508b94b3bf653b04e3c447dac43578a7f059",
-      "bytes": 123946
+      "path": "reference/scripture--old-testament--22-tobit.md",
+      "sha256": "sha256:e52114f9a17fe0e1625d9a82b267aa2f107880df7106bc99a0362790e82bba2b",
+      "bytes": 37689
     },
     {
-      "path": "reference/scripture--old-testament--23-tobit.md",
-      "sha256": "sha256:2fe6b0bad414f26e68efd93aa99847a817e97780f5da04133e4f3a471a02ea4a",
-      "bytes": 37483
+      "path": "reference/scripture--old-testament--23-judith.md",
+      "sha256": "sha256:3baca8a48b028dfac58aecf567dbcdfa329671cab41a0f90c589905894bdadf4",
+      "bytes": 61346
     },
     {
-      "path": "reference/scripture--old-testament--24-judith.md",
-      "sha256": "sha256:d8a5ddd3271d7c02ea0042e5103474b8d498aa398049750d5ec7637233bfbff7",
-      "bytes": 61138
+      "path": "reference/scripture--old-testament--24-esther.md",
+      "sha256": "sha256:67ae7dc499c210912134d43121be44427a578e940acea1f3f9ea4f93d2d1e62e",
+      "bytes": 31422
     },
     {
-      "path": "reference/scripture--old-testament--25-esther.md",
-      "sha256": "sha256:4a87d20ebdc0e08b3457bde6609127ebc3c565e584d55da06dc9df0c064766e1",
-      "bytes": 31065
+      "path": "reference/scripture--old-testament--25-additions-to-esther.md",
+      "sha256": "sha256:11212ac8f4a168679d498c444ac8dd8ce1082db71ba57c856de176a40123675e",
+      "bytes": 41685
     },
     {
-      "path": "reference/scripture--old-testament--26-additions-to-esther.md",
-      "sha256": "sha256:af61854328590c397e6db2a171e89d49b90b7e74c5931280b9eb245a737053e3",
-      "bytes": 41269
+      "path": "reference/scripture--old-testament--26-meqabyan-i.md",
+      "sha256": "sha256:5951771819b9e087395d6720c64dbb08e669e2d14b21942b124359a885cbc1df",
+      "bytes": 147733
     },
     {
-      "path": "reference/scripture--old-testament--27-meqabyan-i.md",
-      "sha256": "sha256:1e93a9ad52b89cdfca46cf03ff85c6957724d52cdd57d37d0088fa62c75cd33b",
-      "bytes": 147750
+      "path": "reference/scripture--old-testament--27-meqabyan-ii.md",
+      "sha256": "sha256:1faa5e21b55c162ed3cc281734e41a019a53b7fe95bd0fb4850eb1b15e3209be",
+      "bytes": 81166
     },
     {
-      "path": "reference/scripture--old-testament--28-meqabyan-ii.md",
-      "sha256": "sha256:f29a4c1e58da90b0ffeaee8b790b5701167f82da8c32ae06663750b67b286bc4",
-      "bytes": 86946
+      "path": "reference/scripture--old-testament--28-meqabyan-iii.md",
+      "sha256": "sha256:28a8d764ba011858edeebe6d0fba2b07ebc5f83ec51796c8da7f4853dc7874dd",
+      "bytes": 42356
     },
     {
-      "path": "reference/scripture--old-testament--29-meqabyan-iii.md",
-      "sha256": "sha256:93ad3cf9bb59a849f8233059974cf3f4cc7cc43e52cf5cd9a16cc2884a676985",
-      "bytes": 44032
+      "path": "reference/scripture--old-testament--29-job.md",
+      "sha256": "sha256:efc244e3b3fa42f39fa510d10b68f9bc02e5f6ff92fb0e8f2587e16e2e3903ad",
+      "bytes": 100600
     },
     {
-      "path": "reference/scripture--old-testament--30-job.md",
-      "sha256": "sha256:c4d9a1c12a11bf713a8135e7400a77bd7ceb92deec40ecf228aee6ea2eca0f9c",
-      "bytes": 100398
+      "path": "reference/scripture--old-testament--30-psalms.md",
+      "sha256": "sha256:41be3ddf78b1d740b51d0558c317551161aed0d7405f43a3180c89789cfa60a2",
+      "bytes": 241046
     },
     {
-      "path": "reference/scripture--old-testament--31-psalms.md",
-      "sha256": "sha256:0a63b16c17e8fa18cb16184c744bf65487bab9f8d38df423454e6b33d7edf2b2",
-      "bytes": 240838
+      "path": "reference/scripture--old-testament--31-psalm-151.md",
+      "sha256": "sha256:f329b6c535baf919f8db2a5854723c6b904fdee62997f59f7110b458d9b85d42",
+      "bytes": 1248
     },
     {
-      "path": "reference/scripture--old-testament--32-psalm-151.md",
-      "sha256": "sha256:cf4036432f6b29d1e7c408c5c72eadd41a4745cbfba3fae4156920c9a8656d48",
-      "bytes": 1037
+      "path": "reference/scripture--old-testament--32-proverbs.md",
+      "sha256": "sha256:f5556407cd4454b39497595525ae5e2d86ec0201bd8b24f563245216f61f04da",
+      "bytes": 84674
     },
     {
-      "path": "reference/scripture--old-testament--33-proverbs.md",
-      "sha256": "sha256:b0eb6c3af845a71edc9772f54c30840fa49d1375cc2d6f8994df1d01d1f1fbdf",
-      "bytes": 84462
+      "path": "reference/scripture--old-testament--33-wisdom-of-solomon.md",
+      "sha256": "sha256:badc5cb31c70c4e59d1217f7e90d2c742b8fe3851e42ae96dce20be8bed206f3",
+      "bytes": 61094
     },
     {
-      "path": "reference/scripture--old-testament--34-wisdom-of-solomon.md",
-      "sha256": "sha256:b80747641d6713faad17ca23b8a63552f2d2737d7fecc80f8228db91061400ea",
-      "bytes": 60864
+      "path": "reference/scripture--old-testament--34-ecclesiastes.md",
+      "sha256": "sha256:3a4872848692b7608d8fe3906b54102fded46dead0000b181925c27da199ef7c",
+      "bytes": 30094
     },
     {
-      "path": "reference/scripture--old-testament--35-ecclesiastes.md",
-      "sha256": "sha256:d2348a40632fee5a0458f50ebc10a6b93045a6bd906025865afde9f4a721a392",
-      "bytes": 29874
+      "path": "reference/scripture--old-testament--35-song-of-songs.md",
+      "sha256": "sha256:5d9bf1f008f5030f993a2684e18878e97eef59afcd7396eb29e57792ae2bca6e",
+      "bytes": 14863
     },
     {
-      "path": "reference/scripture--old-testament--36-song-of-songs.md",
-      "sha256": "sha256:8311067fb9e1ff20e1c4d6474b6df1110465424f2bd5419210505384b09bf9b7",
-      "bytes": 14641
+      "path": "reference/scripture--old-testament--36-sirach.md",
+      "sha256": "sha256:29af3ecff73f3638f16ffb6667b8bbfa4b29ec688ef164ce5596ffd9a545ec3b",
+      "bytes": 150310
     },
     {
-      "path": "reference/scripture--old-testament--37-sirach.md",
-      "sha256": "sha256:fc4e647a22dde7fbd3c2c9fc29bb7fe14d3aecabe56b48d013f20595965b627f",
-      "bytes": 150102
+      "path": "reference/scripture--old-testament--37-isaiah.md",
+      "sha256": "sha256:e0b434f5aa60a6a18582763d0a9dcdf2ec99cc2586728939d2936dba3f84eda2",
+      "bytes": 198534
     },
     {
-      "path": "reference/scripture--old-testament--38-isaiah.md",
-      "sha256": "sha256:c2f4db43eb1dd14bf99d86a03762a4bb8cd4c51000bb5afd6eac894d11b2a11b",
-      "bytes": 198326
+      "path": "reference/scripture--old-testament--38-jeremiah.md",
+      "sha256": "sha256:7ff1b3823dae4652dc1a0607c16fa9158a0c0e9ba39fd546b7282bbe1feed1d2",
+      "bytes": 229971
     },
     {
-      "path": "reference/scripture--old-testament--39-jeremiah.md",
-      "sha256": "sha256:a4de84bd04e53a736a0f6184a5941a233d612b48cf0229d51ce061fe23be8c4c",
-      "bytes": 229759
+      "path": "reference/scripture--old-testament--39-lamentations.md",
+      "sha256": "sha256:9a34a8d306e2ea44232f28453c512787b7774ad992ea5e1092c82040f7c28f21",
+      "bytes": 19703
     },
     {
-      "path": "reference/scripture--old-testament--40-lamentations.md",
-      "sha256": "sha256:4cbdaf227113e80b757d9a56a075e547ac6984ed52b1b17f99a64ee6e0e28531",
-      "bytes": 19483
+      "path": "reference/scripture--old-testament--40-baruch.md",
+      "sha256": "sha256:9dd0657fbe514ab82b36a41d84703f08c08e0c9d713117eaea65592ba7ffd439",
+      "bytes": 18939
     },
     {
-      "path": "reference/scripture--old-testament--41-baruch.md",
-      "sha256": "sha256:d0b8a40aaaec705d1c366bfdf1719b201fd24e59240b0a28fff8dd347cf2c971",
-      "bytes": 28148
+      "path": "reference/scripture--old-testament--41-letter-of-jeremiah.md",
+      "sha256": "sha256:e392ddf7f5a515bf4ee0ffdb407ff9856805202d92be2ba540983c6ea5ba5f6b",
+      "bytes": 9960
     },
     {
-      "path": "reference/scripture--old-testament--42-letter-of-jeremiah.md",
-      "sha256": "sha256:65579c0c674b4db9dda75563cbe269d5e9d0b75a87867109a7b98cd650f7c4a5",
-      "bytes": 9769
+      "path": "reference/scripture--old-testament--42-4-baruch.md",
+      "sha256": "sha256:1b18a73b15b3facd6e069bb4c02211ca988bbee9ac223a0edc7c954334d43783",
+      "bytes": 29206
     },
     {
-      "path": "reference/scripture--old-testament--43-4-baruch.md",
-      "sha256": "sha256:af29bc7863671507dc9f9bf4d834674e7afb31e5aedcd0ee1ab6415e28c73f59",
-      "bytes": 29060
+      "path": "reference/scripture--old-testament--43-ezekiel.md",
+      "sha256": "sha256:8af2fee50d60834cc85defcfc42e166368d7a6e91a283b23881c809773e9f0e7",
+      "bytes": 209977
     },
     {
-      "path": "reference/scripture--old-testament--44-ezekiel.md",
-      "sha256": "sha256:ed3828a7c93a227b5ef91c99aab3e9c1e1e7afc21481788509f0dac9ec5417b0",
-      "bytes": 209767
+      "path": "reference/scripture--old-testament--44-daniel.md",
+      "sha256": "sha256:383f96e46f59a75226f0d82cafa674989033b9901e769e4ed2816b3d85d20223",
+      "bytes": 63902
     },
     {
-      "path": "reference/scripture--old-testament--45-daniel.md",
-      "sha256": "sha256:029cae5b2b9bc171712ff4d3fad3f2ce45a84abad912566320f16897961b4425",
-      "bytes": 63694
+      "path": "reference/scripture--old-testament--45-song-of-the-three.md",
+      "sha256": "sha256:7576b2f5404593c043888f20da2b419934de6422a112558a50a668f8ae73ed8e",
+      "bytes": 8211
     },
     {
-      "path": "reference/scripture--old-testament--46-song-of-the-three.md",
-      "sha256": "sha256:60c23174df94b20a543cac67e2a3fc9761106250f83a44b1ece89aaa1a192130",
-      "bytes": 8107
+      "path": "reference/scripture--old-testament--46-susanna.md",
+      "sha256": "sha256:53b6e981814a5979e092376e615eecc2207c5fd2a858cada80bb36c1db47a308",
+      "bytes": 8721
     },
     {
-      "path": "reference/scripture--old-testament--47-susanna.md",
-      "sha256": "sha256:916b2746ab0e4116074e2c7772e8962f5dbb18198b04bbb99e49430117903717",
-      "bytes": 8439
+      "path": "reference/scripture--old-testament--47-bel-and-the-dragon.md",
+      "sha256": "sha256:05bfa75652a8da4021377bb78bc78e9a9982b9f83ecf6a817074531d4d42d5d9",
+      "bytes": 6578
     },
     {
-      "path": "reference/scripture--old-testament--48-bel-and-the-dragon.md",
-      "sha256": "sha256:8a6e371a8ac4446723bf3cc102481e00b6daff628a82ad6dc56196ff1f889e3c",
-      "bytes": 6261
+      "path": "reference/scripture--old-testament--48-hosea.md",
+      "sha256": "sha256:3720be15a09bcd1f70f8e32d29f821bbdba4804726fd7161bcfb97131d5ac58a",
+      "bytes": 28993
     },
     {
-      "path": "reference/scripture--old-testament--49-hosea.md",
-      "sha256": "sha256:ee17e820257fbac377ed4e51e9548f7f5b33d16b5bc5fefcf8ab7bd11355d0c0",
-      "bytes": 28787
+      "path": "reference/scripture--old-testament--49-joel.md",
+      "sha256": "sha256:53cf48c859f13fac3a563a7717579c0a70d8f6bbc186924fb261bad258e1e159",
+      "bytes": 11419
     },
     {
-      "path": "reference/scripture--old-testament--50-joel.md",
-      "sha256": "sha256:8030c67058042e328a89d7909f670f65257d7cc8f9b9f26b2500aef75c4b53c3",
-      "bytes": 11215
+      "path": "reference/scripture--old-testament--50-amos.md",
+      "sha256": "sha256:6f9ebbc70b743193a03d387efe6fe81980f8a54305283c6568752785434e1354",
+      "bytes": 22952
     },
     {
-      "path": "reference/scripture--old-testament--51-amos.md",
-      "sha256": "sha256:3de90acb3d5b29e0416178ccb9647409343d24b30c7d2932067321b48cb5ffc6",
-      "bytes": 22748
+      "path": "reference/scripture--old-testament--51-obadiah.md",
+      "sha256": "sha256:17443e1eff8429089cb4187c5dffb27f08b7b442b36f98af0dc10807b9ee40f0",
+      "bytes": 4013
     },
     {
-      "path": "reference/scripture--old-testament--52-obadiah.md",
-      "sha256": "sha256:ea315b2c57a03fffe85bf40afe4a552290f5b6aa8e288a18c4c6613267d5880c",
-      "bytes": 3803
+      "path": "reference/scripture--old-testament--52-jonah.md",
+      "sha256": "sha256:52883fb96cbbde1e4f88497df2785b00bbbdf0decaf662c567948748928f67d3",
+      "bytes": 7411
     },
     {
-      "path": "reference/scripture--old-testament--53-jonah.md",
-      "sha256": "sha256:bfde916b2136e953faae584fb4e30085e5e2a38999f501b7cc6241ebbed4027b",
-      "bytes": 7205
+      "path": "reference/scripture--old-testament--53-micah.md",
+      "sha256": "sha256:ed3d43af8f8fa56d391007e0f14c288e98784a45b2344ffb8cfc9579fce8f790",
+      "bytes": 16910
     },
     {
-      "path": "reference/scripture--old-testament--54-micah.md",
-      "sha256": "sha256:c29517030298fd29cac204354a95fcaf5f0b5cb70b3635a7d3652843ce18f0e0",
-      "bytes": 16704
+      "path": "reference/scripture--old-testament--54-nahum.md",
+      "sha256": "sha256:17486ecd47ad66c2c4035e4ec551ebbf53313324ac497720b8c0cdb83f58190a",
+      "bytes": 7388
     },
     {
-      "path": "reference/scripture--old-testament--55-nahum.md",
-      "sha256": "sha256:cda1e1ab1766198f1668bb9a20ec39233332e4a57cd8ae5a056f0c9cb3faa29c",
-      "bytes": 7182
+      "path": "reference/scripture--old-testament--55-habakkuk.md",
+      "sha256": "sha256:474536efa7154c66f8de7216366e3f91cca1cf6a176c972540ba18f005a8b43c",
+      "bytes": 8377
     },
     {
-      "path": "reference/scripture--old-testament--56-habakkuk.md",
-      "sha256": "sha256:4867d9c6db44bc938f9e8353eb0df1c33eeb80f3079385caf6c6170053a658c1",
-      "bytes": 8165
+      "path": "reference/scripture--old-testament--56-zephaniah.md",
+      "sha256": "sha256:1751d78714fd2976dd9a6a3cb9fe4c55003aef07b51aec2df27847128f17ed2e",
+      "bytes": 9195
     },
     {
-      "path": "reference/scripture--old-testament--57-zephaniah.md",
-      "sha256": "sha256:fae664e8e70888322a5b9b53c6044da182234431407bc536368f008411079df4",
-      "bytes": 8981
+      "path": "reference/scripture--old-testament--57-haggai.md",
+      "sha256": "sha256:2a86e0cccdaabb4088f6a7d1005285ea3fe44aff0bbd2011b84016c75b0ec4f5",
+      "bytes": 6420
     },
     {
-      "path": "reference/scripture--old-testament--58-haggai.md",
-      "sha256": "sha256:8139ce0af6dbcf06254c537596809b06359b186a17090e34488c902adb349094",
-      "bytes": 6212
+      "path": "reference/scripture--old-testament--58-zechariah.md",
+      "sha256": "sha256:5db5f688f795f08f0c94ee89d4a80387387420c979f27e8d67b785b9b5d5bc5c",
+      "bytes": 33776
     },
     {
-      "path": "reference/scripture--old-testament--59-zechariah.md",
-      "sha256": "sha256:30b7010d108648b4e29567bd45e1e6819f38c1082190cec6711e8d33137fc79c",
-      "bytes": 33562
-    },
-    {
-      "path": "reference/scripture--old-testament--60-malachi.md",
-      "sha256": "sha256:e6533fd2187aad3bd65f6ede4c570d9e0c9be7bbd0ebd22dc2f339cb1d008639",
-      "bytes": 9853
+      "path": "reference/scripture--old-testament--59-malachi.md",
+      "sha256": "sha256:70cd0679d6ac3ec70439e76aa0b2e778644edbd4756c02b36d56801a58e2ade6",
+      "bytes": 10063
     },
     {
       "path": "reference/scripture--quran--surah-03.md",
@@ -2131,9 +2079,19 @@
       "bytes": 12579
     },
     {
+      "path": "reference/scripture--supplementary--01-2-enoch.md",
+      "sha256": "sha256:490c7df57970c2b1200500dcd8315a46edbeb5e13caaa6f299f2ecd9bf223c6b",
+      "bytes": 64276
+    },
+    {
+      "path": "reference/scripture--supplementary--02-1-clement.md",
+      "sha256": "sha256:94929fc859bedf7e1b6e1cf65f49c9342579bdaf1f192ab451525b0874633c21",
+      "bytes": 89673
+    },
+    {
       "path": "reference/upstream--README.md",
-      "sha256": "sha256:49af3cd6fc72fd38e1e7372c50fcc923dbad59fe78826ae3f39dd48385e669ee",
-      "bytes": 7746
+      "sha256": "sha256:19c59b5437ebae2836818177d27c4ef481ac35ef9014563d3c818a3bf37e112f",
+      "bytes": 7724
     },
     {
       "path": "reference/witnesses--josephus-antiquities-18.md",
@@ -2172,8 +2130,8 @@
     },
     {
       "path": "reference/witnesses--thallus-phlegon-fragments.md",
-      "sha256": "sha256:fe23795a77c373c324c059148ae18377d6bf58119cc3fb9ac9797fa9668ba4bb",
-      "bytes": 41833
+      "sha256": "sha256:aea9af9cdb57397db6248c3eda0702a2a708075ac8f49ce50da6b4b4d5bd80fd",
+      "bytes": 41829
     }
   ]
 }

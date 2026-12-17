@@ -1,13 +1,17 @@
 ---
 title: "The Fifth Book of Moses, Deuteronomy"
 collection: "scripture"
+canon_book: "Deuteronomy"
 canonical_section: "old-testament"
 ethiopian_canon_order: 5
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 34
-words: 27866
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 34
+words: 26879
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/old-testament/05-deuteronomy.md"
 ---
 
 # The Fifth Book of Moses, Deuteronomy

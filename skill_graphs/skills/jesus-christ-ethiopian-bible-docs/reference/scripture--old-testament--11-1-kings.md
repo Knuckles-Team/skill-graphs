@@ -1,13 +1,17 @@
 ---
 title: "The First Book of Kings"
 collection: "scripture"
+canon_book: "1 Kings"
 canonical_section: "old-testament"
 ethiopian_canon_order: 11
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 22
-words: 23692
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 22
+words: 22859
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/old-testament/11-1-kings.md"
 ---
 
 # The First Book of Kings

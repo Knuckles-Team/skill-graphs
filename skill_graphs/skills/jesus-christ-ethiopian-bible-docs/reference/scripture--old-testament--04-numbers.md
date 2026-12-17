@@ -1,13 +1,17 @@
 ---
 title: "The Fourth Book of Moses, Numbers"
 collection: "scripture"
+canon_book: "Numbers"
 canonical_section: "old-testament"
 ethiopian_canon_order: 4
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 36
-words: 32166
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 36
+words: 30848
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/old-testament/04-numbers.md"
 ---
 
 # The Fourth Book of Moses, Numbers

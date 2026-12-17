@@ -1,14 +1,17 @@
 ---
 title: "John’s First Letter"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/23-1-john.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/23-1-john.md"
-upstream_sha256: "sha256:1e88523e14ce875b31b67dac12d7ebaada9cf3f0791331d4cc096dddfe727576"
-kind: "primary"
-words: 2734
-chars: 14285
-prev: "scripture/new-testament/22-2-peter"
-next: "scripture/new-testament/24-2-john"
+canon_book: "1 John"
+canonical_section: "new-testament"
+ethiopian_canon_order: 23
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
+license: "Public domain"
+chapters: 5
+words: 2623
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/new-testament/23-1-john.md"
 ---
 
 # John’s First Letter

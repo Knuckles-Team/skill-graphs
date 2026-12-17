@@ -13,7 +13,7 @@ source_name: "Nicene and Post-Nicene Fathers, Series 2, vol. 1"
 source_url: "https://www.ccel.org/ccel/s/schaff/npnf201/cache/npnf201.txt"
 cited_by: ["A05"]
 source_text_sha256: "29a504e0b3f52de2a8550946128dc7260e329c56ba1833eac3172581c8fc7407"
-prev: "legal/common-christological-declaration-1994"
+prev: "witnesses/thallus-phlegon-fragments"
 next: "legal/pliny-trajan-letters-10-96-97"
 ---
 

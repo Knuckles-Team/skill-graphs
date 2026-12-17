@@ -17,7 +17,7 @@
     "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ScriptureTranslation"
   ],
   "source_url": "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ",
-  "file_count": 409,
+  "file_count": 412,
   "groups": {
     "archaeology": 9,
     "canon": 2,
@@ -32,7 +32,7 @@
     "provenance": 1,
     "references": 3,
     "registry": 1,
-    "scripture": 92,
+    "scripture": 95,
     "upstream": 1,
     "witnesses": 8
   },
@@ -120,20 +120,25 @@
     },
     {
       "path": "reference/canon--ethiopian-canonical-registry.md",
-      "title": "The Ethiopian Orthodox canon: 88-book registry",
+      "title": "The Ethiopian Orthodox canon: registry",
       "group": "canon",
-      "bytes": 14008,
+      "bytes": 26895,
       "headings": [
-        "The Ethiopian Orthodox canon: 88-book registry"
+        "The Ethiopian Orthodox canon: registry",
+        "The canon: 81 books",
+        "Old Testament",
+        "New Testament",
+        "Broader canon",
+        "Supplementary (outside the canon)"
       ]
     },
     {
       "path": "reference/canon--exclusion-ledger.md",
-      "title": "Exclusion ledger: canon books without a public-domain text",
+      "title": "Exclusion ledger: canon books without an English text",
       "group": "canon",
-      "bytes": 1274,
+      "bytes": 2498,
       "headings": [
-        "Exclusion ledger: canon books without a public-domain text"
+        "Exclusion ledger: canon books without an English text"
       ]
     },
     {
@@ -2757,7 +2762,7 @@
       "path": "reference/gospels--README.md",
       "title": "Extracanonical and Gnostic Texts",
       "group": "gospels",
-      "bytes": 4691,
+      "bytes": 4821,
       "headings": [
         "Extracanonical and Gnostic Texts",
         "Modern public-domain translations ([gospels.net](https://www.gospels.net/))",
@@ -2936,7 +2941,7 @@
       "path": "reference/kg--ancient-witnesses.md",
       "title": "Knowledge graph: the ancient witnesses index",
       "group": "kg",
-      "bytes": 1406,
+      "bytes": 1793,
       "headings": [
         "Knowledge graph: the ancient witnesses index"
       ]
@@ -2945,7 +2950,7 @@
       "path": "reference/kg--christological-titles.md",
       "title": "Knowledge graph: christological titles in the New Testament",
       "group": "kg",
-      "bytes": 2677,
+      "bytes": 4339,
       "headings": [
         "Knowledge graph: christological titles in the New Testament",
         "Notes for graph consumers"
@@ -2955,7 +2960,7 @@
       "path": "reference/kg--chronology.md",
       "title": "Knowledge graph: the chronology of Jesus's life",
       "group": "kg",
-      "bytes": 23972,
+      "bytes": 26241,
       "headings": [
         "Knowledge graph: the chronology of Jesus's life"
       ]
@@ -2964,7 +2969,7 @@
       "path": "reference/kg--genealogy.md",
       "title": "Knowledge graph: the genealogies of Jesus",
       "group": "kg",
-      "bytes": 4587,
+      "bytes": 4849,
       "headings": [
         "Knowledge graph: the genealogies of Jesus",
         "Matthew's line (Matthew 1:1\u201317)",
@@ -2976,7 +2981,7 @@
       "path": "reference/kg--geography.md",
       "title": "Knowledge graph: the geography of the Gospels",
       "group": "kg",
-      "bytes": 3767,
+      "bytes": 4512,
       "headings": [
         "Knowledge graph: the geography of the Gospels"
       ]
@@ -2985,7 +2990,7 @@
       "path": "reference/kg--interfaith.md",
       "title": "Knowledge graph: interfaith references to Jesus and John",
       "group": "kg",
-      "bytes": 8000,
+      "bytes": 7694,
       "headings": [
         "Knowledge graph: interfaith references to Jesus and John",
         "Qur'an, Surah 3 (Al-Imran), Palmer translation (1880)",
@@ -2999,7 +3004,7 @@
       "path": "reference/kg--prophecy.md",
       "title": "Knowledge graph: prophecy and fulfilment connections",
       "group": "kg",
-      "bytes": 14567,
+      "bytes": 16258,
       "headings": [
         "Knowledge graph: prophecy and fulfilment connections"
       ]
@@ -3008,7 +3013,7 @@
       "path": "reference/legal--hadrian-rescript-minucius-fundanus.md",
       "title": "Eusebius, Church History 4.9 \u2014 Hadrian's Rescript to Minucius Fundanus",
       "group": "legal",
-      "bytes": 4063,
+      "bytes": 4054,
       "headings": []
     },
     {
@@ -3035,12 +3040,13 @@
     },
     {
       "path": "reference/provenance.md",
-      "title": "Provenance",
+      "title": "Provenance, attribution and licensing",
       "group": "provenance",
-      "bytes": 113683,
+      "bytes": 131672,
       "headings": [
         "Provenance, attribution and licensing",
         "File register",
+        "Bible texts: Open Ethiopian Bible",
         "How the site and tooling were represented",
         "Licensing and attribution"
       ]
@@ -3056,9 +3062,9 @@
     },
     {
       "path": "reference/references--mirror-map.md",
-      "title": "References \u2014 Mirror Map",
+      "title": "Mirror map \u2014 dossier references linked to mirrored documents",
       "group": "references",
-      "bytes": 9017,
+      "bytes": 8995,
       "headings": [
         "Mirror map \u2014 dossier references linked to mirrored documents"
       ]
@@ -3076,10 +3082,11 @@
       "path": "reference/registry--gospel-registry.md",
       "title": "Registry of Gospels and Their Canonical Status",
       "group": "registry",
-      "bytes": 20465,
+      "bytes": 20393,
       "headings": [
         "Registry of Gospels and Their Canonical Status",
         "Status key",
+        "Ancient authorities cited",
         "1. The canonical gospels",
         "2. Gospel harmonies",
         "3. Sayings gospels and sayings collections",
@@ -3088,15 +3095,74 @@
         "Fragments and other gospels",
         "6. Narrative and Passion gospels",
         "7. Infancy gospels",
-        "New Testament canon by tradition",
-        "Sources for this registry"
+        "New Testament canon by tradition"
+      ]
+    },
+    {
+      "path": "reference/scripture--broader-canon--01-sinodos-teezaz.md",
+      "title": "Sinodos \u2014 Te'ezaz (Book of Canons)",
+      "group": "scripture",
+      "bytes": 163183,
+      "headings": [
+        "Sinodos \u2014 Te'ezaz (Book of Canons)",
+        "Translation of the Ethiopic Text",
+        "Statute 1.",
+        "Statute 2.",
+        "Statute 3.",
+        "Statute 4.",
+        "Statute 5.",
+        "Statute 6.",
+        "Statute 7.",
+        "Statute 8.",
+        "Statute 9.",
+        "Statute 10."
+      ]
+    },
+    {
+      "path": "reference/scripture--broader-canon--02-book-of-the-covenant-syriac-parallel.md",
+      "title": "The Testament of Our Lord \u2014 Syriac Parallel to the Book of the Covenant (Part 1)",
+      "group": "scripture",
+      "bytes": 132465,
+      "headings": [
+        "The Testament of Our Lord \u2014 Syriac Parallel to the Book of the Covenant (Part 1)",
+        "The First Book of Clement",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10"
+      ]
+    },
+    {
+      "path": "reference/scripture--broader-canon--03-didascalia.md",
+      "title": "Didascalia (Didesqelya) \u2014 The Ethiopic Didascalia",
+      "group": "scripture",
+      "bytes": 322677,
+      "headings": [
+        "Didascalia (Didesqelya) \u2014 The Ethiopic Didascalia",
+        "Chapter 1.",
+        "Chapter 2.",
+        "Chapter 3.",
+        "Chapter 4.",
+        "Chapter 5.",
+        "Chapter 6.",
+        "Chapter 7.",
+        "Chapter 8.",
+        "Chapter 9.",
+        "Chapter 10.",
+        "Chapter 11."
       ]
     },
     {
       "path": "reference/scripture--new-testament--01-matthew.md",
       "title": "The Good News According to Matthew",
       "group": "scripture",
-      "bytes": 139717,
+      "bytes": 139634,
       "headings": [
         "The Good News According to Matthew",
         "Chapter 1",
@@ -3116,7 +3182,7 @@
       "path": "reference/scripture--new-testament--02-mark.md",
       "title": "The Good News According to Mark",
       "group": "scripture",
-      "bytes": 86282,
+      "bytes": 86208,
       "headings": [
         "The Good News According to Mark",
         "Chapter 1",
@@ -3136,7 +3202,7 @@
       "path": "reference/scripture--new-testament--03-luke.md",
       "title": "The Good News According to Luke",
       "group": "scripture",
-      "bytes": 144351,
+      "bytes": 144279,
       "headings": [
         "The Good News According to Luke",
         "Chapter 1",
@@ -3156,7 +3222,7 @@
       "path": "reference/scripture--new-testament--04-john.md",
       "title": "The Good News According to John",
       "group": "scripture",
-      "bytes": 110162,
+      "bytes": 110076,
       "headings": [
         "The Good News According to John",
         "Chapter 1",
@@ -3176,7 +3242,7 @@
       "path": "reference/scripture--new-testament--05-acts.md",
       "title": "The Acts of the Apostles",
       "group": "scripture",
-      "bytes": 139749,
+      "bytes": 139703,
       "headings": [
         "The Acts of the Apostles",
         "Chapter 1",
@@ -3196,7 +3262,7 @@
       "path": "reference/scripture--new-testament--06-romans.md",
       "title": "Paul\u2019s Letter to the Romans",
       "group": "scripture",
-      "bytes": 56845,
+      "bytes": 56817,
       "headings": [
         "Paul\u2019s Letter to the Romans",
         "Chapter 1",
@@ -3216,7 +3282,7 @@
       "path": "reference/scripture--new-testament--07-1-corinthians.md",
       "title": "Paul\u2019s First Letter to the Corinthians",
       "group": "scripture",
-      "bytes": 54374,
+      "bytes": 54319,
       "headings": [
         "Paul\u2019s First Letter to the Corinthians",
         "Chapter 1",
@@ -3236,7 +3302,7 @@
       "path": "reference/scripture--new-testament--08-2-corinthians.md",
       "title": "Paul\u2019s Second Letter to the Corinthians",
       "group": "scripture",
-      "bytes": 35283,
+      "bytes": 35251,
       "headings": [
         "Paul\u2019s Second Letter to the Corinthians",
         "Chapter 1",
@@ -3256,7 +3322,7 @@
       "path": "reference/scripture--new-testament--09-galatians.md",
       "title": "Paul\u2019s Letter to the Galatians",
       "group": "scripture",
-      "bytes": 18870,
+      "bytes": 18812,
       "headings": [
         "Paul\u2019s Letter to the Galatians",
         "Chapter 1",
@@ -3271,7 +3337,7 @@
       "path": "reference/scripture--new-testament--10-ephesians.md",
       "title": "Paul\u2019s Letter to the Ephesians",
       "group": "scripture",
-      "bytes": 18612,
+      "bytes": 18564,
       "headings": [
         "Paul\u2019s Letter to the Ephesians",
         "Chapter 1",
@@ -3286,7 +3352,7 @@
       "path": "reference/scripture--new-testament--11-philippians.md",
       "title": "Paul\u2019s Letter to the Philippians",
       "group": "scripture",
-      "bytes": 13478,
+      "bytes": 13449,
       "headings": [
         "Paul\u2019s Letter to the Philippians",
         "Chapter 1",
@@ -3299,7 +3365,7 @@
       "path": "reference/scripture--new-testament--12-colossians.md",
       "title": "Paul\u2019s Letter to the Colossians",
       "group": "scripture",
-      "bytes": 12398,
+      "bytes": 12362,
       "headings": [
         "Paul\u2019s Letter to the Colossians",
         "Chapter 1",
@@ -3312,7 +3378,7 @@
       "path": "reference/scripture--new-testament--13-1-thessalonians.md",
       "title": "Paul\u2019s First Letter to the Thessalonians",
       "group": "scripture",
-      "bytes": 11285,
+      "bytes": 11250,
       "headings": [
         "Paul\u2019s First Letter to the Thessalonians",
         "Chapter 1",
@@ -3326,7 +3392,7 @@
       "path": "reference/scripture--new-testament--14-2-thessalonians.md",
       "title": "Paul\u2019s Second Letter to the Thessalonians",
       "group": "scripture",
-      "bytes": 6701,
+      "bytes": 6668,
       "headings": [
         "Paul\u2019s Second Letter to the Thessalonians",
         "Chapter 1",
@@ -3338,7 +3404,7 @@
       "path": "reference/scripture--new-testament--15-1-timothy.md",
       "title": "Paul\u2019s First Letter to Timothy",
       "group": "scripture",
-      "bytes": 14943,
+      "bytes": 14909,
       "headings": [
         "Paul\u2019s First Letter to Timothy",
         "Chapter 1",
@@ -3353,7 +3419,7 @@
       "path": "reference/scripture--new-testament--16-2-timothy.md",
       "title": "Paul\u2019s Second Letter to Timothy",
       "group": "scripture",
-      "bytes": 10411,
+      "bytes": 10388,
       "headings": [
         "Paul\u2019s Second Letter to Timothy",
         "Chapter 1",
@@ -3366,7 +3432,7 @@
       "path": "reference/scripture--new-testament--17-titus.md",
       "title": "Paul\u2019s Letter to Titus",
       "group": "scripture",
-      "bytes": 6168,
+      "bytes": 6142,
       "headings": [
         "Paul\u2019s Letter to Titus",
         "Chapter 1",
@@ -3378,7 +3444,7 @@
       "path": "reference/scripture--new-testament--18-philemon.md",
       "title": "Paul\u2019s Letter to Philemon",
       "group": "scripture",
-      "bytes": 3157,
+      "bytes": 3136,
       "headings": [
         "Paul\u2019s Letter to Philemon",
         "Chapter 1"
@@ -3388,7 +3454,7 @@
       "path": "reference/scripture--new-testament--19-hebrews.md",
       "title": "The Letter to the Hebrews",
       "group": "scripture",
-      "bytes": 42018,
+      "bytes": 41957,
       "headings": [
         "The Letter to the Hebrews",
         "Chapter 1",
@@ -3408,7 +3474,7 @@
       "path": "reference/scripture--new-testament--20-james.md",
       "title": "The Letter from James",
       "group": "scripture",
-      "bytes": 13989,
+      "bytes": 13965,
       "headings": [
         "The Letter from James",
         "Chapter 1",
@@ -3422,7 +3488,7 @@
       "path": "reference/scripture--new-testament--21-1-peter.md",
       "title": "Peter\u2019s First Letter",
       "group": "scripture",
-      "bytes": 15362,
+      "bytes": 15322,
       "headings": [
         "Peter\u2019s First Letter",
         "Chapter 1",
@@ -3436,7 +3502,7 @@
       "path": "reference/scripture--new-testament--22-2-peter.md",
       "title": "Peter\u2019s Second Letter",
       "group": "scripture",
-      "bytes": 9876,
+      "bytes": 9854,
       "headings": [
         "Peter\u2019s Second Letter",
         "Chapter 1",
@@ -3448,7 +3514,7 @@
       "path": "reference/scripture--new-testament--23-1-john.md",
       "title": "John\u2019s First Letter",
       "group": "scripture",
-      "bytes": 15031,
+      "bytes": 15008,
       "headings": [
         "John\u2019s First Letter",
         "Chapter 1",
@@ -3462,7 +3528,7 @@
       "path": "reference/scripture--new-testament--24-2-john.md",
       "title": "John\u2019s Second Letter",
       "group": "scripture",
-      "bytes": 2283,
+      "bytes": 2262,
       "headings": [
         "John\u2019s Second Letter",
         "Chapter 1"
@@ -3472,7 +3538,7 @@
       "path": "reference/scripture--new-testament--25-3-john.md",
       "title": "John\u2019s Third Letter",
       "group": "scripture",
-      "bytes": 2210,
+      "bytes": 2191,
       "headings": [
         "John\u2019s Third Letter",
         "Chapter 1"
@@ -3482,7 +3548,7 @@
       "path": "reference/scripture--new-testament--26-jude.md",
       "title": "The Letter from Jude",
       "group": "scripture",
-      "bytes": 4515,
+      "bytes": 4490,
       "headings": [
         "The Letter from Jude",
         "Chapter 1"
@@ -3492,7 +3558,7 @@
       "path": "reference/scripture--new-testament--27-revelation.md",
       "title": "The Revelation to John",
       "group": "scripture",
-      "bytes": 67192,
+      "bytes": 67182,
       "headings": [
         "The Revelation to John",
         "Chapter 1",
@@ -3509,19 +3575,10 @@
       ]
     },
     {
-      "path": "reference/scripture--new-testament--README.md",
-      "title": "New Testament \u2014 World English Bible (WEB)",
-      "group": "scripture",
-      "bytes": 3328,
-      "headings": [
-        "New Testament \u2014 World English Bible (WEB)"
-      ]
-    },
-    {
       "path": "reference/scripture--old-testament--01-genesis.md",
       "title": "The First Book of Moses, Genesis",
       "group": "scripture",
-      "bytes": 202021,
+      "bytes": 202231,
       "headings": [
         "The First Book of Moses, Genesis",
         "Chapter 1",
@@ -3541,7 +3598,7 @@
       "path": "reference/scripture--old-testament--02-exodus.md",
       "title": "The Second Book of Moses, Exodus",
       "group": "scripture",
-      "bytes": 171223,
+      "bytes": 171431,
       "headings": [
         "The Second Book of Moses, Exodus",
         "Chapter 1",
@@ -3561,7 +3618,7 @@
       "path": "reference/scripture--old-testament--03-leviticus.md",
       "title": "The Third Book of Moses, Leviticus",
       "group": "scripture",
-      "bytes": 128753,
+      "bytes": 128967,
       "headings": [
         "The Third Book of Moses, Leviticus",
         "Chapter 1",
@@ -3581,7 +3638,7 @@
       "path": "reference/scripture--old-testament--04-numbers.md",
       "title": "The Fourth Book of Moses, Numbers",
       "group": "scripture",
-      "bytes": 177552,
+      "bytes": 177762,
       "headings": [
         "The Fourth Book of Moses, Numbers",
         "Chapter 1",
@@ -3601,7 +3658,7 @@
       "path": "reference/scripture--old-testament--05-deuteronomy.md",
       "title": "The Fifth Book of Moses, Deuteronomy",
       "group": "scripture",
-      "bytes": 147783,
+      "bytes": 148001,
       "headings": [
         "The Fifth Book of Moses, Deuteronomy",
         "Chapter 1",
@@ -3621,7 +3678,7 @@
       "path": "reference/scripture--old-testament--06-joshua.md",
       "title": "The Book of Joshua",
       "group": "scripture",
-      "bytes": 100930,
+      "bytes": 101138,
       "headings": [
         "The Book of Joshua",
         "Chapter 1",
@@ -3641,7 +3698,7 @@
       "path": "reference/scripture--old-testament--07-judges.md",
       "title": "The Book of Judges",
       "group": "scripture",
-      "bytes": 100091,
+      "bytes": 100299,
       "headings": [
         "The Book of Judges",
         "Chapter 1",
@@ -3661,7 +3718,7 @@
       "path": "reference/scripture--old-testament--08-ruth.md",
       "title": "The Book of Ruth",
       "group": "scripture",
-      "bytes": 13762,
+      "bytes": 13966,
       "headings": [
         "The Book of Ruth",
         "Chapter 1",
@@ -3674,7 +3731,7 @@
       "path": "reference/scripture--old-testament--09-1-samuel.md",
       "title": "The First Book of Samuel",
       "group": "scripture",
-      "bytes": 131104,
+      "bytes": 131316,
       "headings": [
         "The First Book of Samuel",
         "Chapter 1",
@@ -3694,7 +3751,7 @@
       "path": "reference/scripture--old-testament--10-2-samuel.md",
       "title": "The Second Book of Samuel",
       "group": "scripture",
-      "bytes": 108376,
+      "bytes": 108588,
       "headings": [
         "The Second Book of Samuel",
         "Chapter 1",
@@ -3714,7 +3771,7 @@
       "path": "reference/scripture--old-testament--11-1-kings.md",
       "title": "The First Book of Kings",
       "group": "scripture",
-      "bytes": 128320,
+      "bytes": 128530,
       "headings": [
         "The First Book of Kings",
         "Chapter 1",
@@ -3734,7 +3791,7 @@
       "path": "reference/scripture--old-testament--12-2-kings.md",
       "title": "The Second Book of Kings",
       "group": "scripture",
-      "bytes": 122964,
+      "bytes": 123174,
       "headings": [
         "The Second Book of Kings",
         "Chapter 1",
@@ -3754,7 +3811,7 @@
       "path": "reference/scripture--old-testament--13-1-chronicles.md",
       "title": "The First Book of Chronicles",
       "group": "scripture",
-      "bytes": 114227,
+      "bytes": 114447,
       "headings": [
         "The First Book of Chronicles",
         "Chapter 1",
@@ -3774,7 +3831,7 @@
       "path": "reference/scripture--old-testament--14-2-chronicles.md",
       "title": "The Second Book of Chronicles",
       "group": "scripture",
-      "bytes": 140810,
+      "bytes": 141030,
       "headings": [
         "The Second Book of Chronicles",
         "Chapter 1",
@@ -3794,7 +3851,7 @@
       "path": "reference/scripture--old-testament--15-prayer-of-manasses.md",
       "title": "The Prayer of Manasses",
       "group": "scripture",
-      "bytes": 2731,
+      "bytes": 2957,
       "headings": [
         "The Prayer of Manasses",
         "Chapter 1"
@@ -3804,7 +3861,7 @@
       "path": "reference/scripture--old-testament--16-jubilees.md",
       "title": "The Book of Jubilees, or The Little Genesis",
       "group": "scripture",
-      "bytes": 269656,
+      "bytes": 269854,
       "headings": [
         "The Book of Jubilees, or The Little Genesis",
         "Prologue",
@@ -3824,7 +3881,7 @@
       "path": "reference/scripture--old-testament--17-book-of-enoch.md",
       "title": "The Book of Enoch",
       "group": "scripture",
-      "bytes": 217184,
+      "bytes": 217386,
       "headings": [
         "The Book of Enoch",
         "Chapter 1",
@@ -3841,30 +3898,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--18-2-enoch.md",
-      "title": "The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch",
-      "group": "scripture",
-      "bytes": 64078,
-      "headings": [
-        "The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch",
-        "Chapter 1",
-        "Chapter 2",
-        "Chapter 3",
-        "Chapter 4",
-        "Chapter 5",
-        "Chapter 6",
-        "Chapter 7",
-        "Chapter 8",
-        "Chapter 9",
-        "Chapter 10",
-        "Chapter 11"
-      ]
-    },
-    {
-      "path": "reference/scripture--old-testament--19-ezra.md",
+      "path": "reference/scripture--old-testament--18-ezra.md",
       "title": "The Book of Ezra",
       "group": "scripture",
-      "bytes": 41508,
+      "bytes": 41712,
       "headings": [
         "The Book of Ezra",
         "Chapter 1",
@@ -3880,10 +3917,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--20-nehemiah.md",
+      "path": "reference/scripture--old-testament--19-nehemiah.md",
       "title": "The Book of Nehemiah",
       "group": "scripture",
-      "bytes": 58808,
+      "bytes": 59020,
       "headings": [
         "The Book of Nehemiah",
         "Chapter 1",
@@ -3900,10 +3937,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--21-1-esdras.md",
+      "path": "reference/scripture--old-testament--20-1-esdras.md",
       "title": "The First Book of Esdras, or Ezra Kali",
       "group": "scripture",
-      "bytes": 65658,
+      "bytes": 65885,
       "headings": [
         "The First Book of Esdras, or Ezra Kali",
         "Chapter 1",
@@ -3918,10 +3955,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--22-2-esdras.md",
+      "path": "reference/scripture--old-testament--21-2-esdras.md",
       "title": "The Second Book of Esdras, or Ezra Sutu'el",
       "group": "scripture",
-      "bytes": 123946,
+      "bytes": 124167,
       "headings": [
         "The Second Book of Esdras, or Ezra Sutu'el",
         "Chapter 1",
@@ -3938,10 +3975,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--23-tobit.md",
+      "path": "reference/scripture--old-testament--22-tobit.md",
       "title": "The Book of Tobit",
       "group": "scripture",
-      "bytes": 37483,
+      "bytes": 37689,
       "headings": [
         "The Book of Tobit",
         "Chapter 1",
@@ -3958,10 +3995,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--24-judith.md",
+      "path": "reference/scripture--old-testament--23-judith.md",
       "title": "The Book of Judith",
       "group": "scripture",
-      "bytes": 61138,
+      "bytes": 61346,
       "headings": [
         "The Book of Judith",
         "Chapter 1",
@@ -3978,12 +4015,12 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--25-esther.md",
-      "title": "The Book of Esther",
+      "path": "reference/scripture--old-testament--24-esther.md",
+      "title": "Esther (Hebrew text)",
       "group": "scripture",
-      "bytes": 31065,
+      "bytes": 31422,
       "headings": [
-        "The Book of Esther",
+        "Esther (Hebrew text)",
         "Chapter 1",
         "Chapter 2",
         "Chapter 3",
@@ -3997,12 +4034,12 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--26-additions-to-esther.md",
-      "title": "Additions to Esther, translated from the Greek Septuagint",
+      "path": "reference/scripture--old-testament--25-additions-to-esther.md",
+      "title": "Esther (Greek text, including the Additions)",
       "group": "scripture",
-      "bytes": 41269,
+      "bytes": 41685,
       "headings": [
-        "Additions to Esther, translated from the Greek Septuagint",
+        "Esther (Greek text, including the Additions)",
         "Chapter 1",
         "Chapter 2",
         "Chapter 3",
@@ -4016,10 +4053,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--27-meqabyan-i.md",
+      "path": "reference/scripture--old-testament--26-meqabyan-i.md",
       "title": "The Book of Meqabyan I",
       "group": "scripture",
-      "bytes": 147750,
+      "bytes": 147733,
       "headings": [
         "The Book of Meqabyan I",
         "Chapter 1",
@@ -4036,10 +4073,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--28-meqabyan-ii.md",
+      "path": "reference/scripture--old-testament--27-meqabyan-ii.md",
       "title": "The Book of Meqabyan II",
       "group": "scripture",
-      "bytes": 86946,
+      "bytes": 81166,
       "headings": [
         "The Book of Meqabyan II",
         "Chapter 1",
@@ -4056,10 +4093,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--29-meqabyan-iii.md",
+      "path": "reference/scripture--old-testament--28-meqabyan-iii.md",
       "title": "The Book of Meqabyan III",
       "group": "scripture",
-      "bytes": 44032,
+      "bytes": 42356,
       "headings": [
         "The Book of Meqabyan III",
         "Chapter 1",
@@ -4075,10 +4112,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--30-job.md",
+      "path": "reference/scripture--old-testament--29-job.md",
       "title": "The Book of Job",
       "group": "scripture",
-      "bytes": 100398,
+      "bytes": 100600,
       "headings": [
         "The Book of Job",
         "Chapter 1",
@@ -4095,10 +4132,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--31-psalms.md",
+      "path": "reference/scripture--old-testament--30-psalms.md",
       "title": "The Psalms",
       "group": "scripture",
-      "bytes": 240838,
+      "bytes": 241046,
       "headings": [
         "The Psalms",
         "Chapter 1",
@@ -4115,20 +4152,20 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--32-psalm-151.md",
+      "path": "reference/scripture--old-testament--31-psalm-151.md",
       "title": "Psalm 151",
       "group": "scripture",
-      "bytes": 1037,
+      "bytes": 1248,
       "headings": [
         "Psalm 151",
         "Chapter 1"
       ]
     },
     {
-      "path": "reference/scripture--old-testament--33-proverbs.md",
+      "path": "reference/scripture--old-testament--32-proverbs.md",
       "title": "The Proverbs",
       "group": "scripture",
-      "bytes": 84462,
+      "bytes": 84674,
       "headings": [
         "The Proverbs",
         "Chapter 1",
@@ -4145,10 +4182,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--34-wisdom-of-solomon.md",
+      "path": "reference/scripture--old-testament--33-wisdom-of-solomon.md",
       "title": "The Wisdom of Solomon",
       "group": "scripture",
-      "bytes": 60864,
+      "bytes": 61094,
       "headings": [
         "The Wisdom of Solomon",
         "Chapter 1",
@@ -4165,10 +4202,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--35-ecclesiastes.md",
+      "path": "reference/scripture--old-testament--34-ecclesiastes.md",
       "title": "Ecclesiastes or, The Preacher",
       "group": "scripture",
-      "bytes": 29874,
+      "bytes": 30094,
       "headings": [
         "Ecclesiastes or, The Preacher",
         "Chapter 1",
@@ -4185,10 +4222,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--36-song-of-songs.md",
+      "path": "reference/scripture--old-testament--35-song-of-songs.md",
       "title": "The Song of Songs, or Song of Solomon",
       "group": "scripture",
-      "bytes": 14641,
+      "bytes": 14863,
       "headings": [
         "The Song of Songs, or Song of Solomon",
         "Chapter 1",
@@ -4202,10 +4239,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--37-sirach.md",
+      "path": "reference/scripture--old-testament--36-sirach.md",
       "title": "The Wisdom of Jesus the Son of Sirach, or Ecclesiasticus",
       "group": "scripture",
-      "bytes": 150102,
+      "bytes": 150310,
       "headings": [
         "The Wisdom of Jesus the Son of Sirach, or Ecclesiasticus",
         "Chapter 1",
@@ -4222,10 +4259,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--38-isaiah.md",
+      "path": "reference/scripture--old-testament--37-isaiah.md",
       "title": "The Book of the Prophet Isaiah",
       "group": "scripture",
-      "bytes": 198326,
+      "bytes": 198534,
       "headings": [
         "The Book of the Prophet Isaiah",
         "Chapter 1",
@@ -4242,10 +4279,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--39-jeremiah.md",
+      "path": "reference/scripture--old-testament--38-jeremiah.md",
       "title": "The Book of Jeremiah",
       "group": "scripture",
-      "bytes": 229759,
+      "bytes": 229971,
       "headings": [
         "The Book of Jeremiah",
         "Chapter 1",
@@ -4262,10 +4299,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--40-lamentations.md",
+      "path": "reference/scripture--old-testament--39-lamentations.md",
       "title": "The Lamentations of Jeremiah",
       "group": "scripture",
-      "bytes": 19483,
+      "bytes": 19703,
       "headings": [
         "The Lamentations of Jeremiah",
         "Chapter 1",
@@ -4276,35 +4313,34 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--41-baruch.md",
+      "path": "reference/scripture--old-testament--40-baruch.md",
       "title": "The Book of Baruch",
       "group": "scripture",
-      "bytes": 28148,
+      "bytes": 18939,
       "headings": [
         "The Book of Baruch",
         "Chapter 1",
         "Chapter 2",
         "Chapter 3",
         "Chapter 4",
-        "Chapter 5",
-        "Chapter 6"
+        "Chapter 5"
       ]
     },
     {
-      "path": "reference/scripture--old-testament--42-letter-of-jeremiah.md",
+      "path": "reference/scripture--old-testament--41-letter-of-jeremiah.md",
       "title": "The Letter of Jeremiah",
       "group": "scripture",
-      "bytes": 9769,
+      "bytes": 9960,
       "headings": [
         "The Letter of Jeremiah",
         "Chapter 1"
       ]
     },
     {
-      "path": "reference/scripture--old-testament--43-4-baruch.md",
+      "path": "reference/scripture--old-testament--42-4-baruch.md",
       "title": "4 Baruch, or Paralipomena of Jeremiah",
       "group": "scripture",
-      "bytes": 29060,
+      "bytes": 29206,
       "headings": [
         "4 Baruch, or Paralipomena of Jeremiah",
         "Chapter 1",
@@ -4319,10 +4355,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--44-ezekiel.md",
+      "path": "reference/scripture--old-testament--43-ezekiel.md",
       "title": "The Book of Ezekiel",
       "group": "scripture",
-      "bytes": 209767,
+      "bytes": 209977,
       "headings": [
         "The Book of Ezekiel",
         "Chapter 1",
@@ -4339,10 +4375,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--45-daniel.md",
+      "path": "reference/scripture--old-testament--44-daniel.md",
       "title": "The Book of Daniel",
       "group": "scripture",
-      "bytes": 63694,
+      "bytes": 63902,
       "headings": [
         "The Book of Daniel",
         "Chapter 1",
@@ -4359,40 +4395,40 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--46-song-of-the-three.md",
+      "path": "reference/scripture--old-testament--45-song-of-the-three.md",
       "title": "The Song of the Three Holy Children, or The Prayer of Azariah",
       "group": "scripture",
-      "bytes": 8107,
+      "bytes": 8211,
       "headings": [
         "The Song of the Three Holy Children, or The Prayer of Azariah",
         "Chapter 1"
       ]
     },
     {
-      "path": "reference/scripture--old-testament--47-susanna.md",
+      "path": "reference/scripture--old-testament--46-susanna.md",
       "title": "The History of Susanna",
       "group": "scripture",
-      "bytes": 8439,
+      "bytes": 8721,
       "headings": [
         "The History of Susanna",
         "Chapter 1"
       ]
     },
     {
-      "path": "reference/scripture--old-testament--48-bel-and-the-dragon.md",
+      "path": "reference/scripture--old-testament--47-bel-and-the-dragon.md",
       "title": "Bel and the Dragon",
       "group": "scripture",
-      "bytes": 6261,
+      "bytes": 6578,
       "headings": [
         "Bel and the Dragon",
         "Chapter 1"
       ]
     },
     {
-      "path": "reference/scripture--old-testament--49-hosea.md",
+      "path": "reference/scripture--old-testament--48-hosea.md",
       "title": "The Book of Hosea",
       "group": "scripture",
-      "bytes": 28787,
+      "bytes": 28993,
       "headings": [
         "The Book of Hosea",
         "Chapter 1",
@@ -4409,10 +4445,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--50-joel.md",
+      "path": "reference/scripture--old-testament--49-joel.md",
       "title": "The Book of Joel",
       "group": "scripture",
-      "bytes": 11215,
+      "bytes": 11419,
       "headings": [
         "The Book of Joel",
         "Chapter 1",
@@ -4421,10 +4457,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--51-amos.md",
+      "path": "reference/scripture--old-testament--50-amos.md",
       "title": "The Book of Amos",
       "group": "scripture",
-      "bytes": 22748,
+      "bytes": 22952,
       "headings": [
         "The Book of Amos",
         "Chapter 1",
@@ -4439,20 +4475,20 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--52-obadiah.md",
+      "path": "reference/scripture--old-testament--51-obadiah.md",
       "title": "The Book of Obadiah",
       "group": "scripture",
-      "bytes": 3803,
+      "bytes": 4013,
       "headings": [
         "The Book of Obadiah",
         "Chapter 1"
       ]
     },
     {
-      "path": "reference/scripture--old-testament--53-jonah.md",
+      "path": "reference/scripture--old-testament--52-jonah.md",
       "title": "The Book of Jonah",
       "group": "scripture",
-      "bytes": 7205,
+      "bytes": 7411,
       "headings": [
         "The Book of Jonah",
         "Chapter 1",
@@ -4462,10 +4498,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--54-micah.md",
+      "path": "reference/scripture--old-testament--53-micah.md",
       "title": "The Book of Micah",
       "group": "scripture",
-      "bytes": 16704,
+      "bytes": 16910,
       "headings": [
         "The Book of Micah",
         "Chapter 1",
@@ -4478,10 +4514,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--55-nahum.md",
+      "path": "reference/scripture--old-testament--54-nahum.md",
       "title": "The Book of Nahum",
       "group": "scripture",
-      "bytes": 7182,
+      "bytes": 7388,
       "headings": [
         "The Book of Nahum",
         "Chapter 1",
@@ -4490,10 +4526,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--56-habakkuk.md",
+      "path": "reference/scripture--old-testament--55-habakkuk.md",
       "title": "The Book of Habakkuk",
       "group": "scripture",
-      "bytes": 8165,
+      "bytes": 8377,
       "headings": [
         "The Book of Habakkuk",
         "Chapter 1",
@@ -4502,10 +4538,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--57-zephaniah.md",
+      "path": "reference/scripture--old-testament--56-zephaniah.md",
       "title": "The Book of Zephaniah",
       "group": "scripture",
-      "bytes": 8981,
+      "bytes": 9195,
       "headings": [
         "The Book of Zephaniah",
         "Chapter 1",
@@ -4514,10 +4550,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--58-haggai.md",
+      "path": "reference/scripture--old-testament--57-haggai.md",
       "title": "The Book of Haggai",
       "group": "scripture",
-      "bytes": 6212,
+      "bytes": 6420,
       "headings": [
         "The Book of Haggai",
         "Chapter 1",
@@ -4525,10 +4561,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--59-zechariah.md",
+      "path": "reference/scripture--old-testament--58-zechariah.md",
       "title": "The Book of Zechariah",
       "group": "scripture",
-      "bytes": 33562,
+      "bytes": 33776,
       "headings": [
         "The Book of Zechariah",
         "Chapter 1",
@@ -4545,10 +4581,10 @@
       ]
     },
     {
-      "path": "reference/scripture--old-testament--60-malachi.md",
+      "path": "reference/scripture--old-testament--59-malachi.md",
       "title": "The Book of Malachi",
       "group": "scripture",
-      "bytes": 9853,
+      "bytes": 10063,
       "headings": [
         "The Book of Malachi",
         "Chapter 1",
@@ -4586,10 +4622,39 @@
       "headings": []
     },
     {
+      "path": "reference/scripture--supplementary--01-2-enoch.md",
+      "title": "The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch",
+      "group": "scripture",
+      "bytes": 64276,
+      "headings": [
+        "The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--supplementary--02-1-clement.md",
+      "title": "First Epistle of Clement to the Corinthians",
+      "group": "scripture",
+      "bytes": 89673,
+      "headings": [
+        "First Epistle of Clement to the Corinthians"
+      ]
+    },
+    {
       "path": "reference/upstream--README.md",
       "title": "Jesus Christ: a chronological research dossier, its sources, and an archive",
       "group": "upstream",
-      "bytes": 7746,
+      "bytes": 7724,
       "headings": [
         "Jesus Christ: a chronological research dossier, its sources, and an archive",
         "The collections",
@@ -4669,7 +4734,7 @@
       "path": "reference/witnesses--thallus-phlegon-fragments.md",
       "title": "Julius Africanus, Extant Fragments of the Chronography (incl. Thallus & Phlegon notices)",
       "group": "witnesses",
-      "bytes": 41833,
+      "bytes": 41829,
       "headings": []
     }
   ]

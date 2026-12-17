@@ -14,7 +14,7 @@ source_url: "https://www.ccel.org/ccel/s/schaff/anf06/cache/anf06.txt"
 cited_by: ["R31", "R32"]
 source_text_sha256: "6d373ceb64df4b8a30931d79a9cc29f678016529b2a151dbe55f69909e62c6fc"
 prev: "witnesses/talmud-sanhedrin-43a"
-next: "legal/common-christological-declaration-1994"
+next: "legal/hadrian-rescript-minucius-fundanus"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/anf06/cache/anf06.txt on 2026-10-26. -->

@@ -15,9 +15,9 @@ Converted natively from `collections/references/links.json` (95 entries). A refe
 | A29 | archaeology/dura-europos-christian-building | reference/archaeology--dura-europos-christian-building.md |
 | A30 | archaeology/megiddo-mosaic | reference/archaeology--megiddo-mosaic.md |
 | A31 | archaeology/frankfurt-silver-amulet | reference/archaeology--frankfurt-silver-amulet.md |
-| A32 | denominational/norms-supernatural-phenomena-2024 | reference/denominational--norms-supernatural-phenomena-2024.md |
-| A34 | denominational/dilexit-nos-2024 | reference/denominational--dilexit-nos-2024.md |
-| A42 | denominational/nostra-aetate-1965 | reference/denominational--nostra-aetate-1965.md |
+| A32 | denominational/norms-supernatural-phenomena-2024 | not included (Holy See copyright; citation only) |
+| A34 | denominational/dilexit-nos-2024 | not included (Holy See copyright; citation only) |
+| A42 | denominational/nostra-aetate-1965 | not included (Holy See copyright; citation only) |
 | A47 | archaeology/shroud-of-turin-radiocarbon | reference/archaeology--shroud-of-turin-radiocarbon.md |
 | A55 | archaeology/nazareth-inscription | reference/archaeology--nazareth-inscription.md |
 | L03 | scripture/new-testament/03-luke | reference/scripture--new-testament--03-luke.md |
@@ -93,9 +93,9 @@ Converted natively from `collections/references/links.json` (95 entries). A refe
 | R48 | gospels/gospel-of-philip | reference/gospels--gospel-of-philip.md |
 | R49 | gospels/gospel-of-truth | reference/gospels--gospel-of-truth.md |
 | R53 | gospels/secret-book-of-james | reference/gospels--secret-book-of-james.md |
-| R84 | legal/common-christological-declaration-1994 | reference/legal--common-christological-declaration-1994.md |
+| R84 | legal/common-christological-declaration-1994 | not included (Holy See copyright; citation only) |
 | R90 | scripture/quran/surah-04 | reference/scripture--quran--surah-04.md |
 | R91 | scripture/quran/surah-19 | reference/scripture--quran--surah-19.md |
 | R93 | scripture/quran/surah-05 | reference/scripture--quran--surah-05.md |
-| R95 | denominational/catechism-ccc-464-469 | reference/denominational--catechism-ccc-464-469.md |
+| R95 | denominational/catechism-ccc-464-469 | not included (Holy See copyright; citation only) |
 | R98 | scripture/quran/surah-03 | reference/scripture--quran--surah-03.md |

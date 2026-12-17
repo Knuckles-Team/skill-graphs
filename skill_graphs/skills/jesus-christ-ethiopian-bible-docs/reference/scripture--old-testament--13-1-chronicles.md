@@ -1,13 +1,17 @@
 ---
 title: "The First Book of Chronicles"
 collection: "scripture"
+canon_book: "1 Chronicles"
 canonical_section: "old-testament"
 ethiopian_canon_order: 13
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 29
-words: 20061
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 29
+words: 19095
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/old-testament/13-1-chronicles.md"
 ---
 
 # The First Book of Chronicles

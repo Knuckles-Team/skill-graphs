@@ -1,12 +1,21 @@
 ---
-title: "Exclusion ledger: canon books without a public-domain text"
+title: "Exclusion ledger: canon books without an English text"
 collection: "canon"
 kg_card: "exclusion-ledger"
-license: "Public domain"
+license: "CC0-1.0"
 ---
 
-# Exclusion ledger: canon books without a public-domain text
+# Exclusion ledger: canon books without an English text
 
-**No canon book is currently excluded** — all 88 books carry a text in this graph.
+Canon books of the Ethiopian Orthodox Tewahedo Church for which neither this graph nor its Bible source, the [Open Ethiopian Bible](https://github.com/Knucklessg1/open-ethiopian-bible), carries an English text. The list follows that repository's `CANON.md`. Each book would need a new translation; no public-domain English translation of any of them is known.
 
-History: Meqabyan I–III (books 27–29) were originally recorded here as excluded, because the Meqabyan are Ethiopian-original works with no English translation older than the 2024 Wilson compilation (Asher Wilson, Holy Word Press), which is commercial and copyrighted. In December 2026 that exclusion was lifted: fresh agent translations were produced for this graph directly from the Ge'ez manuscripts — base witness EMML 515 (vHMML Reading Room record 202354), digitized under the owner's authenticated vHMML account for internal research, with the EMML 652 gap witness (record 202935) covering 2 Meqabyan 20:1–21:3. The Ge'ez base text is ancient and public domain; the English renderings are new works made for this graph and are released as public domain. The Wilson compilation was not used at any point. The digitized manuscript images themselves are research intermediates (© the holding libraries via vHMML, CC BY-NC) and are not redistributed in this graph.
+| Book | Part of the canon | Status | What is carried instead |
+|------|-------------------|--------|-------------------------|
+| Josippon | often listed with the broader canon (counted in the Old Testament) | no public-domain English translation known | nothing |
+| Ethiopic Clement (*Qälēmentos*) | broader canon (New Testament count) | no public-domain English translation known | nothing; the Greek First Epistle of Clement is a different work and is carried only as a supplementary text outside the canon (`scripture--supplementary--02-1-clement.md`) |
+| Sinodos: Ser'ata Seyon | broader canon, one of the four books of the Sinodos | no public-domain English translation located | nothing |
+| Sinodos: Gessew | broader canon, one of the four books of the Sinodos | no public-domain English translation; the only 19th-century edition (Fell, 1871) is in Latin | nothing |
+| Sinodos: Abtelis | broader canon, one of the four books of the Sinodos | no published translation known (unpublished as of Cowley, 1974) | nothing |
+| Book of the Covenant (Mäṣafä Kidan), Ge'ez text | broader canon (two books) | no public-domain English translation; the critical editions (Beylot 1984 for Part 1; Guerrier and Grébaut 1913 for Part 2) are in French and under copyright | *The Testament of Our Lord* (Cooper and Maclean, 1902), an English translation of the Syriac Testamentum Domini, carried as a parallel to Part 1 only (`scripture--broader-canon--02-book-of-the-covenant-syriac-parallel.md`); it is not a translation of the Ge'ez text and does not include Part 2 |
+
+The Te'ezaz, the fourth book of the Sinodos, is carried (`scripture--broader-canon--01-sinodos-teezaz.md`, G. W. Horner, 1904), as is the Didascalia (`scripture--broader-canon--03-didascalia.md`, J. M. Harden, 1920). Every Old Testament book of the 54-book scholarly list and all 27 New Testament books carry an English text; see `canon--ethiopian-canonical-registry.md`.

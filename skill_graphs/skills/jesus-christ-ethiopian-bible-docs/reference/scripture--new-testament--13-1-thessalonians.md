@@ -1,14 +1,17 @@
 ---
 title: "Paul’s First Letter to the Thessalonians"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/13-1-thessalonians.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/13-1-thessalonians.md"
-upstream_sha256: "sha256:06fbfb8bb856ef7e4a371276b21069b0dadc839bf68b0f44988b1e79dc247835"
-kind: "primary"
-words: 1984
-chars: 10622
-prev: "scripture/new-testament/12-colossians"
-next: "scripture/new-testament/14-2-thessalonians"
+canon_book: "1 Thessalonians"
+canonical_section: "new-testament"
+ethiopian_canon_order: 13
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
+license: "Public domain"
+chapters: 5
+words: 1889
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/new-testament/13-1-thessalonians.md"
 ---
 
 # Paul’s First Letter to the Thessalonians

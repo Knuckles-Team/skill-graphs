@@ -1,13 +1,17 @@
 ---
 title: "The First Book of Samuel"
 collection: "scripture"
+canon_book: "1 Samuel"
 canonical_section: "old-testament"
 ethiopian_canon_order: 9
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 31
-words: 24224
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 31
+words: 23388
+source_repo: "https://github.com/Knucklessg1/open-ethiopian-bible"
+source_commit: "ed8d96674715cc410b8637249fd17d9e78d42b16"
+source_path: "books/old-testament/09-1-samuel.md"
 ---
 
 # The First Book of Samuel
