@@ -1,14 +1,17 @@
 ---
 title: "The Good News According to Mark"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/02-mark.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/02-mark.md"
-upstream_sha256: "sha256:8bbfc9a9deb3ca104194e6ea2c1de43978d14c3e8d0a2ce6e75c36c75f5c75e7"
-kind: "primary"
-words: 15519
-chars: 84014
+canon_book: "Mark"
+canonical_section: "new-testament"
+ethiopian_canon_order: 2
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 16
+words: 14824
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/02-mark.md"
 ---
 
 # The Good News According to Mark

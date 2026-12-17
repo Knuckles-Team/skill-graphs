@@ -8,47 +8,47 @@ license: "CC0-1.0"
 
 # Knowledge graph: interfaith references to Jesus and John
 
-The corpus carries four Qur'an surahs in the E. H. Palmer translation (Sacred Books of the East, 1880 — public domain): Al-Imran (3), An-Nisa (4), Al-Ma'idah (5) and Maryam (19) — the surahs the Christian tradition has long read for its proof-texts. This card indexes the mentions of Jesus (ʿĪsā), John (Yaḥyā), Mary (Maryam), Zachariah, the Messiah and the 'gospel' found in those files. Palmer's extraction numbers verses sparsely; each segment is attributed to its inline verse number, or marked '—' when it precedes the first one.
+The corpus carries four Qur'an surahs in the E. H. Palmer translation (Sacred Books of the East, 1880 — public domain): Al-Imran (3), An-Nisa (4), Al-Ma'idah (5) and Maryam (19) — the surahs the Christian tradition has long read for its proof-texts. This card indexes the mentions of Jesus (ʿĪsā), John (Yaḥyā), Mary (Maryam), Zachariah, the Messiah and the 'gospel' found in those files. Palmer prints a verse number only at every fifth verse, and a few of those are missing from the transcription, so each entry is a span of Palmer's verses from one printed number to the next (Palmer's numbering can differ from modern editions). Each entry gives the names found in the span and the first sentence that contains one of them; Palmer's footnotes are excluded.
 
 ## Qur'an, Surah 3 (Al-Imran), Palmer translation (1880)
 
-- **—** [gospel] The Chapter of Imrân’s Family. (III. Medina.) In the name of the merciful and compassionate God. A.L.M. God, there is no god but He, the living, the self-subsistent. He has sent down to thee the Book in truth, confirming
-- **30** [John, Mary, Zachariah] Verily, God has chosen Adam, and Noah, and Abraham′s people, and Imrân′s[5] people above the world,—a seed, of which one succeeds the other, but God both hears and knows. When Imrân′s wife said, ‘Lord! I have vowed to Th
-- **35** [Mary] He said, ‘My Lord, how can there be to me a boy when old age has reached me, and my wife is barren? ’ Said he, ‘Thus God does what He pleaseth.’ He said, ‘My Lord, make for me a sign.’ He said, ‘Thy sign is that thou sha
-- **40** [Jesus, Mary, Messiah, gospel] When the angel said, ‘O Mary! verily, God gives thee the glad tidings of a Word from Him; his name shall be the Messiah Jesus the son of Mary, regarded in this world and the next and of those whose place is nigh to God. 
-- **45** [Jesus] And when Jesus perceived their unbelief, He said, ‘Who are my helpers for God?’ Said the apostles[8], ‘We are God’s helpers. We believe in God, so bear witness that we are resigned[9]. Lord, we have believed in what Thou
-- **50** [Jesus] But as for those who believe and do what is right, He will pay them their reward, for God loves not the unjust. That is what we recite to thee of the signs and of the wise reminder[11]. Verily, the likeness of Jesus ​wit
-- **55** [gospel] Verily, those are the true stories, and there is no god but God, and, verily, God He is the mighty, the wise; but if they turn back, God knows the evildoers. Say, ‘O ye people of the Book, come to a word laid down plainl
-- **75** [Jesus] And when God took the compact from the prophets ‘(this is) surely what we have given you of the Book and wisdom. Then shall come to you the Apostle confirming what is with you. Ye must believe in him and help him.’ He sa
+- **vv. 1–4** [gospel] He has sent down to thee the Book in truth, confirming what was before it, and has revealed the law, and the gospel before for the guidance of men, and has revealed the Discrimination.
+- **vv. 30–34** [John, Mary, Zachariah] And when she brought it forth she said, ‘ Verily, I have brought it forth a female’—but God knew best what she brought forth ; and a male is not like a female—‘ I have called her Mary, and I seek a refuge in Thee for her and for her seed from Satan the pelted.’
+- **vv. 35–39** [Mary] And when the angels said, ‘O Mary! verily, God has chosen thee, and has purified thee, and has chosen thee above the women of the world.
+- **vv. 40–44** [Jesus, Mary, Messiah, gospel] When the angel said, ‘O Mary! verily, God gives thee the glad tidings of a Word from Him; his name shall be the Messiah Jesus the son of Mary, regarded in this world and the next and of those whose place is nigh to God.
+- **vv. 45–49** [Jesus] And when Jesus perceived their unbelief, He said, ‘Who are my helpers for God?’
+- **vv. 50–54** [Jesus] Verily, the likeness of Jesus with God is as the likeness of Adam.
+- **vv. 55–59** [gospel] O people of the Book, why do ye dispute about Abraham, when the law and the gospel were not revealed until after him?
+- **vv. 75–79** [Jesus] Say, ‘We believe in God, and what has been revealed to thee, and what was revealed to Abraham, and Ishmael, and Isaac, and Jacob, and the tribes, and what was given to Moses, and Jesus, and the prophets from their Lord,—we will make no distinction between any of them,—and we are unto Him resigned.
 
 ## Qur'an, Surah 4 (An-Nisa), Palmer translation (1880)
 
-- **145** [Jesus, Mary, Messiah] Save those who turn again, and do right, and take tight hold on God, and are sincere in religion to God; these are with the believers, and God will give to the believers mighty hire. Why should God punish you, if ye are 
-- **160** [Jesus] But those amongst them who are firm in knowledge, and the believers who believe in what is revealed to thee, let what is revealed before thee, and the steadfast in prayer, and the givers of alms, and the believers in God
-- **165** [Jesus, Mary, Messiah] Verily, those who misbelieve and obstruct the way of God, have erred a wide error. Verily, those who misbelieve and are unjust, God will not pardon them, nor will He guide them on the road—save the road to hell, to dwell
-- **170** [Messiah] The Messiah doth surely not disdain to be a servant of God, nor do the angels who are nigh to Him; and whosoever disdains His service and is too proud, He will gather them altogether to Himself. But as for those who beli
+- **vv. 155–159** [Jesus, Mary, Messiah] and for their misbelief, and for their saying about Mary a mighty calumny, and for their saying, ‘Verily, we have killed the Messiah, Jesus the son of Mary, the apostle of God,’ . . . but they did not kill him, and they did not crucify him, but a similitude was made for them.
+- **vv. 160–164** [Jesus] Verily, we have inspired thee as we inspired Noah and the prophets after him, and as we inspired Abraham, and Ishmael, and Jacob, and the tribes, and Jesus, and Job, and Jonas, and Aaron, and Solomon; and to David did we give Psalms.
+- **vv. 165–169** [Jesus, Mary, Messiah] The Messiah, Jesus the son of Mary, is but the apostle of God and His Word, which He cast into Mary and a spirit from Him; believe then in God and His apostles, and say not 'Three.' Have done! it were better for you.
+- **vv. 170–174** [Messiah] The Messiah doth surely not disdain to be a servant of God, nor do the angels who are nigh to Him; and whosoever disdains His service and is too proud, He will gather them altogether to Himself.
 
 ## Qur'an, Surah 5 (Al-Maidah), Palmer translation (1880)
 
-- **15** [Mary, Messiah] God did take a compact from the children of Israel, and raised up of them twelve wardens; and God said, ‘Verily, I am with you, if ye be steadfast in prayer, and give alms, and believe in my apostles, and assist them, an
-- **50** [Jesus, Mary, gospel] And we followed up the footsteps of these (prophets) with Jesus the son of Mary, confirming that which was before him and the law, and we brought him the gospel, wherein is guidance and light, verifying what was before i
-- **65** [gospel] Say, ‘Can I declare unto you something worse than retribution from God?’ Whomsoever God has cursed and been wroth with—and he has made of them apes and swine—and who worship *T*â*gh*ût, they are in a worse plight and are
-- **75** [Mary, Messiah] And they reckoned that there would be no disturbance; but they were blind and deaf! and then ​God turned again towards them: and then many amongst them were blind and deaf! but God saw what they did. They misbelieve who 
-- **80** [Jesus, Mary] Say, ‘Will ye serve, other than God, what can neither hurt you nor profit you?’ but God, He both hears and knows. Say, ‘O people of the Book! exceed not the truth in your religion, and follow not the lusts of a people wh
-- **105** [Jesus, Mary] O ye who believe! let there be a testimony between you when any one of you is on the point of death—at the time he makes his will—two equitable persons from amongst you; or two others from some other folk, if ye be knock
-- **110** [Jesus, Mary, gospel] ‘And when I taught thee the Book and wisdom and the law and the gospel; when thou didst create of clay, as it were, the likeness of a bird, by my power, and didst blow thereon, it became a bird; and thou didst heal the b
-- **115** [Jesus, Mary] God said, ‘Verily, I am about to send it down to you; but whoso disbelieves amongst you after that, verily, I will torment him with the torment which I have not tormented any one with in all the worlds.’ And when God sai
+- **vv. 15–19** [Mary, Messiah] They misbelieve who say, ‘Verily, God is the Messiah the son of Mary;’ say, ‘Who has any hold on God, if he wished to destroy the Messiah the son of Mary, and his mother, and those who are on earth altogether?’
+- **vv. 50–54** [Jesus, Mary, gospel] And we followed up the footsteps of these (prophets) with Jesus the son of Mary, confirming that which was before him and the law, and we brought him the gospel, wherein is guidance and light, verifying what was before it of the law, and a guidance and an admonition unto those who fear.
+- **vv. 65–74** [gospel] But did the people of the Book believe and fear, we would cover their offences, and we would make them enter into gardens of pleasure; and were they steadfast in the law and the gospel, and what has been sent down to them from their Lord, they should eat from above them and below them.
+- **vv. 75–79** [Mary, Messiah] They misbelieve who say, ‘Verily, God is the Messiah the son of Mary;’ but the Messiah said, ‘O children of Israel! worship God, my Lord and your Lord;’ verily, he who associates aught with God, God hath forbidden him Paradise, and his resort is the Fire, and the unjust shall have none to help them.
+- **vv. 80–89** [Jesus, Mary] Those of the children of Israel who disbelieved were cursed by the tongue of David and Jesus the son of Mary; that is because they rebelled and did transgress; they would not desist from the wrong they did; evil is that which they did.
+- **vv. 105–109** [Jesus, Mary] When God said, ‘O Jesus, son of Mary! remember my favours towards thee and towards thy mother, when I aided thee with the Holy Ghost, till thou didst speak to men in the cradle and when grown up.
+- **vv. 110–114** [Jesus, Mary, gospel] ‘And when I taught thee the Book and wisdom and the law and the gospel; when thou didst create of clay, as it were, the likeness of a bird, by my power, and didst blow thereon, it became a bird; and thou didst heal the blind from birth, and the leprous by my permission; and when thou didst bring …
+- **vv. 115–119** [Jesus, Mary] And when God said, ‘O Jesus, son of Mary! is it thou who didst say to men, take me and my mother for two gods, beside God?’
 
 ## Qur'an, Surah 19 (Maryam), Palmer translation (1880)
 
-- **—** [Mary, Zachariah] The Chapter of Mary. (ⅩⅨ. Mecca.) In the name of the merciful and compassionate God. K. H. Y. ʿ*H*. Z. The mention of thy Lord’s mercy to His servant Zachariah, when he called on his Lord with a secret calling. Said he, 
-- **5** [John, Zachariah] But I fear my heirs after me, and my wife is barren ; then grant me from Thee a successor, to be my heir and the heir of the family of Jacob, and make him, my Lord ! acceptable.’ ‘ O Zachariah ! verily, we give thee glad
-- **10** [John] He said, ‘ Thus says thy Lord, It is easy for Me, for I created thee at first when yet thou wast nothing.’ Said he, ‘ O my Lord ! make for me a sign.’ He said, ‘ Thy sign is that thou shalt not speak to men for three nig
-- **15** [Mary] So peace upon him the day he was born, and the day he died, and the day he shall be raised up alive. And mention, in the Book, Mary; when she retired from her family into an eastern place ; and she took a veil (to screen
-- **20** [Mary] Said she, ‘ How can I have a boy when no man has touched me, and when I am no harlot ?’ He said, ‘ Thus says thy Lord, It is easy for Me ! and we will make him a sign unto man, and a mercy from us ; for it is a decided m
-- **35** [Jesus, Mary] That is, Jesus the son of Mary, — by the word of truth whereon ye do dispute! God could not take to himself any son! celebrated be His praise! when He decrees a matter He only says to it, ‘BE,’ and it is; and, verily, Go
+- **vv. 1–4** [Zachariah] The mention of thy Lord’s mercy to His servant Zachariah, when he called on his Lord with a secret calling.
+- **vv. 5–9** [John, Zachariah] ‘ O Zachariah ! verily, we give thee glad tidings of a son, whose name shall be John.
+- **vv. 10–14** [John] ‘ O John! take the Book with strength ;’ and we gave him judgment when a boy, and grace from us, and purity ; and he was pious and righteous to his parents, and was not a rebellious tyrant.
+- **vv. 15–19** [Mary] And mention, in the Book, Mary; when she retired from her family into an eastern place ; and she took a veil (to screen herself) from them ; and we sent unto her our spirit ; and he took for her the semblance of a well-made man.
+- **vv. 25–29** [Mary] Then she brought it to her people, carrying it; said they, ‘ O Mary! thou hast done an extraordinary thing!
+- **vv. 35–39** [Jesus, Mary] That is, Jesus the son of Mary, — by the word of truth whereon ye do dispute!
 
 ## Notes for graph consumers
 
-- The Qur'an affirms the virgin birth (Maryam 19:16–34), the miracle-working Jesus (Al-Imran 3:45–59), the gospel given to him, and denies the crucifixion and divinity (An-Nisa 4:157–158) — the three fault-lines the dossier's documentary record tracks.
+- The Qur'an affirms the virgin birth (Maryam 19:16–34), the miracle-working Jesus (Al-Imran 3:45–59), the gospel given to him, and denies the crucifixion and divinity (An-Nisa 4:157–158) — the three fault-lines between the Qur'anic and the Gospel accounts.
 - Within the corpus's four surahs, John the Baptist (Yaḥyā) is named in Al-Imran (3) and Maryam (19); the selection is the four surahs above, not a comprehensive scan of all 114.

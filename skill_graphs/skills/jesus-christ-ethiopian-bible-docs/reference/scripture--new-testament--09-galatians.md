@@ -1,14 +1,17 @@
 ---
 title: "Paul’s Letter to the Galatians"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/09-galatians.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/09-galatians.md"
-upstream_sha256: "sha256:616a9b6ef11b8a8d4104e9a670274161e5a2d8360ee3c80527b1d24b018f13fa"
-kind: "primary"
-words: 3378
-chars: 18077
+canon_book: "Galatians"
+canonical_section: "new-testament"
+ethiopian_canon_order: 9
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 6
+words: 3222
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/09-galatians.md"
 ---
 
 # Paul’s Letter to the Galatians

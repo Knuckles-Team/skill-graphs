@@ -1,14 +1,17 @@
 ---
 title: "John’s Third Letter"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/25-3-john.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/25-3-john.md"
-upstream_sha256: "sha256:a0f66e9b3ee222c935f1f3439aff2d30427f1e31d58fb4e31d46c92fc0e8acc6"
-kind: "primary"
-words: 313
-chars: 1671
+canon_book: "3 John"
+canonical_section: "new-testament"
+ethiopian_canon_order: 25
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 1
+words: 297
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/25-3-john.md"
 ---
 
 # John’s Third Letter

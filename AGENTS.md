@@ -65,7 +65,10 @@ ruff format .
 - Follow a consistent kebab-case naming for skill directories.
 
 **Don't:**
-- Include raw code scripts here; this repo is for indexed documentation only.
+- Include raw code scripts here; this repo is for indexed documentation only. The
+  exception is a maintained tool in `scripts/` that regenerates or checks graph content
+  (such as `validate_skill_graphs.py` or `sync_open_ethiopian_bible.py`); each needs
+  tests in `tests/`.
 - Commit massive, un-split markdown files (use `max-file-kb` in the builder).
 
 ## Safety & Boundaries

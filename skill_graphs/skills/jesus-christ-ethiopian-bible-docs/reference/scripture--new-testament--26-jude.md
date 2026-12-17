@@ -1,14 +1,17 @@
 ---
 title: "The Letter from Jude"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/26-jude.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/26-jude.md"
-upstream_sha256: "sha256:23c8d8bf7377b87105fd6c470ad9eb965c273362bd389189033898b822427a59"
-kind: "primary"
-words: 677
-chars: 3933
+canon_book: "Jude"
+canonical_section: "new-testament"
+ethiopian_canon_order: 26
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 1
+words: 650
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/26-jude.md"
 ---
 
 # The Letter from Jude

@@ -1,14 +1,17 @@
 ---
 title: "Paul’s First Letter to Timothy"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/15-1-timothy.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/15-1-timothy.md"
-upstream_sha256: "sha256:f42e6bf46a7460f7426cb9b4cdfbd80cb4dfe7f2c00dd7f96326225a9bf67717"
-kind: "primary"
-words: 2517
-chars: 14289
+canon_book: "1 Timothy"
+canonical_section: "new-testament"
+ethiopian_canon_order: 15
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 6
+words: 2397
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/15-1-timothy.md"
 ---
 
 # Paul’s First Letter to Timothy

@@ -1,14 +1,17 @@
 ---
 title: "The Good News According to John"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/04-john.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/04-john.md"
-upstream_sha256: "sha256:3a1b46e5dd0aaec67433448c532f00d6fb9444dda2b72458a99ef89c24892fac"
-kind: "primary"
-words: 20212
-chars: 106915
+canon_book: "John"
+canonical_section: "new-testament"
+ethiopian_canon_order: 4
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 21
+words: 19311
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/04-john.md"
 ---
 
 # The Good News According to John

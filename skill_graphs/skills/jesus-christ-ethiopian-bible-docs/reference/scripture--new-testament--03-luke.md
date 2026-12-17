@@ -1,14 +1,17 @@
 ---
 title: "The Good News According to Luke"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/03-luke.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/03-luke.md"
-upstream_sha256: "sha256:d9d006067b5e1ffaf0e74b2a119cdd1c95aee0425da9a8d5ce9ee99e5c876c4e"
-kind: "primary"
-words: 26307
-chars: 140909
+canon_book: "Luke"
+canonical_section: "new-testament"
+ethiopian_canon_order: 3
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 24
+words: 25147
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/03-luke.md"
 ---
 
 # The Good News According to Luke
