@@ -30,6 +30,6 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. The task nu
 - [ ] T022 [P] [US4] SG-CONTENT-R004.3 Let a default open all and a flag win.
 - [ ] T023 [P] [US4] SG-CONTENT-R004.4 List only folders that hold a `SKILL.md`.
 - [ ] T024 [US5] SG-CONTENT-R005 Release one version by one tag (rollup).
-- [ ] T025 [P] [US5] SG-CONTENT-R005.1 Keep the version equal across its files.
+- [ ] T025 [P] [US5] SG-CONTENT-R005.1 Keep the version equal between `pyproject.toml` and `uv.lock`.
 - [ ] T026 [P] [US5] SG-CONTENT-R005.2 Publish only on a version tag.
 - [x] T029 [US1] SG-CONTENT-R006 Serve the scion-sdk 0.16 line: move the pin, relock, and bind the test.

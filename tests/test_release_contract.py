@@ -1,8 +1,7 @@
-"""SG-CONTENT: the release version is declared once per file and published only by a tag."""
+"""SG-CONTENT: the release version is declared once and published only by a tag."""
 
 from __future__ import annotations
 
-import configparser
 import re
 import tomllib
 from pathlib import Path
@@ -17,17 +16,11 @@ def _pyproject_version() -> str:
 
 
 @pytest.mark.spec("SG-CONTENT-R005.1")
-def test_the_version_agrees_across_pyproject_bumpversion_and_readme() -> None:
-    cfg = configparser.ConfigParser()
-    cfg.read(ROOT / ".bumpversion.cfg")
-    version = _pyproject_version()
-    assert cfg["bumpversion"]["current_version"] == version
-    assert {s for s in cfg.sections() if s.startswith("bumpversion:file:")} == {
-        "bumpversion:file:pyproject.toml",
-        "bumpversion:file:README.md",
-    }
-    found = re.search(r"^\*Version: (\S+)\*$", (ROOT / "README.md").read_text(), re.M)
-    assert found and found.group(1) == version
+def test_the_version_agrees_between_pyproject_and_the_lock() -> None:
+    lock = tomllib.loads((ROOT / "uv.lock").read_text())
+    own = [p for p in lock["package"] if p["name"] == "skill-graphs"]
+    assert len(own) == 1
+    assert own[0]["version"] == _pyproject_version()
 
 
 @pytest.mark.spec("SG-CONTENT-R005.2")

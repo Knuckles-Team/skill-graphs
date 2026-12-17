@@ -91,12 +91,11 @@ ruff format .
 Bump first, then tag. A tag on a commit whose `pyproject.toml` still has the old
 version rebuilds the old version and PyPI refuses it. The shared pipeline
 (`.github/workflows/pipeline.yml`, `workflow_dispatch` on `main`) checks that tag ==
-`pyproject.toml` version == `.bumpversion.cfg` `current_version`, and that the version
+`pyproject.toml` version, and that the version
 is not already on PyPI.
 
-1. **Bump on a branch.** `bump2version --no-commit --no-tag patch` (or `minor`/`major`)
-   updates `.bumpversion.cfg`, `pyproject.toml` and the `Version:` line in `README.md`.
-   Then `uv lock` (the editable `skill-graphs` entry in `uv.lock` carries the version).
+1. **Bump on a branch.** `autoversioner bump patch` (or `minor`/`major`) updates `pyproject.toml`
+   and the editable `skill-graphs` entry in `uv.lock`; `autoversioner check` proves they agree.
 2. **Merge the bump** to `main` with `gh pr merge --rebase`.
 3. **Verify the merged commit** `<sha>` before tagging:
    `git show <sha>:pyproject.toml | grep '^version'` equals the intended `X.Y.Z`, and

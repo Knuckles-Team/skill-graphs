@@ -25,7 +25,7 @@ All 326 skills and graphs in the fleet declare `skill_type` in their frontmatter
 - Manifest layer: `scripts/validate_skill_graphs.py:211` checks `kg_ontology` and `concepts` against the module.
 - Discovery: `skill_graphs/skill_graph_utilities.py:61` lists graphs, and `skill_graphs/skill_graph_utilities.py:48` reads a flag value.
 - Wheel content: `pyproject.toml:38` packs `skill_graphs/**`, and `tests/test_wheel_portability.py:137` checks the wheel.
-- Release: `.bumpversion.cfg:2` holds the version, and `.github/workflows/pipeline.yml:4` publishes on a `v*` tag only.
+- Release: `pyproject.toml` holds the version, and `.github/workflows/pipeline.yml:4` publishes on a `v*` tag only.
 - Licence gate: `scripts/validate_skill_graphs.py` `validate_license` checks each `SKILL.md` `license` against `ALLOWED_LICENSES` for `SG-CONTENT-R002.9`.
 - Text-only corpus: `scripts/validate_skill_graphs.py:92` decodes each reference file as UTF-8 for `SG-CONTENT-R002.8`. Its bound test is `tests/test_validate_skill_graphs.py:103`.
 - Licence facts: `LICENSE:1` is the MIT licence, and `pyproject.toml:10` declares a public-domain classifier.
