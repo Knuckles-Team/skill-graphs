@@ -11,7 +11,7 @@ chapters: 10
 words: 5428
 note: "The Hebrew-form Esther. The Ethiopic Esther follows the Greek form; see the companion file Esther (Greek text, including the Additions)."
 source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
-source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_commit: "e9bc49f2b91bf512ed8854fe940d33b64d584306"
 source_path: "books/old-testament/24-esther.md"
 ---
 

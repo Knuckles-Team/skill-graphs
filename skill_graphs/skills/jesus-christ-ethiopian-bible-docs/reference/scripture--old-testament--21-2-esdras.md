@@ -10,7 +10,7 @@ license: "Public domain"
 chapters: 16
 words: 22069
 source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
-source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_commit: "e9bc49f2b91bf512ed8854fe940d33b64d584306"
 source_path: "books/old-testament/21-2-esdras.md"
 ---
 

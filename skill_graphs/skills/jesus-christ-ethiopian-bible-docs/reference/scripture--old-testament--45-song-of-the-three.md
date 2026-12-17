@@ -11,7 +11,7 @@ chapters: 1
 words: 1310
 note: "The Prayer of Azariah and the Song of the Three Young Men, extracted from the World English Bible's Greek Daniel, chapter 3 (verses 24–90 of that chapter), renumbered 1–67 as a standalone book. The Ethiopic canon counts these passages as part of Daniel."
 source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
-source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_commit: "e9bc49f2b91bf512ed8854fe940d33b64d584306"
 source_path: "books/old-testament/45-song-of-the-three.md"
 ---
 
