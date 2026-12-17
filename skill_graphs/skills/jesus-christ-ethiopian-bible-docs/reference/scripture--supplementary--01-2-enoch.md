@@ -11,7 +11,7 @@ chapters: 68
 words: 11290
 note: "Slavonic 2 Enoch in the 1926 Platt translation; the scan's printed verse division is authoritative: ch22 prints 11 verses (a modern transcription merges two), ch48's own numbering skips verse 2, and the 1926 copy prints 'He who works crookedly...' after ch61, where every other source places it as ch60 v4 — restored there; the editor's introduction and the book's editorial chapter annotations are omitted"
 source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
-source_commit: "e9bc49f2b91bf512ed8854fe940d33b64d584306"
+source_commit: "28cea4558399803d9c996499b499fc747512d594"
 source_path: "books/supplementary/01-2-enoch.md"
 ---
 

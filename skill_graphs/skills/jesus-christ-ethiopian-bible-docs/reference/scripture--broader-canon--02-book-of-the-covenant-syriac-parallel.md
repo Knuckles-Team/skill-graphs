@@ -11,7 +11,7 @@ chapters: 74
 words: 24261
 note: "Syriac parallel tradition to Part 1 of the Ge'ez Book of the Covenant (Mäṣafä Kidan) — not a translation of the Ethiopic text; Part 2 (the Galilee discourse, ch. 61) is not included. Text taken from the OCR of the 1902 print (Cornell copy, archive.org); proofread page by page against the printed edition. Chapter numbering follows the source: Book the First, chapters 1–47; Book the Second, chapters 1–27."
 source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
-source_commit: "e9bc49f2b91bf512ed8854fe940d33b64d584306"
+source_commit: "28cea4558399803d9c996499b499fc747512d594"
 source_path: "books/broader-canon/02-book-of-the-covenant-syriac-parallel.md"
 ---
 

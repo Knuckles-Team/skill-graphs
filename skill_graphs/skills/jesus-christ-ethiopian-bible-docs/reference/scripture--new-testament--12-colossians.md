@@ -10,7 +10,7 @@ license: "Public domain"
 chapters: 4
 words: 2043
 source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
-source_commit: "e9bc49f2b91bf512ed8854fe940d33b64d584306"
+source_commit: "28cea4558399803d9c996499b499fc747512d594"
 source_path: "books/new-testament/12-colossians.md"
 ---
 

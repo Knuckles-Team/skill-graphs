@@ -11,7 +11,7 @@ chapters: 108
 words: 39006
 note: "Ethiopic 1 Enoch; the 1917 translation is chapter-structured prose with inline verse numbers; 〚〛 marks editorial brackets and † marks doubtful readings in Charles's critical text"
 source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
-source_commit: "e9bc49f2b91bf512ed8854fe940d33b64d584306"
+source_commit: "28cea4558399803d9c996499b499fc747512d594"
 source_path: "books/old-testament/17-book-of-enoch.md"
 ---
 
