@@ -8,7 +8,7 @@ license: "CC0-1.0"
 # The Ethiopian Orthodox canon: registry
 
 The Bible files of this graph mirror the Open Ethiopian Bible (https://github.com/Knuckles-Team/open-ethiopian-bible, commit
-`d832f6dd61ce4b698bed557a14a7684576510fcc`). This registry is generated from the frontmatter of its book files and
+`e9bc49f2b91bf512ed8854fe940d33b64d584306`). This registry is generated from the frontmatter of its book files and
 follows its `CANON.md`.
 
 ## The canon: 81 books
