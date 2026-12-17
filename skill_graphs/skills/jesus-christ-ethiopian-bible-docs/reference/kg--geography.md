@@ -3,7 +3,7 @@ title: "Knowledge graph: the geography of the Gospels"
 collection: "kg"
 kg_card: "geography"
 mined_from: "World English Bible New Testament (BibleInJson dataset)"
-license: "Public domain"
+license: "CC0-1.0"
 ---
 
 # Knowledge graph: the geography of the Gospels

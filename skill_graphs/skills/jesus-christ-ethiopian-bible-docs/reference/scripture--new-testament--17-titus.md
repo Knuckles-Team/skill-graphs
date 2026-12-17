@@ -7,8 +7,8 @@ upstream_sha256: "sha256:5ca891b4789da498a6e75aa4086c83a0e5e75ea42f025b256e2eb02
 kind: "primary"
 words: 971
 chars: 5603
-prev: "scripture/new-testament/16-2-timothy"
-next: "scripture/new-testament/18-philemon"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s Letter to Titus

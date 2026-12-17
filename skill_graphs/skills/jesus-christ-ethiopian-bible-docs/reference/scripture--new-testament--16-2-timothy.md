@@ -7,8 +7,8 @@ upstream_sha256: "sha256:ad121ecb8d3266d1819b6184761b23222bf6fc8245050342d74b0eb
 kind: "primary"
 words: 1750
 chars: 9797
-prev: "scripture/new-testament/15-1-timothy"
-next: "scripture/new-testament/17-titus"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s Second Letter to Timothy

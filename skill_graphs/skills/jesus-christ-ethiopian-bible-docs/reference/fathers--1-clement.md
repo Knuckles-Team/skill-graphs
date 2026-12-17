@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Ante-Nicene Fathers vol. 1"
 source_url: "https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt"
-cited_by: ["R15"]
 source_text_sha256: "0e54865f6401c49dfdf451b2b1cede22d79df45ac3aafc7fe3398a0463268251"
-prev: "gospels/gutenberg/pistis-sophia-horner-1924"
-next: "fathers/athanasius-festal-39"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt on 2026-10-26. -->

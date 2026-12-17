@@ -7,8 +7,8 @@ upstream_sha256: "sha256:00d3b5d506f46949c533c0690df4b1c333df3943a1a397d625d4e19
 kind: "primary"
 words: 2143
 chars: 11763
-prev: "scripture/new-testament/11-philippians"
-next: "scripture/new-testament/13-1-thessalonians"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s Letter to the Colossians

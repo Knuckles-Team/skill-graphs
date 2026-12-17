@@ -7,8 +7,8 @@ upstream_sha256: "sha256:23c8d8bf7377b87105fd6c470ad9eb965c273362bd389189033898b
 kind: "primary"
 words: 677
 chars: 3933
-prev: "scripture/new-testament/25-3-john"
-next: "scripture/new-testament/27-revelation"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # The Letter from Jude

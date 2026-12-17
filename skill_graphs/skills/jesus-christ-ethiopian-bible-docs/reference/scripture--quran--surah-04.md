@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "E. H. Palmer, Sacred Books of the East vols. 6 & 9 (1880), via Wikisource"
 source_url: "https://en.wikisource.org/wiki/The_Qur'an_(Palmer)/Nisa"
-cited_by: ["R90"]
 source_text_sha256: "420ae1f7efb2786742a4e2a85e21abd3e1f507cd224123119168d355931597ef"
-prev: "scripture/quran/surah-03"
-next: "scripture/quran/surah-05"
 ---
 
 <!-- Fetched from https://en.wikisource.org/wiki/The_Qur'an_(Palmer)/Nisa on 2026-10-26. -->

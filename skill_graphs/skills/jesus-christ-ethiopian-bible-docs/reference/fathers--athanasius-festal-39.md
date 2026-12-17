@@ -12,8 +12,6 @@ license: "Public domain"
 source_name: "Nicene and Post-Nicene Fathers, Series 2, vol. 4"
 source_url: "https://www.ccel.org/ccel/s/schaff/npnf204/cache/npnf204.txt"
 source_text_sha256: "845c906c6162e3ffd6714d9a095634cd50fc5b138e15359877ef7f7fff9d67db"
-prev: "fathers/1-clement"
-next: "fathers/didache"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/npnf204/cache/npnf204.txt on 2026-10-26. -->

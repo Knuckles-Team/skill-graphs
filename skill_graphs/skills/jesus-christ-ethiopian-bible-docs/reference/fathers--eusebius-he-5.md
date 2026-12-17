@@ -12,8 +12,6 @@ license: "Public domain"
 source_name: "Nicene and Post-Nicene Fathers, Series 2, vol. 1"
 source_url: "https://www.ccel.org/ccel/s/schaff/npnf201/cache/npnf201.txt"
 source_text_sha256: "21fc8fedebfb0a1db2cb53b826a07e538dcb61291cdc998d34cffb84f1111095"
-prev: "fathers/eusebius-he-4"
-next: "fathers/hippolytus-refutation-9"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/npnf201/cache/npnf201.txt on 2026-10-26. -->

@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Nicene and Post-Nicene Fathers, series 2, vol. 1"
 source_url: "https://www.ccel.org/ccel/s/schaff/npnf201/cache/npnf201.txt"
-cited_by: ["R18"]
 source_text_sha256: "c380f4f3a2430725fec43b1113e0ba0bbf7ffa61419b565783e9cd6edfbdcd86"
-prev: "fathers/eusebius-he-3"
-next: "fathers/eusebius-he-5"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/npnf201/cache/npnf201.txt on 2026-10-26. -->

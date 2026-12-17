@@ -7,8 +7,8 @@ upstream_sha256: "sha256:cfdfd0d91b52b1bfafd80ab3ec5cfd6cb6fca4127ec7d8bb2b030ed
 kind: "primary"
 words: 1133
 chars: 6065
-prev: "scripture/new-testament/13-1-thessalonians"
-next: "scripture/new-testament/15-1-timothy"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s Second Letter to the Thessalonians

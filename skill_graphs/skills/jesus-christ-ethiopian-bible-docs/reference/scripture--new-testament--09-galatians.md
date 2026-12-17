@@ -7,9 +7,8 @@ upstream_sha256: "sha256:616a9b6ef11b8a8d4104e9a670274161e5a2d8360ee3c80527b1d24
 kind: "primary"
 words: 3378
 chars: 18077
-cited_by: ["L19", "P02"]
-prev: "scripture/new-testament/08-2-corinthians"
-next: "scripture/new-testament/10-ephesians"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s Letter to the Galatians

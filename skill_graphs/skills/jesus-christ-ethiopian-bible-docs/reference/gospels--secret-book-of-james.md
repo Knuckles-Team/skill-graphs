@@ -7,9 +7,8 @@ upstream_sha256: "sha256:f75b11523b8630df4ae69db530229fa113643a187af709202b27bf4
 kind: "primary"
 words: 3637
 chars: 20027
-cited_by: ["R53"]
-prev: "gospels/sayings-of-jesus-p-oxy-5575"
-next: "gospels/secret-gospel-of-mark"
+source_name: "Mark M. Mattison, https://www.gospels.net/james"
+license: "Public domain (dedication by the translator, Mark M. Mattison)"
 ---
 
 <!-- Source: https://www.gospels.net/james — translation by Mark M. Mattison, dedicated to the public domain by the translator. -->

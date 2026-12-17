@@ -7,9 +7,8 @@ upstream_sha256: "sha256:2993243c21867887bc931ee3d94c72eeb5fca06b1ae2d499bd25444
 kind: "primary"
 words: 7433
 chars: 41001
-cited_by: ["P04", "P27", "P28", "P34"]
-prev: "scripture/new-testament/18-philemon"
-next: "scripture/new-testament/20-james"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # The Letter to the Hebrews

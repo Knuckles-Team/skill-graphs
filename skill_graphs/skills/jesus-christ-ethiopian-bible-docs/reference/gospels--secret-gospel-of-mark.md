@@ -7,8 +7,8 @@ upstream_sha256: "sha256:2dd80f4147ec4874ca90a388d5c75a1239553805aa64fb04015ac51
 kind: "primary"
 words: 1115
 chars: 6791
-prev: "gospels/secret-book-of-james"
-next: "gospels/strangers-book"
+source_name: "Samuel Zinner, https://www.gospels.net/secret-gospel-of-mark"
+license: "Public domain (dedication by the translator, Samuel Zinner)"
 ---
 
 <!-- Source: https://www.gospels.net/secret-gospel-of-mark — translation by Samuel Zinner, dedicated to the public domain by the translator. -->

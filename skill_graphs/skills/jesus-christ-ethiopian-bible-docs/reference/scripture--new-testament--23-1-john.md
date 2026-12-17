@@ -7,8 +7,8 @@ upstream_sha256: "sha256:1e88523e14ce875b31b67dac12d7ebaada9cf3f0791331d4cc096dd
 kind: "primary"
 words: 2734
 chars: 14285
-prev: "scripture/new-testament/22-2-peter"
-next: "scripture/new-testament/24-2-john"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # John’s First Letter

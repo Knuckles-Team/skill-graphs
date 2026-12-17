@@ -7,8 +7,8 @@ upstream_sha256: "sha256:ab83f8e2433dac03024432a035f2da14e39ee4e352d8804ac7b93ed
 kind: "primary"
 words: 489
 chars: 2598
-prev: "scripture/new-testament/17-titus"
-next: "scripture/new-testament/19-hebrews"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s Letter to Philemon

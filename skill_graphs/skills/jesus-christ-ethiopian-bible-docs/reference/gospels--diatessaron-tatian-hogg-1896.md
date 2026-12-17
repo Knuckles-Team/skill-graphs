@@ -7,8 +7,8 @@ upstream_sha256: "sha256:fa181649adee7c38a3c253992595398c17b839d2b394a85e31f1bbd
 kind: "primary"
 words: 101507
 chars: 553827
-prev: "gospels/apocryphal-gospels-anf08-walker-1870"
-next: "gospels/gutenberg/apocryphal-new-testament-hone-1820"
+source_name: "Hope W. Hogg (trans.), Ante-Nicene Fathers vol. 9 (1896), via CCEL"
+license: "Public domain (US; translation of 1896)"
 ---
 
 Source: Ante-Nicene Fathers, vol. 9 (ed. Allan Menzies, 1896; American ed. 1897), "The Diatessaron of Tatian," translated from the Arabic by Rev. Hope W. Hogg.

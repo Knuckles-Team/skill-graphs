@@ -7,8 +7,8 @@ upstream_sha256: "sha256:7b19a7c1c96e8e8bbdb171a64df69dd4bce1497d6770decc60a6f7f
 kind: "primary"
 words: 2458
 chars: 13264
-prev: "scripture/new-testament/19-hebrews"
-next: "scripture/new-testament/21-1-peter"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # The Letter from James

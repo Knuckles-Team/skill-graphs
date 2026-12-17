@@ -7,9 +7,8 @@ upstream_sha256: "sha256:581f178a2ae75b6cce0bb23285bd3172420eff7d9d725e05451c360
 kind: "primary"
 words: 10008
 chars: 53121
-cited_by: ["L17", "P30"]
-prev: "scripture/new-testament/06-romans"
-next: "scripture/new-testament/08-2-corinthians"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s First Letter to the Corinthians

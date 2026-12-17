@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Ante-Nicene Fathers vol. 7"
 source_url: "https://www.ccel.org/ccel/s/schaff/anf07/cache/anf07.txt"
-cited_by: ["R14"]
 source_text_sha256: "bf508711e20a16ac02dd2b7dce0804fcbbe191484361690cfdfd11674ed92934"
-prev: "fathers/athanasius-festal-39"
-next: "fathers/eusebius-he-1"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/anf07/cache/anf07.txt on 2026-10-26. -->

@@ -7,7 +7,7 @@ text_source: "King James Version (public domain) — via swvincent/BibleInJson d
 ethiopian_canon: "included"
 chapters: 1
 words: 1514
-license: "Public domain"
+license: "Public domain in the United States; the King James text is also subject to the Crown letters patent in the United Kingdom, which restricts printing there, not copying elsewhere"
 ---
 
 # The History of Susanna

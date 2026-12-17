@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Whiston translation (Project Penelope, Univ. of Chicago)"
 source_url: "https://penelope.uchicago.edu/josephus/ant-20.html"
-cited_by: ["R23"]
 source_text_sha256: "855b395d968157cf5908faf5f1ebbcaaed9fd8c9f8020d448e7cf3cd364ac75b"
-prev: "witnesses/josephus-antiquities-18"
-next: "witnesses/lucan-peregrinus"
 ---
 
 <!-- Fetched from https://penelope.uchicago.edu/josephus/ant-20.html on 2026-10-26. -->

@@ -7,9 +7,8 @@ upstream_sha256: "sha256:3a1b46e5dd0aaec67433448c532f00d6fb9444dda2b72458a99ef89
 kind: "primary"
 words: 20212
 chars: 106915
-cited_by: ["L05", "L06", "L08", "L12", "L21", "L22", "P16", "P22"]
-prev: "scripture/new-testament/03-luke"
-next: "scripture/new-testament/05-acts"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # The Good News According to John

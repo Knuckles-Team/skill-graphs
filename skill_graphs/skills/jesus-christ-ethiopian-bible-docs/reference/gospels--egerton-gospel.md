@@ -7,9 +7,8 @@ upstream_sha256: "sha256:6cb8d64c988701b009bed5e449f68581c68c22fd3b20a59788f9671
 kind: "primary"
 words: 524
 chars: 3301
-cited_by: ["R37"]
-prev: "scripture/quran/surah-19"
-next: "gospels/gospel-of-judas"
+source_name: "Mark M. Mattison, https://www.gospels.net/egerton"
+license: "Public domain (dedication by the translator, Mark M. Mattison)"
 ---
 
 <!-- Source: https://www.gospels.net/egerton — translation by Mark M. Mattison, dedicated to the public domain by the translator. -->

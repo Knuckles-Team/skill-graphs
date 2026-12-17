@@ -7,9 +7,8 @@ upstream_sha256: "sha256:061f925892944134145d91520ca512e75474a17408da0671e3bb4ab
 kind: "primary"
 words: 5789
 chars: 32895
-cited_by: ["R36", "R44"]
-prev: "gospels/gospel-of-philip"
-next: "gospels/gospel-of-truth"
+source_name: "Mark M. Mattison, https://www.gospels.net/thomas"
+license: "Public domain (dedication by the translator, Mark M. Mattison)"
 ---
 
 <!-- Source: https://www.gospels.net/thomas — translation by Mark M. Mattison, dedicated to the public domain by the translator. -->

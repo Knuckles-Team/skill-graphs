@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Ante-Nicene Fathers vol. 1"
 source_url: "https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt"
-cited_by: ["R20"]
 source_text_sha256: "1f4788b49aa2efea6f067fdbe3a236f03c286a9ed1427248e0236051fbf4bf66"
-prev: "fathers/irenaeus-ah-1"
-next: "fathers/justin-first-apology"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt on 2026-10-26. -->

@@ -3,7 +3,7 @@ title: "Knowledge graph: the genealogies of Jesus"
 collection: "kg"
 kg_card: "genealogy"
 mined_from: "scripture--new-testament--01-matthew.md, scripture--new-testament--03-luke.md (WEB text scanned from the BibleInJson dataset)"
-license: "Public domain"
+license: "CC0-1.0"
 ---
 
 # Knowledge graph: the genealogies of Jesus

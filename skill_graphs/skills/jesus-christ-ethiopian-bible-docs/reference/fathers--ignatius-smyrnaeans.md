@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Ante-Nicene Fathers vol. 1"
 source_url: "https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt"
-cited_by: ["R16"]
 source_text_sha256: "9f311c58727a61d569983875388506853fab1e1fcaa4e552256bfa1e38a69ec5"
-prev: "fathers/hippolytus-refutation-9"
-next: "fathers/irenaeus-ah-1"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt on 2026-10-26. -->

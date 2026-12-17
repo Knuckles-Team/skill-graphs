@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Ante-Nicene Fathers vol. 4"
 source_url: "https://www.ccel.org/ccel/s/schaff/anf04/cache/anf04.txt"
-cited_by: ["R30"]
 source_text_sha256: "1012425beb54ac4717aced47a3ee60c834b6e54cce0adbb537ce9fadfc7683be"
-prev: "fathers/justin-first-apology"
-next: "fathers/papias-fragments"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/anf04/cache/anf04.txt on 2026-10-26. -->

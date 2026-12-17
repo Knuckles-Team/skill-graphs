@@ -7,8 +7,8 @@ upstream_sha256: "sha256:85322b9394d8f66a9a4deda58e0e6152ca3c7d3fed5b8f5818a9bff
 kind: "primary"
 words: 323
 chars: 1723
-prev: "scripture/new-testament/23-1-john"
-next: "scripture/new-testament/25-3-john"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # John’s Second Letter

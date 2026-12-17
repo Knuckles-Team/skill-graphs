@@ -7,9 +7,8 @@ upstream_sha256: "sha256:6a2a2622f0b9fea85c70545fdf365a5eab19d8c7aa17f44ce627b8b
 kind: "primary"
 words: 273
 chars: 1761
-cited_by: ["R38"]
-prev: "gospels/q-sayings-source"
-next: "gospels/secret-book-of-james"
+source_name: "Mark M. Mattison, https://www.gospels.net/sayings-of-jesus-poxy-5575"
+license: "Public domain (dedication by the translator, Mark M. Mattison)"
 ---
 
 <!-- Source: https://www.gospels.net/sayings-of-jesus-poxy-5575 — translation by Mark M. Mattison, dedicated to the public domain by the translator. -->

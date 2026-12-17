@@ -7,9 +7,8 @@ upstream_sha256: "sha256:ea3354140a32ebc156e90cdb31d2e739f29e0eb656cb65a8c80cf0a
 kind: "primary"
 words: 25059
 chars: 137460
-cited_by: ["L18", "P36"]
-prev: "scripture/new-testament/04-john"
-next: "scripture/new-testament/06-romans"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # The Acts of the Apostles

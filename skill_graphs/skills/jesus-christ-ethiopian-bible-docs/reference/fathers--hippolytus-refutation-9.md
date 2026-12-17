@@ -12,8 +12,6 @@ license: "Public domain"
 source_name: "Ante-Nicene Fathers vol. 5"
 source_url: "https://www.ccel.org/ccel/s/schaff/anf05/cache/anf05.txt"
 source_text_sha256: "0163ea1f072a3adea06dfe89666db9d064686d01964cff036dab5af987e17eb7"
-prev: "fathers/eusebius-he-5"
-next: "fathers/ignatius-smyrnaeans"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/anf05/cache/anf05.txt on 2026-10-26. -->

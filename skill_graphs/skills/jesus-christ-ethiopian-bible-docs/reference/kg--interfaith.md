@@ -3,7 +3,7 @@ title: "Knowledge graph: interfaith references to Jesus and John"
 collection: "kg"
 kg_card: "interfaith"
 mined_from: "scripture--quran--surah-03/04/05/19 (Palmer 1880, public domain)"
-license: "Public domain"
+license: "CC0-1.0"
 ---
 
 # Knowledge graph: interfaith references to Jesus and John

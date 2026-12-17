@@ -7,8 +7,8 @@ upstream_sha256: "sha256:214a885ad8a7ddb1ba7cdf73f61984d8131a2322578b004a435bebc
 kind: "primary"
 words: 111315
 chars: 619292
-prev: "gospels/strangers-book"
-next: "gospels/diatessaron-tatian-hogg-1896"
+source_name: "Alexander Walker (trans.), Ante-Nicene Fathers vol. 8 (1870/1886), via CCEL"
+license: "Public domain (US; translation of 1870)"
 ---
 
 Source: Ante-Nicene Fathers, vol. 8 (1886), "Apocrypha of the New Testament" (gospel and Pilate-cycle texts), translated by Alexander Walker (1870).

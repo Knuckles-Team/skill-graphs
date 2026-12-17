@@ -7,9 +7,8 @@ upstream_sha256: "sha256:f8e1b778f7fbcc51e6c66c4e4b46b6710136721e1851a2981eac5e4
 kind: "primary"
 words: 2638
 chars: 14652
-cited_by: ["P25"]
-prev: "scripture/new-testament/20-james"
-next: "scripture/new-testament/22-2-peter"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Peter’s First Letter

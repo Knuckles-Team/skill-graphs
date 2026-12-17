@@ -7,10 +7,6 @@
     rdfs:label "Ethiopian Canon Book" .
 <https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#CanonTextProvenance> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
     rdfs:label "Canon Text Provenance" .
-<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ChronologicalEvent> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
-    rdfs:label "Chronological Event" .
-<https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ProphecyConnection> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
-    rdfs:label "Prophecy Connection" .
 <https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#GenealogicalLineage> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;
     rdfs:label "Genealogical Lineage" .
 <https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#BiblicalPlace> a owl:Class ; rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Concept> ;

@@ -7,9 +7,8 @@ upstream_sha256: "sha256:14c47a99f3afffc343e7fbc0021138361f10e5f92936b8149903b15
 kind: "primary"
 words: 1713
 chars: 9421
-cited_by: ["R42"]
-prev: "gospels/gospel-of-mary"
-next: "gospels/gospel-of-philip"
+source_name: "Mark M. Mattison, https://www.gospels.net/peter"
+license: "Public domain (dedication by the translator, Mark M. Mattison)"
 ---
 
 <!-- Source: https://www.gospels.net/peter — translation by Mark M. Mattison, dedicated to the public domain by the translator. -->

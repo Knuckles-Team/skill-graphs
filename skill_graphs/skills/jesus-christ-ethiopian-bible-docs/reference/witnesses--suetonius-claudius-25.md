@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Thayer (Univ. of Chicago), Rolfe translation (Loeb)"
 source_url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html"
-cited_by: ["R28", "R101"]
 source_text_sha256: "6aae172c494354922b6ea9fb9ba2c376b568905dcfdc25e272d6c96cc1b77a8d"
-prev: "witnesses/mara-bar-serapion"
-next: "witnesses/tacitus-annals-15-44"
 ---
 
 <!-- Fetched from https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html on 2026-10-26. -->

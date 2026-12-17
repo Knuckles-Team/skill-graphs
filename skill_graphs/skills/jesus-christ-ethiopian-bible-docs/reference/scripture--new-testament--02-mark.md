@@ -7,9 +7,8 @@ upstream_sha256: "sha256:8bbfc9a9deb3ca104194e6ea2c1de43978d14c3e8d0a2ce6e75c36c
 kind: "primary"
 words: 15519
 chars: 84014
-cited_by: ["R13", "L04", "L15", "L24", "P39", "P43"]
-prev: "scripture/new-testament/01-matthew"
-next: "scripture/new-testament/03-luke"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # The Good News According to Mark

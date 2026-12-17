@@ -7,8 +7,8 @@ upstream_sha256: "sha256:f064d752053af293f5e9bed59d5b11f81eb2fbf8a7f14bd13692d21
 kind: "primary"
 words: 3556
 chars: 20067
-prev: "gospels/infancy-gospel-of-james"
-next: "gospels/q-sayings-source"
+source_name: "Mark M. Mattison, https://www.gospels.net/infancythomas"
+license: "Public domain (dedication by the translator, Mark M. Mattison)"
 ---
 
 <!-- Source: https://www.gospels.net/infancythomas — translation by Mark M. Mattison, dedicated to the public domain by the translator. -->

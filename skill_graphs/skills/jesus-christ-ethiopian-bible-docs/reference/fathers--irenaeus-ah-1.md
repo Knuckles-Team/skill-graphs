@@ -12,8 +12,6 @@ license: "Public domain"
 source_name: "Ante-Nicene Fathers vol. 1"
 source_url: "https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt"
 source_text_sha256: "2f81a90c37f5731ee42f088386a1117f66ba09dc2354985c0db86f45a8d31493"
-prev: "fathers/ignatius-smyrnaeans"
-next: "fathers/irenaeus-ah-3"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt on 2026-10-26. -->

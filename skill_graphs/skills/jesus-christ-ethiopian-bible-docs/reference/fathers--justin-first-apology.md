@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Ante-Nicene Fathers vol. 1"
 source_url: "https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt"
-cited_by: ["R19"]
 source_text_sha256: "161499cc0d51aa38e24827c85be3178abe7248ef6d2aff0ce5a8e07d1e853477"
-prev: "fathers/irenaeus-ah-3"
-next: "fathers/origen-contra-celsum-1"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt on 2026-10-26. -->

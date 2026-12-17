@@ -7,8 +7,8 @@ upstream_sha256: "sha256:937fd660b8d6da8fc8fb7930be5f27fecdb6338033bd87f58a2fba6
 kind: "primary"
 words: 4812
 chars: 26253
-prev: "gospels/infancy-gospel-of-thomas"
-next: "gospels/sayings-of-jesus-p-oxy-5575"
+source_name: "Mark M. Mattison, https://www.gospels.net/quelle"
+license: "Public domain (dedication by the translator, Mark M. Mattison)"
 ---
 
 <!-- Source: https://www.gospels.net/quelle — translation by Mark M. Mattison, dedicated to the public domain by the translator. -->

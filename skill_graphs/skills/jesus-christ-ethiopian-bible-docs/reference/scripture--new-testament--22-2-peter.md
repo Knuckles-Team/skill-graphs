@@ -7,8 +7,8 @@ upstream_sha256: "sha256:ba11f4f4b50a6b9023621cb96ece8c0c3024c8bfca1a631d280f2b7
 kind: "primary"
 words: 1634
 chars: 9277
-prev: "scripture/new-testament/21-1-peter"
-next: "scripture/new-testament/23-1-john"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Peter’s Second Letter

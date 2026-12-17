@@ -7,8 +7,8 @@ upstream_sha256: "sha256:c8fd888b818a8efb2dcd632e8266c9fa5c74361b7d6e1b9075ac4b2
 kind: "primary"
 words: 966
 chars: 5486
-prev: "gospels/secret-gospel-of-mark"
-next: "gospels/apocryphal-gospels-anf08-walker-1870"
+source_name: "Mark M. Mattison, https://www.gospels.net/stranger"
+license: "Public domain (dedication by the translator, Mark M. Mattison)"
 ---
 
 <!-- Source: https://www.gospels.net/stranger — translation by Mark M. Mattison, dedicated to the public domain by the translator. -->

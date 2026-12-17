@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "William Cureton, Spicilegium Syriacum (London, 1855), pp. 70-76; archive.org"
 source_url: "https://archive.org/download/spicilegiumsyria00cureuoft/spicilegiumsyria00cureuoft_djvu.txt"
-cited_by: ["R25"]
 source_text_sha256: "8350ae499bb98fc6f413c8ac10acaaeb002548130972460513693138aaf69227"
-prev: "witnesses/lucan-peregrinus"
-next: "witnesses/suetonius-claudius-25"
 ---
 
 <!-- Extracted from https://archive.org/download/spicilegiumsyria00cureuoft/spicilegiumsyria00cureuoft_djvu.txt (Cureton, Spicilegium Syriacum, 1855) on 2026-10-26. -->

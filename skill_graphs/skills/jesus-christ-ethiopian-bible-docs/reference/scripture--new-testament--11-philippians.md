@@ -7,8 +7,8 @@ upstream_sha256: "sha256:57bae3ea6f1c2b08a483de64867253d64cf1eafc4dbdc1ff02cc421
 kind: "primary"
 words: 2399
 chars: 12854
-prev: "scripture/new-testament/10-ephesians"
-next: "scripture/new-testament/12-colossians"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s Letter to the Philippians

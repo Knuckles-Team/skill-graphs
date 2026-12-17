@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "E. H. Palmer, Sacred Books of the East vols. 6 & 9 (1880), via Wikisource"
 source_url: "https://en.wikisource.org/wiki/The_Qur'an_(Palmer)/Maryam"
-cited_by: ["R91"]
 source_text_sha256: "7f1b9da6e46e42e1f14a07a0f1a4c150f2ec612e38870acefbfd150d6947d903"
-prev: "scripture/quran/surah-05"
-next: "gospels/egerton-gospel"
 ---
 
 <!-- Fetched from https://en.wikisource.org/wiki/The_Qur'an_(Palmer)/Maryam on 2026-10-26. -->

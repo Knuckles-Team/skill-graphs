@@ -7,8 +7,8 @@ upstream_sha256: "sha256:06fbfb8bb856ef7e4a371276b21069b0dadc839bf68b0f44988b1e7
 kind: "primary"
 words: 1984
 chars: 10622
-prev: "scripture/new-testament/12-colossians"
-next: "scripture/new-testament/14-2-thessalonians"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s First Letter to the Thessalonians

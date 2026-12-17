@@ -7,11 +7,11 @@ license: "Public domain"
 
 # The Ethiopian Orthodox canon: 88-book registry
 
-The complete canon of the Ethiopian Orthodox Tewahido Church as presented in the 88-book arrangement (the arrangement of the Wilson compilation used as the structural reference). Every book is recorded with its canonical position, its category, the public-domain text status of this graph, and where its text lives in `reference/`. Books without a public-domain English text are marked `excluded` and are documented in the exclusion ledger; their text is available only in the local-only companion built from the Wilson compilation.
+The complete canon of the Ethiopian Orthodox Tewahido Church as presented in the 88-book arrangement. Every book is recorded with its canonical position, its category, the text status in this graph, and where its text lives in `reference/`. Books whose text is not clearly free are marked `removed` and are documented in the exclusion ledger with what would restore them.
 
 Categories: `protocanonical` (books also in the 39-book Western Old Testament), `ethiopian-addition` (books proper to the Ethiopian wider canon), `new-testament` (27 books), `apostolic-father` (1 Clement, the 88th book of this arrangement).
 
-| # | Wilson title | Category | Status | Text source | File |
+| # | Title | Category | Status | Text source | File |
 |---|-------------|----------|--------|-------------|------|
 | 1 | The First Book of Moses, Genesis | protocanonical | included | World English Bible | scripture--old-testament--01-genesis.md |
 | 2 | The Second Book of Moses, Exodus | protocanonical | included | World English Bible | scripture--old-testament--02-exodus.md |
@@ -30,7 +30,7 @@ Categories: `protocanonical` (books also in the 39-book Western Old Testament), 
 | 15 | The Prayer of Manasses | ethiopian-addition | included | World English Bible | scripture--old-testament--15-prayer-of-manasses.md |
 | 16 | The Book of Jubilees, or The Little Genesis | ethiopian-addition | included | R. H. Charles translation | scripture--old-testament--16-jubilees.md |
 | 17 | The Book of Enoch | ethiopian-addition | included | R. H. Charles translation | scripture--old-testament--17-book-of-enoch.md |
-| 18 | The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch | ethiopian-addition | included | Forgotten Books of Eden 1926 (Platt), scan text | scripture--old-testament--18-2-enoch.md |
+| 18 | The Second Book of Enoch, or Slavonic Enoch, or The Book of the Secrets of Enoch | ethiopian-addition | removed | none (see the exclusion ledger) | - |
 | 19 | The Book of Ezra | protocanonical | included | World English Bible | scripture--old-testament--19-ezra.md |
 | 20 | The Book of Nehemiah | protocanonical | included | World English Bible | scripture--old-testament--20-nehemiah.md |
 | 21 | The First Book of Esdras, or Ezra Kali | ethiopian-addition | included | World English Bible | scripture--old-testament--21-1-esdras.md |
@@ -39,9 +39,9 @@ Categories: `protocanonical` (books also in the 39-book Western Old Testament), 
 | 24 | The Book of Judith | ethiopian-addition | included | World English Bible | scripture--old-testament--24-judith.md |
 | 25 | The Book of Esther | protocanonical | included | World English Bible | scripture--old-testament--25-esther.md |
 | 26 | Additions to Esther, translated from the Greek Septuagint | ethiopian-addition | included | World English Bible | scripture--old-testament--26-additions-to-esther.md |
-| 27 | The Book of Meqabyan I | ethiopian-addition | included | agent translation from our digitized Ge'ez base (EMML 515 + EMML 652) | scripture--old-testament--27-meqabyan-i.md |
-| 28 | The Book of Meqabyan II | ethiopian-addition | included | agent translation from our digitized Ge'ez base (EMML 515 + EMML 652) | scripture--old-testament--28-meqabyan-ii.md |
-| 29 | The Book of Meqabyan III | ethiopian-addition | included | agent translation from our digitized Ge'ez base (EMML 515 + EMML 652) | scripture--old-testament--29-meqabyan-iii.md |
+| 27 | The Book of Meqabyan I | ethiopian-addition | removed | none (see the exclusion ledger) | - |
+| 28 | The Book of Meqabyan II | ethiopian-addition | removed | none (see the exclusion ledger) | - |
+| 29 | The Book of Meqabyan III | ethiopian-addition | removed | none (see the exclusion ledger) | - |
 | 30 | The Book of Job | protocanonical | included | World English Bible | scripture--old-testament--30-job.md |
 | 31 | The Psalms | protocanonical | included | World English Bible | scripture--old-testament--31-psalms.md |
 | 32 | Psalm 151 | ethiopian-addition | included | World English Bible | scripture--old-testament--32-psalm-151.md |
@@ -55,7 +55,7 @@ Categories: `protocanonical` (books also in the 39-book Western Old Testament), 
 | 40 | The Lamentations of Jeremiah | protocanonical | included | World English Bible | scripture--old-testament--40-lamentations.md |
 | 41 | The Book of Baruch | ethiopian-addition | included | World English Bible | scripture--old-testament--41-baruch.md |
 | 42 | The Letter of Jeremiah | ethiopian-addition | included | WEB (Baruch chapter 6) | scripture--old-testament--42-letter-of-jeremiah.md |
-| 43 | 4 Baruch, or Paralipomena of Jeremiah | ethiopian-addition | included | agent translation from the PD Greek (Penn CCAT) | scripture--old-testament--43-4-baruch.md |
+| 43 | 4 Baruch, or Paralipomena of Jeremiah | ethiopian-addition | removed | none (see the exclusion ledger) | - |
 | 44 | The Book of Ezekiel | protocanonical | included | World English Bible | scripture--old-testament--44-ezekiel.md |
 | 45 | The Book of Daniel | protocanonical | included | World English Bible | scripture--old-testament--45-daniel.md |
 | 46 | The Song of the Three Holy Children, or The Prayer of Azariah | ethiopian-addition | included | King James Version | scripture--old-testament--46-song-of-the-three.md |
@@ -102,5 +102,4 @@ Categories: `protocanonical` (books also in the 39-book Western Old Testament), 
 | 87 | Revelation | new-testament | included | corpus New Testament (World English Bible text) | scripture--new-testament--27-revelation.md |
 | 88 | The First Epistle of Clement to the Corinthians | apostolic-father | included | Ante-Nicene Fathers vol. 1 (Roberts-Donaldson), via CCEL | fathers--1-clement.md |
 
-**Coverage**: 88 of 88 books carry a text in this graph. Meqabyan I–III (books 27–29) are fresh agent translations from our digitized Ge'ez base witness (EMML 515, with the EMML 652 gap witness for 2 Meqabyan 20:1–21:3), so no book is excluded. 
- The New Testament (books 61–87) uses the corpus's own World English Bible text; book 88 (1 Clement) uses the Ante-Nicene Fathers text already held in the `fathers` collection.
+**Coverage**: 83 of 88 books carry a text in this graph. Five books are removed because no free licence is established for the available text: 2 Enoch (18), Meqabyan I-III (27-29) and 4 Baruch (43). The exclusion ledger gives the reason for each and what would restore it. The New Testament (books 61-87) uses the World English Bible text; book 88 (1 Clement) uses the Ante-Nicene Fathers text held in the `fathers` collection.

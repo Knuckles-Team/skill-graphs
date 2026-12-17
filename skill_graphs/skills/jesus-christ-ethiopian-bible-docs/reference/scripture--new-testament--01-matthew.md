@@ -7,9 +7,8 @@ upstream_sha256: "sha256:4a1a2b435a1486da472b5ee7b33e924aff02c0d76fbba55e6b27406
 kind: "primary"
 words: 25197
 chars: 136401
-cited_by: ["L09", "L13", "L14", "L25", "P06", "P13", "P15", "P17", "P18"]
-prev: "dossier/07-references"
-next: "scripture/new-testament/02-mark"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # The Good News According to Matthew

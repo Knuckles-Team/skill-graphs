@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Ante-Nicene Fathers vol. 1"
 source_url: "https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt"
-cited_by: ["R17", "R21"]
 source_text_sha256: "87f506ddcf2b95d2be66dd1af6007f9e77eb899ddd2b44096f9b570ac0cb8d84"
-prev: "fathers/origen-contra-celsum-1"
-next: "witnesses/josephus-antiquities-18"
 ---
 
 <!-- Extracted from https://www.ccel.org/ccel/s/schaff/anf01/cache/anf01.txt on 2026-10-26. -->

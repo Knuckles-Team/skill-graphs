@@ -7,9 +7,8 @@ upstream_sha256: "sha256:d9d006067b5e1ffaf0e74b2a119cdd1c95aee0425da9a8d5ce9ee99
 kind: "primary"
 words: 26307
 chars: 140909
-cited_by: ["L03", "L10", "L11", "L16", "L23", "P10"]
-prev: "scripture/new-testament/02-mark"
-next: "scripture/new-testament/04-john"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # The Good News According to Luke

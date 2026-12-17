@@ -7,9 +7,8 @@ upstream_sha256: "sha256:54c70a718ce64db8da28f03fbbdeb0fc26d0e9cb481e930f1e93feb
 kind: "primary"
 words: 3841
 chars: 22391
-cited_by: ["R47"]
-prev: "gospels/egerton-gospel"
-next: "gospels/gospel-of-mary"
+source_name: "Mark M. Mattison, https://www.gospels.net/judas"
+license: "Public domain (dedication by the translator, Mark M. Mattison)"
 ---
 
 <!-- Source: https://www.gospels.net/judas — translation by Mark M. Mattison, dedicated to the public domain by the translator. -->

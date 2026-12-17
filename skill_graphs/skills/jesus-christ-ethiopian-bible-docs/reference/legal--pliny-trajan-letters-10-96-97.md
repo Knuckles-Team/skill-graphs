@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "attalus.org, J. B. Firth translation (1900)"
 source_url: "https://www.attalus.org/old/pliny10b.html"
-cited_by: ["R26"]
 source_text_sha256: "b4befa65ffc24ff53f53c19c4a75f9909e03d85b882be124464ee5a056f9b8ad"
-prev: "legal/hadrian-rescript-minucius-fundanus"
-next: "archaeology/caiaphas-ossuary"
 ---
 
 <!-- Fetched from https://www.attalus.org/old/pliny10b.html on 2026-10-26. -->

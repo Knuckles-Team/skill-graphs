@@ -7,9 +7,8 @@ upstream_sha256: "sha256:a18c4b836311dc228282bdb6adb1014b0a38ccd30c411500624d6dc
 kind: "primary"
 words: 3306
 chars: 17928
-cited_by: ["P35"]
-prev: "scripture/new-testament/09-galatians"
-next: "scripture/new-testament/11-philippians"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s Letter to the Ephesians

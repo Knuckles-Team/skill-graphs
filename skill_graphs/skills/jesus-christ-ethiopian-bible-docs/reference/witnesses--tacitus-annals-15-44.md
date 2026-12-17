@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Thayer (Univ. of Chicago), Church/Brodribb translation"
 source_url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15B*.html"
-cited_by: ["R27"]
 source_text_sha256: "4e5641ef1524bddf29bdfba66840e4e4ddf382386b78c4c483949c1e2e909206"
-prev: "witnesses/suetonius-claudius-25"
-next: "witnesses/talmud-sanhedrin-43a"
 ---
 
 <!-- Fetched from https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15B*.html on 2026-10-26. -->

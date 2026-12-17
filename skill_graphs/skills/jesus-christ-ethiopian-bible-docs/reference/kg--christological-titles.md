@@ -3,7 +3,7 @@ title: "Knowledge graph: christological titles in the New Testament"
 collection: "kg"
 kg_card: "christological-titles"
 mined_from: "World English Bible New Testament (BibleInJson dataset)"
-license: "Public domain"
+license: "CC0-1.0"
 ---
 
 # Knowledge graph: christological titles in the New Testament
@@ -33,4 +33,4 @@ Scanned from the World English Bible New Testament (27 books, all chapters). Cou
 
 - 'Son of Man' is Jesus's characteristic self-designation in the Gospels (it is almost absent from the Epistles); 'Son of God' and 'Lord' dominate the kerygma and the Epistles.
 - 'Christ/Messiah' is a title before it is a name; 'Jesus Christ' fuses them.
-- The dossier's documentary record (dossier--04) and the Fathers collection extend this title graph into the second-century reception (Ignatius, 1 Clement).
+- The Fathers collection extend this title graph into the second-century reception (Ignatius, 1 Clement).

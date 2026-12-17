@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "E. H. Palmer, Sacred Books of the East vols. 6 & 9 (1880), via Wikisource"
 source_url: "https://en.wikisource.org/wiki/The_Qur'an_(Palmer)/Maidah"
-cited_by: ["R93"]
 source_text_sha256: "d5fe5452d11c1c380f29bf2d7910d7654c178d2fe8f9e2f4d96d4500b4f823f1"
-prev: "scripture/quran/surah-04"
-next: "scripture/quran/surah-19"
 ---
 
 <!-- Fetched from https://en.wikisource.org/wiki/The_Qur'an_(Palmer)/Maidah on 2026-10-26. -->

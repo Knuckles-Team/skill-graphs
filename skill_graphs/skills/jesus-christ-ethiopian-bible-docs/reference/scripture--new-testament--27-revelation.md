@@ -7,8 +7,8 @@ upstream_sha256: "sha256:5b52b0e88eccbfd86734a55437bab6648cdf371fbf1a296b7e98681
 kind: "primary"
 words: 12443
 chars: 65854
-prev: "scripture/new-testament/26-jude"
-next: "scripture/quran/surah-03"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # The Revelation to John

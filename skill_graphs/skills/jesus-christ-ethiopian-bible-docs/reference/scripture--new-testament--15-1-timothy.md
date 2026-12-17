@@ -7,8 +7,8 @@ upstream_sha256: "sha256:f42e6bf46a7460f7426cb9b4cdfbd80cb4dfe7f2c00dd7f96326225
 kind: "primary"
 words: 2517
 chars: 14289
-prev: "scripture/new-testament/14-2-thessalonians"
-next: "scripture/new-testament/16-2-timothy"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s First Letter to Timothy

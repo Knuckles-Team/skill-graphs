@@ -7,8 +7,8 @@ upstream_sha256: "sha256:a0f66e9b3ee222c935f1f3439aff2d30427f1e31d58fb4e31d46c92
 kind: "primary"
 words: 313
 chars: 1671
-prev: "scripture/new-testament/24-2-john"
-next: "scripture/new-testament/26-jude"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # John’s Third Letter

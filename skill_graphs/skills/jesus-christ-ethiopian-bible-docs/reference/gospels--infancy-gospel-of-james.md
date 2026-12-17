@@ -7,9 +7,8 @@ upstream_sha256: "sha256:504137a2d86429cb6a7e423adfe3ca38631968b1546aa55f1c8fb2c
 kind: "primary"
 words: 6587
 chars: 36097
-cited_by: ["R43"]
-prev: "gospels/gospel-of-truth"
-next: "gospels/infancy-gospel-of-thomas"
+source_name: "Mark M. Mattison, https://www.gospels.net/infancyjames"
+license: "Public domain (dedication by the translator, Mark M. Mattison)"
 ---
 
 <!-- Source: https://www.gospels.net/infancyjames — translation by Mark M. Mattison, dedicated to the public domain by the translator. -->

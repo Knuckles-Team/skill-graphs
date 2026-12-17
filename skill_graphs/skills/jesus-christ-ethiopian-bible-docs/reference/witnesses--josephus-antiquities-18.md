@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "Whiston translation (Project Penelope, Univ. of Chicago)"
 source_url: "https://penelope.uchicago.edu/josephus/ant-18.html"
-cited_by: ["R22"]
 source_text_sha256: "ca3ac70bde042b7b6051a458305d545599dd7540ade84b115f6b6ef12b735ad5"
-prev: "fathers/papias-fragments"
-next: "witnesses/josephus-antiquities-20"
 ---
 
 <!-- Fetched from https://penelope.uchicago.edu/josephus/ant-18.html on 2026-10-26. -->

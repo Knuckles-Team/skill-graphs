@@ -7,8 +7,8 @@ upstream_sha256: "sha256:4c91f3db508f5a5d951ab539b967362d4be0c2424fdc35224fbf739
 kind: "primary"
 words: 6452
 chars: 34466
-prev: "scripture/new-testament/07-1-corinthians"
-next: "scripture/new-testament/09-galatians"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s Second Letter to the Corinthians

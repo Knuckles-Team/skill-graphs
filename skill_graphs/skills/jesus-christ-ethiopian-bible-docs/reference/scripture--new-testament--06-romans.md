@@ -7,8 +7,8 @@ upstream_sha256: "sha256:392fd9e72b8a75f3816c437887292f062d527935c9535af494980cc
 kind: "primary"
 words: 10275
 chars: 55632
-prev: "scripture/new-testament/05-acts"
-next: "scripture/new-testament/07-1-corinthians"
+license: "Public domain"
+text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
 ---
 
 # Paul’s Letter to the Romans

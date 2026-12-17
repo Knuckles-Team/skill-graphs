@@ -11,10 +11,7 @@ fetched: "2026-10-26"
 license: "Public domain"
 source_name: "E. H. Palmer, Sacred Books of the East vols. 6 & 9 (1880), via Wikisource"
 source_url: "https://en.wikisource.org/wiki/The_Qur'an_(Palmer)/Imran"
-cited_by: ["R98"]
 source_text_sha256: "1a62c44f512b9650631a14a30928181357a613ed651d2bba742cab4092d13119"
-prev: "scripture/new-testament/27-revelation"
-next: "scripture/quran/surah-04"
 ---
 
 <!-- Fetched from https://en.wikisource.org/wiki/The_Qur'an_(Palmer)/Imran on 2026-10-26. -->

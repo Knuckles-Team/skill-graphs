@@ -7,9 +7,8 @@ upstream_sha256: "sha256:bd909f367f981640835f876cb832142b291bbcf7ad01590216e3ebf
 kind: "primary"
 words: 1317
 chars: 7591
-cited_by: ["R46"]
-prev: "gospels/gospel-of-judas"
-next: "gospels/gospel-of-peter"
+source_name: "Mark M. Mattison, https://www.gospels.net/mary"
+license: "Public domain (dedication by the translator, Mark M. Mattison)"
 ---
 
 <!-- Source: https://www.gospels.net/mary — translation by Mark M. Mattison, dedicated to the public domain by the translator. -->
