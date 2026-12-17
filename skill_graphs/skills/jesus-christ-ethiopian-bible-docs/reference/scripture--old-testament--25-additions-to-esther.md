@@ -11,7 +11,7 @@ chapters: 10
 words: 7189
 note: "The full Greek Esther (10 chapters) including the Additions, translated from the Greek Septuagint. The Ethiopic Esther follows the Greek form; the companion file Esther (Hebrew text) carries the Hebrew-form text."
 source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
-source_commit: "e9bc49f2b91bf512ed8854fe940d33b64d584306"
+source_commit: "28cea4558399803d9c996499b499fc747512d594"
 source_path: "books/old-testament/25-additions-to-esther.md"
 ---
 

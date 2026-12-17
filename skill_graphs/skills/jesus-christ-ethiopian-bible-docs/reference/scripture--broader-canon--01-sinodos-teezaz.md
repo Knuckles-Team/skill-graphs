@@ -11,7 +11,7 @@ chapters: 0
 words: 30270
 note: "The Te'ezaz (book of canons), one of the four books of the Sinodos; the full four-book corpus (Ser'ata Seyon, Te'ezaz, Gessew, Abtelis) is not yet available — no public-domain English translation of the other three books could be verified. No chapter divisions in the source: the text stands as 73 printed statute headings (Statutes 1–72, with 'Statute 40' printed twice, kept as printed) followed by 13 concluding prayers. Text taken from the OCR of the 1904 Horner print (archive.org copy); proofread page by page against the printed edition; transliterated names are given without Horner's diacritics; Horner's editorial introduction, footnotes, variant collations, and the Arabic and Sahidic versions are excluded."
 source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
-source_commit: "e9bc49f2b91bf512ed8854fe940d33b64d584306"
+source_commit: "28cea4558399803d9c996499b499fc747512d594"
 source_path: "books/broader-canon/01-sinodos-teezaz.md"
 ---
 

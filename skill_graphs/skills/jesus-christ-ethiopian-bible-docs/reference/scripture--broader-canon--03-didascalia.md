@@ -11,7 +11,7 @@ chapters: 43
 words: 59775
 note: "The Ethiopic Didascalia (Didesqelya), the Ethiopic church-order text, distinct from the Greek Didascalia Apostolorum. Translated from Harden (1920), the complete edition; Platt's earlier 1834 fragmentary edition is not used. 43 chapters. Text taken from the OCR of the 1920 print (archive.org); proofread page by page against the printed edition, including the personal names of the closing colophon (Băkaffa, Wăld Săala). Harden's bracketed section references are omitted, and three obvious misprints in the 1920 print are corrected (trangress, acording, youselves)."
 source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
-source_commit: "e9bc49f2b91bf512ed8854fe940d33b64d584306"
+source_commit: "28cea4558399803d9c996499b499fc747512d594"
 source_path: "books/broader-canon/03-didascalia.md"
 ---
 
