@@ -1,0 +1,1885 @@
+{
+  "schema": "skill-graph-index/v1",
+  "name": "jesus-christ-ethiopian-bible-docs",
+  "skill_graph_version": "1.0.0",
+  "kg_ingested": false,
+  "kg_domain": "skillgraph:jesus-christ-ethiopian-bible-docs",
+  "concepts": [
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#EthiopianCanonBook",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#CanonTextProvenance",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#GenealogicalLineage",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#BiblicalPlace",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ChristologicalTitle",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#InterfaithReference",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#AncientWitnessTestimony",
+    "https://knuckles-team.github.io/ontology/connector/skillgraph/jesus-christ-ethiopian-bible-docs#ScriptureTranslation"
+  ],
+  "source_url": "https://github.com/Knuckles-Team/skill-graphs",
+  "file_count": 140,
+  "groups": {
+    "canon": 2,
+    "fathers": 14,
+    "gospels": 21,
+    "kg": 5,
+    "legal": 2,
+    "modern": 1,
+    "provenance": 1,
+    "scripture": 87,
+    "witnesses": 7
+  },
+  "sections": [
+    {
+      "path": "reference/canon--ethiopian-canonical-registry.md",
+      "title": "The Ethiopian Orthodox canon: 88-book registry",
+      "group": "canon",
+      "bytes": 13483,
+      "headings": [
+        "The Ethiopian Orthodox canon: 88-book registry"
+      ]
+    },
+    {
+      "path": "reference/canon--exclusion-ledger.md",
+      "title": "Exclusion ledger: canon books without a public-domain text",
+      "group": "canon",
+      "bytes": 2952,
+      "headings": [
+        "Exclusion ledger: canon books without a public-domain text"
+      ]
+    },
+    {
+      "path": "reference/fathers--1-clement.md",
+      "title": "First Epistle of Clement to the Corinthians",
+      "group": "fathers",
+      "bytes": 89814,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--athanasius-festal-39.md",
+      "title": "Athanasius, Festal Letter 39 (367)",
+      "group": "fathers",
+      "bytes": 7628,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--didache.md",
+      "title": "The Didache (Teaching of the Twelve Apostles)",
+      "group": "fathers",
+      "bytes": 44523,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--eusebius-he-1.md",
+      "title": "Eusebius, Church History, Book I",
+      "group": "fathers",
+      "bytes": 157168,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--eusebius-he-3.md",
+      "title": "Eusebius, Church History, Book III",
+      "group": "fathers",
+      "bytes": 368738,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--eusebius-he-4.md",
+      "title": "Eusebius, Church History, Book IV",
+      "group": "fathers",
+      "bytes": 326464,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--eusebius-he-5.md",
+      "title": "Eusebius, Church History, Book V",
+      "group": "fathers",
+      "bytes": 319799,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--hippolytus-refutation-9.md",
+      "title": "Hippolytus, Refutation of All Heresies, Book IX",
+      "group": "fathers",
+      "bytes": 79938,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--ignatius-smyrnaeans.md",
+      "title": "Epistle of Ignatius to the Smyrnaeans",
+      "group": "fathers",
+      "bytes": 29496,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--irenaeus-ah-1.md",
+      "title": "Irenaeus, Against Heresies, Book I",
+      "group": "fathers",
+      "bytes": 253049,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--irenaeus-ah-3.md",
+      "title": "Irenaeus, Against Heresies, Book III",
+      "group": "fathers",
+      "bytes": 267151,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--justin-first-apology.md",
+      "title": "The First Apology of Justin Martyr",
+      "group": "fathers",
+      "bytes": 141122,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--origen-contra-celsum-1.md",
+      "title": "Origen, Against Celsus, Book I",
+      "group": "fathers",
+      "bytes": 181945,
+      "headings": []
+    },
+    {
+      "path": "reference/fathers--papias-fragments.md",
+      "title": "Fragments of Papias",
+      "group": "fathers",
+      "bytes": 15407,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--README.md",
+      "title": "Extracanonical and Gnostic Texts",
+      "group": "gospels",
+      "bytes": 3925,
+      "headings": [
+        "Extracanonical and Gnostic Texts",
+        "Modern public-domain translations ([gospels.net](https://www.gospels.net/))",
+        "Older public-domain editions"
+      ]
+    },
+    {
+      "path": "reference/gospels--apocryphal-gospels-anf08-walker-1870.md",
+      "title": "Apocryphal Gospels Anf08 Walker 1870",
+      "group": "gospels",
+      "bytes": 620129,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--apocryphal-new-testament-hone-1820.md",
+      "title": "gospels--apocryphal-new-testament-hone-1820.md",
+      "group": "gospels",
+      "bytes": 710489,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--diatessaron-tatian-hogg-1896.md",
+      "title": "Diatessaron Tatian Hogg 1896",
+      "group": "gospels",
+      "bytes": 554693,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--egerton-gospel.md",
+      "title": "The Unknown Gospel: Egerton Papyrus 2",
+      "group": "gospels",
+      "bytes": 3891,
+      "headings": [
+        "**The Unknown Gospel: Egerton Papyrus 2**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gnosis-of-the-light-lamplugh-1918.md",
+      "title": "gospels--gnosis-of-the-light-lamplugh-1918.md",
+      "group": "gospels",
+      "bytes": 122057,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--gnostic-crucifixion-mead-1907.md",
+      "title": "gospels--gnostic-crucifixion-mead-1907.md",
+      "group": "gospels",
+      "bytes": 69302,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--gospel-of-judas.md",
+      "title": "The Gospel of Judas",
+      "group": "gospels",
+      "bytes": 23112,
+      "headings": [
+        "**The Gospel of Judas**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gospel-of-mary.md",
+      "title": "The Gospel of Mary",
+      "group": "gospels",
+      "bytes": 8176,
+      "headings": [
+        "**The Gospel of Mary**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gospel-of-peter.md",
+      "title": "The Gospel of Peter",
+      "group": "gospels",
+      "bytes": 9985,
+      "headings": [
+        "**The Gospel of Peter**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gospel-of-philip.md",
+      "title": "The Gospel of Philip",
+      "group": "gospels",
+      "bytes": 50941,
+      "headings": [
+        "**The Gospel of Philip**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gospel-of-thomas.md",
+      "title": "The Gospel of Thomas",
+      "group": "gospels",
+      "bytes": 33491,
+      "headings": [
+        "**The Gospel of Thomas**"
+      ]
+    },
+    {
+      "path": "reference/gospels--gospel-of-truth.md",
+      "title": "The Gospel of Truth",
+      "group": "gospels",
+      "bytes": 34237,
+      "headings": [
+        "**The Gospel of Truth**"
+      ]
+    },
+    {
+      "path": "reference/gospels--infancy-gospel-of-james.md",
+      "title": "The Infancy Gospel of James",
+      "group": "gospels",
+      "bytes": 37574,
+      "headings": [
+        "**The Infancy Gospel of James**"
+      ]
+    },
+    {
+      "path": "reference/gospels--infancy-gospel-of-thomas.md",
+      "title": "The Infancy Gospel of Thomas",
+      "group": "gospels",
+      "bytes": 21117,
+      "headings": [
+        "**The Infancy Gospel of Thomas**"
+      ]
+    },
+    {
+      "path": "reference/gospels--pistis-sophia-horner-1924.md",
+      "title": "gospels--pistis-sophia-horner-1924.md",
+      "group": "gospels",
+      "bytes": 664458,
+      "headings": []
+    },
+    {
+      "path": "reference/gospels--q-sayings-source.md",
+      "title": "The Gospel of Q",
+      "group": "gospels",
+      "bytes": 26860,
+      "headings": [
+        "**The Gospel of Q**"
+      ]
+    },
+    {
+      "path": "reference/gospels--sayings-of-jesus-p-oxy-5575.md",
+      "title": "Sayings of Jesus: P.Oxy 5575",
+      "group": "gospels",
+      "bytes": 2441,
+      "headings": [
+        "**Sayings of Jesus: P.Oxy 5575**"
+      ]
+    },
+    {
+      "path": "reference/gospels--secret-book-of-james.md",
+      "title": "The Secret Book of James",
+      "group": "gospels",
+      "bytes": 21155,
+      "headings": [
+        "**The Secret Book of James**"
+      ]
+    },
+    {
+      "path": "reference/gospels--secret-gospel-of-mark.md",
+      "title": "The Secret Gospel of Mark",
+      "group": "gospels",
+      "bytes": 7460,
+      "headings": [
+        "**The Secret Gospel of Mark**"
+      ]
+    },
+    {
+      "path": "reference/gospels--strangers-book.md",
+      "title": "The Stranger’s Book",
+      "group": "gospels",
+      "bytes": 6292,
+      "headings": [
+        "**The Stranger’s Book**"
+      ]
+    },
+    {
+      "path": "reference/kg--ancient-witnesses.md",
+      "title": "Knowledge graph: the ancient witnesses index",
+      "group": "kg",
+      "bytes": 1098,
+      "headings": [
+        "Knowledge graph: the ancient witnesses index"
+      ]
+    },
+    {
+      "path": "reference/kg--christological-titles.md",
+      "title": "Knowledge graph: christological titles in the New Testament",
+      "group": "kg",
+      "bytes": 2620,
+      "headings": [
+        "Knowledge graph: christological titles in the New Testament",
+        "Notes for graph consumers"
+      ]
+    },
+    {
+      "path": "reference/kg--genealogy.md",
+      "title": "Knowledge graph: the genealogies of Jesus",
+      "group": "kg",
+      "bytes": 4581,
+      "headings": [
+        "Knowledge graph: the genealogies of Jesus",
+        "Matthew's line (Matthew 1:1–17)",
+        "Luke's line (Luke 3:23–38)",
+        "The divergences (what the KG records)"
+      ]
+    },
+    {
+      "path": "reference/kg--geography.md",
+      "title": "Knowledge graph: the geography of the Gospels",
+      "group": "kg",
+      "bytes": 3761,
+      "headings": [
+        "Knowledge graph: the geography of the Gospels"
+      ]
+    },
+    {
+      "path": "reference/kg--interfaith.md",
+      "title": "Knowledge graph: interfaith references to Jesus and John",
+      "group": "kg",
+      "bytes": 7994,
+      "headings": [
+        "Knowledge graph: interfaith references to Jesus and John",
+        "Qur'an, Surah 3 (Al-Imran), Palmer translation (1880)",
+        "Qur'an, Surah 4 (An-Nisa), Palmer translation (1880)",
+        "Qur'an, Surah 5 (Al-Maidah), Palmer translation (1880)",
+        "Qur'an, Surah 19 (Maryam), Palmer translation (1880)",
+        "Notes for graph consumers"
+      ]
+    },
+    {
+      "path": "reference/legal--hadrian-rescript-minucius-fundanus.md",
+      "title": "Eusebius, Church History 4.9 — Hadrian's Rescript to Minucius Fundanus",
+      "group": "legal",
+      "bytes": 3948,
+      "headings": []
+    },
+    {
+      "path": "reference/legal--pliny-trajan-letters-10-96-97.md",
+      "title": "Pliny the Younger, Letters 10.96-97 (with Trajan's rescript)",
+      "group": "legal",
+      "bytes": 48901,
+      "headings": [
+        "Pliny the Younger : Letters"
+      ]
+    },
+    {
+      "path": "reference/modern--guadalupe-tilma-claim.md",
+      "title": "Our Lady of Guadalupe: the tilma claim in modern apologetics (Truthly video)",
+      "group": "modern",
+      "bytes": 2608,
+      "headings": [
+        "Our Lady of Guadalupe: the tilma claim in modern apologetics",
+        "The citation",
+        "The subject",
+        "Why this card exists",
+        "Critical assessment"
+      ]
+    },
+    {
+      "path": "reference/provenance.md",
+      "title": "Provenance",
+      "group": "provenance",
+      "bytes": 22410,
+      "headings": [
+        "Provenance, attribution and licensing",
+        "File register",
+        "How the site and tooling were represented",
+        "Licensing and attribution"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--01-matthew.md",
+      "title": "The Good News According to Matthew",
+      "group": "scripture",
+      "bytes": 139733,
+      "headings": [
+        "The Good News According to Matthew",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--02-mark.md",
+      "title": "The Good News According to Mark",
+      "group": "scripture",
+      "bytes": 86306,
+      "headings": [
+        "The Good News According to Mark",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--03-luke.md",
+      "title": "The Good News According to Luke",
+      "group": "scripture",
+      "bytes": 144378,
+      "headings": [
+        "The Good News According to Luke",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--04-john.md",
+      "title": "The Good News According to John",
+      "group": "scripture",
+      "bytes": 110175,
+      "headings": [
+        "The Good News According to John",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--05-acts.md",
+      "title": "The Acts of the Apostles",
+      "group": "scripture",
+      "bytes": 139802,
+      "headings": [
+        "The Acts of the Apostles",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--06-romans.md",
+      "title": "Paul’s Letter to the Romans",
+      "group": "scripture",
+      "bytes": 56916,
+      "headings": [
+        "Paul’s Letter to the Romans",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--07-1-corinthians.md",
+      "title": "Paul’s First Letter to the Corinthians",
+      "group": "scripture",
+      "bytes": 54418,
+      "headings": [
+        "Paul’s First Letter to the Corinthians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--08-2-corinthians.md",
+      "title": "Paul’s Second Letter to the Corinthians",
+      "group": "scripture",
+      "bytes": 35349,
+      "headings": [
+        "Paul’s Second Letter to the Corinthians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--09-galatians.md",
+      "title": "Paul’s Letter to the Galatians",
+      "group": "scripture",
+      "bytes": 18911,
+      "headings": [
+        "Paul’s Letter to the Galatians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--10-ephesians.md",
+      "title": "Paul’s Letter to the Ephesians",
+      "group": "scripture",
+      "bytes": 18662,
+      "headings": [
+        "Paul’s Letter to the Ephesians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--11-philippians.md",
+      "title": "Paul’s Letter to the Philippians",
+      "group": "scripture",
+      "bytes": 13547,
+      "headings": [
+        "Paul’s Letter to the Philippians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--12-colossians.md",
+      "title": "Paul’s Letter to the Colossians",
+      "group": "scripture",
+      "bytes": 12460,
+      "headings": [
+        "Paul’s Letter to the Colossians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--13-1-thessalonians.md",
+      "title": "Paul’s First Letter to the Thessalonians",
+      "group": "scripture",
+      "bytes": 11348,
+      "headings": [
+        "Paul’s First Letter to the Thessalonians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--14-2-thessalonians.md",
+      "title": "Paul’s Second Letter to the Thessalonians",
+      "group": "scripture",
+      "bytes": 6765,
+      "headings": [
+        "Paul’s Second Letter to the Thessalonians",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--15-1-timothy.md",
+      "title": "Paul’s First Letter to Timothy",
+      "group": "scripture",
+      "bytes": 15007,
+      "headings": [
+        "Paul’s First Letter to Timothy",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--16-2-timothy.md",
+      "title": "Paul’s Second Letter to Timothy",
+      "group": "scripture",
+      "bytes": 10485,
+      "headings": [
+        "Paul’s Second Letter to Timothy",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--17-titus.md",
+      "title": "Paul’s Letter to Titus",
+      "group": "scripture",
+      "bytes": 6239,
+      "headings": [
+        "Paul’s Letter to Titus",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--18-philemon.md",
+      "title": "Paul’s Letter to Philemon",
+      "group": "scripture",
+      "bytes": 3233,
+      "headings": [
+        "Paul’s Letter to Philemon",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--19-hebrews.md",
+      "title": "The Letter to the Hebrews",
+      "group": "scripture",
+      "bytes": 42054,
+      "headings": [
+        "The Letter to the Hebrews",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--20-james.md",
+      "title": "The Letter from James",
+      "group": "scripture",
+      "bytes": 14063,
+      "headings": [
+        "The Letter from James",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--21-1-peter.md",
+      "title": "Peter’s First Letter",
+      "group": "scripture",
+      "bytes": 15420,
+      "headings": [
+        "Peter’s First Letter",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--22-2-peter.md",
+      "title": "Peter’s Second Letter",
+      "group": "scripture",
+      "bytes": 9951,
+      "headings": [
+        "Peter’s Second Letter",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--23-1-john.md",
+      "title": "John’s First Letter",
+      "group": "scripture",
+      "bytes": 15106,
+      "headings": [
+        "John’s First Letter",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--24-2-john.md",
+      "title": "John’s Second Letter",
+      "group": "scripture",
+      "bytes": 2359,
+      "headings": [
+        "John’s Second Letter",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--25-3-john.md",
+      "title": "John’s Third Letter",
+      "group": "scripture",
+      "bytes": 2288,
+      "headings": [
+        "John’s Third Letter",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--26-jude.md",
+      "title": "The Letter from Jude",
+      "group": "scripture",
+      "bytes": 4587,
+      "headings": [
+        "The Letter from Jude",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--27-revelation.md",
+      "title": "The Revelation to John",
+      "group": "scripture",
+      "bytes": 67279,
+      "headings": [
+        "The Revelation to John",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--new-testament--README.md",
+      "title": "New Testament — World English Bible (WEB)",
+      "group": "scripture",
+      "bytes": 4190,
+      "headings": [
+        "New Testament — World English Bible (WEB)"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--01-genesis.md",
+      "title": "The First Book of Moses, Genesis",
+      "group": "scripture",
+      "bytes": 202021,
+      "headings": [
+        "The First Book of Moses, Genesis",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--02-exodus.md",
+      "title": "The Second Book of Moses, Exodus",
+      "group": "scripture",
+      "bytes": 171223,
+      "headings": [
+        "The Second Book of Moses, Exodus",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--03-leviticus.md",
+      "title": "The Third Book of Moses, Leviticus",
+      "group": "scripture",
+      "bytes": 128753,
+      "headings": [
+        "The Third Book of Moses, Leviticus",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--04-numbers.md",
+      "title": "The Fourth Book of Moses, Numbers",
+      "group": "scripture",
+      "bytes": 177552,
+      "headings": [
+        "The Fourth Book of Moses, Numbers",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--05-deuteronomy.md",
+      "title": "The Fifth Book of Moses, Deuteronomy",
+      "group": "scripture",
+      "bytes": 147783,
+      "headings": [
+        "The Fifth Book of Moses, Deuteronomy",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--06-joshua.md",
+      "title": "The Book of Joshua",
+      "group": "scripture",
+      "bytes": 100930,
+      "headings": [
+        "The Book of Joshua",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--07-judges.md",
+      "title": "The Book of Judges",
+      "group": "scripture",
+      "bytes": 100091,
+      "headings": [
+        "The Book of Judges",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--08-ruth.md",
+      "title": "The Book of Ruth",
+      "group": "scripture",
+      "bytes": 13762,
+      "headings": [
+        "The Book of Ruth",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--09-1-samuel.md",
+      "title": "The First Book of Samuel",
+      "group": "scripture",
+      "bytes": 131104,
+      "headings": [
+        "The First Book of Samuel",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--10-2-samuel.md",
+      "title": "The Second Book of Samuel",
+      "group": "scripture",
+      "bytes": 108376,
+      "headings": [
+        "The Second Book of Samuel",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--11-1-kings.md",
+      "title": "The First Book of Kings",
+      "group": "scripture",
+      "bytes": 128320,
+      "headings": [
+        "The First Book of Kings",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--12-2-kings.md",
+      "title": "The Second Book of Kings",
+      "group": "scripture",
+      "bytes": 122964,
+      "headings": [
+        "The Second Book of Kings",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--13-1-chronicles.md",
+      "title": "The First Book of Chronicles",
+      "group": "scripture",
+      "bytes": 114227,
+      "headings": [
+        "The First Book of Chronicles",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--14-2-chronicles.md",
+      "title": "The Second Book of Chronicles",
+      "group": "scripture",
+      "bytes": 140810,
+      "headings": [
+        "The Second Book of Chronicles",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--15-prayer-of-manasses.md",
+      "title": "The Prayer of Manasses",
+      "group": "scripture",
+      "bytes": 2731,
+      "headings": [
+        "The Prayer of Manasses",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--16-jubilees.md",
+      "title": "The Book of Jubilees, or The Little Genesis",
+      "group": "scripture",
+      "bytes": 269656,
+      "headings": [
+        "The Book of Jubilees, or The Little Genesis",
+        "Prologue",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--17-book-of-enoch.md",
+      "title": "The Book of Enoch",
+      "group": "scripture",
+      "bytes": 217144,
+      "headings": [
+        "The Book of Enoch",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--19-ezra.md",
+      "title": "The Book of Ezra",
+      "group": "scripture",
+      "bytes": 41508,
+      "headings": [
+        "The Book of Ezra",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--20-nehemiah.md",
+      "title": "The Book of Nehemiah",
+      "group": "scripture",
+      "bytes": 58808,
+      "headings": [
+        "The Book of Nehemiah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--21-1-esdras.md",
+      "title": "The First Book of Esdras, or Ezra Kali",
+      "group": "scripture",
+      "bytes": 65658,
+      "headings": [
+        "The First Book of Esdras, or Ezra Kali",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--22-2-esdras.md",
+      "title": "The Second Book of Esdras, or Ezra Sutu'el",
+      "group": "scripture",
+      "bytes": 123946,
+      "headings": [
+        "The Second Book of Esdras, or Ezra Sutu'el",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--23-tobit.md",
+      "title": "The Book of Tobit",
+      "group": "scripture",
+      "bytes": 37483,
+      "headings": [
+        "The Book of Tobit",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--24-judith.md",
+      "title": "The Book of Judith",
+      "group": "scripture",
+      "bytes": 61138,
+      "headings": [
+        "The Book of Judith",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--25-esther.md",
+      "title": "The Book of Esther",
+      "group": "scripture",
+      "bytes": 31065,
+      "headings": [
+        "The Book of Esther",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--26-additions-to-esther.md",
+      "title": "Additions to Esther, translated from the Greek Septuagint",
+      "group": "scripture",
+      "bytes": 41269,
+      "headings": [
+        "Additions to Esther, translated from the Greek Septuagint",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--30-job.md",
+      "title": "The Book of Job",
+      "group": "scripture",
+      "bytes": 100398,
+      "headings": [
+        "The Book of Job",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--31-psalms.md",
+      "title": "The Psalms",
+      "group": "scripture",
+      "bytes": 240838,
+      "headings": [
+        "The Psalms",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--32-psalm-151.md",
+      "title": "Psalm 151",
+      "group": "scripture",
+      "bytes": 1037,
+      "headings": [
+        "Psalm 151",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--33-proverbs.md",
+      "title": "The Proverbs",
+      "group": "scripture",
+      "bytes": 84462,
+      "headings": [
+        "The Proverbs",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--34-wisdom-of-solomon.md",
+      "title": "The Wisdom of Solomon",
+      "group": "scripture",
+      "bytes": 60864,
+      "headings": [
+        "The Wisdom of Solomon",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--35-ecclesiastes.md",
+      "title": "Ecclesiastes or, The Preacher",
+      "group": "scripture",
+      "bytes": 29874,
+      "headings": [
+        "Ecclesiastes or, The Preacher",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--36-song-of-songs.md",
+      "title": "The Song of Songs, or Song of Solomon",
+      "group": "scripture",
+      "bytes": 14641,
+      "headings": [
+        "The Song of Songs, or Song of Solomon",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--37-sirach.md",
+      "title": "The Wisdom of Jesus the Son of Sirach, or Ecclesiasticus",
+      "group": "scripture",
+      "bytes": 150102,
+      "headings": [
+        "The Wisdom of Jesus the Son of Sirach, or Ecclesiasticus",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--38-isaiah.md",
+      "title": "The Book of the Prophet Isaiah",
+      "group": "scripture",
+      "bytes": 198326,
+      "headings": [
+        "The Book of the Prophet Isaiah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--39-jeremiah.md",
+      "title": "The Book of Jeremiah",
+      "group": "scripture",
+      "bytes": 229759,
+      "headings": [
+        "The Book of Jeremiah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--40-lamentations.md",
+      "title": "The Lamentations of Jeremiah",
+      "group": "scripture",
+      "bytes": 19483,
+      "headings": [
+        "The Lamentations of Jeremiah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--41-baruch.md",
+      "title": "The Book of Baruch",
+      "group": "scripture",
+      "bytes": 28148,
+      "headings": [
+        "The Book of Baruch",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--42-letter-of-jeremiah.md",
+      "title": "The Letter of Jeremiah",
+      "group": "scripture",
+      "bytes": 9769,
+      "headings": [
+        "The Letter of Jeremiah",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--44-ezekiel.md",
+      "title": "The Book of Ezekiel",
+      "group": "scripture",
+      "bytes": 209767,
+      "headings": [
+        "The Book of Ezekiel",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--45-daniel.md",
+      "title": "The Book of Daniel",
+      "group": "scripture",
+      "bytes": 63694,
+      "headings": [
+        "The Book of Daniel",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--46-song-of-the-three.md",
+      "title": "The Song of the Three Holy Children, or The Prayer of Azariah",
+      "group": "scripture",
+      "bytes": 8270,
+      "headings": [
+        "The Song of the Three Holy Children, or The Prayer of Azariah",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--47-susanna.md",
+      "title": "The History of Susanna",
+      "group": "scripture",
+      "bytes": 8602,
+      "headings": [
+        "The History of Susanna",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--48-bel-and-the-dragon.md",
+      "title": "Bel and the Dragon",
+      "group": "scripture",
+      "bytes": 6424,
+      "headings": [
+        "Bel and the Dragon",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--49-hosea.md",
+      "title": "The Book of Hosea",
+      "group": "scripture",
+      "bytes": 28787,
+      "headings": [
+        "The Book of Hosea",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--50-joel.md",
+      "title": "The Book of Joel",
+      "group": "scripture",
+      "bytes": 11215,
+      "headings": [
+        "The Book of Joel",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--51-amos.md",
+      "title": "The Book of Amos",
+      "group": "scripture",
+      "bytes": 22748,
+      "headings": [
+        "The Book of Amos",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--52-obadiah.md",
+      "title": "The Book of Obadiah",
+      "group": "scripture",
+      "bytes": 3803,
+      "headings": [
+        "The Book of Obadiah",
+        "Chapter 1"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--53-jonah.md",
+      "title": "The Book of Jonah",
+      "group": "scripture",
+      "bytes": 7205,
+      "headings": [
+        "The Book of Jonah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--54-micah.md",
+      "title": "The Book of Micah",
+      "group": "scripture",
+      "bytes": 16704,
+      "headings": [
+        "The Book of Micah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--55-nahum.md",
+      "title": "The Book of Nahum",
+      "group": "scripture",
+      "bytes": 7182,
+      "headings": [
+        "The Book of Nahum",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--56-habakkuk.md",
+      "title": "The Book of Habakkuk",
+      "group": "scripture",
+      "bytes": 8165,
+      "headings": [
+        "The Book of Habakkuk",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--57-zephaniah.md",
+      "title": "The Book of Zephaniah",
+      "group": "scripture",
+      "bytes": 8981,
+      "headings": [
+        "The Book of Zephaniah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--58-haggai.md",
+      "title": "The Book of Haggai",
+      "group": "scripture",
+      "bytes": 6212,
+      "headings": [
+        "The Book of Haggai",
+        "Chapter 1",
+        "Chapter 2"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--59-zechariah.md",
+      "title": "The Book of Zechariah",
+      "group": "scripture",
+      "bytes": 33562,
+      "headings": [
+        "The Book of Zechariah",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9",
+        "Chapter 10",
+        "Chapter 11"
+      ]
+    },
+    {
+      "path": "reference/scripture--old-testament--60-malachi.md",
+      "title": "The Book of Malachi",
+      "group": "scripture",
+      "bytes": 9853,
+      "headings": [
+        "The Book of Malachi",
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4"
+      ]
+    },
+    {
+      "path": "reference/scripture--quran--surah-03.md",
+      "title": "Qur'an, Surah 3 (Al-Imran), Palmer translation (1880)",
+      "group": "scripture",
+      "bytes": 40511,
+      "headings": []
+    },
+    {
+      "path": "reference/scripture--quran--surah-04.md",
+      "title": "Qur'an, Surah 4 (An-Nisa), Palmer translation (1880)",
+      "group": "scripture",
+      "bytes": 39982,
+      "headings": []
+    },
+    {
+      "path": "reference/scripture--quran--surah-05.md",
+      "title": "Qur'an, Surah 5 (Al-Maidah), Palmer translation (1880)",
+      "group": "scripture",
+      "bytes": 31025,
+      "headings": []
+    },
+    {
+      "path": "reference/scripture--quran--surah-19.md",
+      "title": "Qur'an, Surah 19 (Maryam), Palmer translation (1880)",
+      "group": "scripture",
+      "bytes": 12497,
+      "headings": []
+    },
+    {
+      "path": "reference/witnesses--josephus-antiquities-18.md",
+      "title": "Josephus, Antiquities of the Jews, Book 18",
+      "group": "witnesses",
+      "bytes": 164827,
+      "headings": [
+        "Antiquities of the Jews - Book XVIII"
+      ]
+    },
+    {
+      "path": "reference/witnesses--josephus-antiquities-20.md",
+      "title": "Josephus, Antiquities of the Jews, Book 20",
+      "group": "witnesses",
+      "bytes": 103320,
+      "headings": [
+        "Antiquities of the Jews - Book XX"
+      ]
+    },
+    {
+      "path": "reference/witnesses--lucan-peregrinus.md",
+      "title": "Lucian, The Passing of Peregrinus (The Death of Peregrine)",
+      "group": "witnesses",
+      "bytes": 37605,
+      "headings": [
+        "Chapters",
+        "The Death of Peregrine",
+        "Footnotes"
+      ]
+    },
+    {
+      "path": "reference/witnesses--mara-bar-serapion.md",
+      "title": "The Letter of Mara bar Serapion to his son",
+      "group": "witnesses",
+      "bytes": 16316,
+      "headings": []
+    },
+    {
+      "path": "reference/witnesses--suetonius-claudius-25.md",
+      "title": "Suetonius, Life of Claudius 25",
+      "group": "witnesses",
+      "bytes": 82817,
+      "headings": [
+        "Suetonius, The Lives of the Caesars",
+        "p3 The Life of Claudius",
+        "The Editor's Notes:",
+        "Thayer's Notes:"
+      ]
+    },
+    {
+      "path": "reference/witnesses--tacitus-annals-15-44.md",
+      "title": "Tacitus, Annals 15.44",
+      "group": "witnesses",
+      "bytes": 28029,
+      "headings": [
+        "(Vol. V) Tacitus",
+        "Book XV (continued)",
+        "The Loeb Editor's Notes:",
+        "Thayer's Note:"
+      ]
+    },
+    {
+      "path": "reference/witnesses--thallus-phlegon-fragments.md",
+      "title": "Julius Africanus, Extant Fragments of the Chronography (incl. Thallus & Phlegon notices)",
+      "group": "witnesses",
+      "bytes": 41716,
+      "headings": []
+    }
+  ]
+}

@@ -32,6 +32,7 @@ By default, all skill-graphs included in this package are **disabled**. You can 
 | `gcp-docs` | GCP Documentation | `GCP_DOCS_ENABLE=True` |
 | `go-docs` | Go Documentation | `GO_DOCS_ENABLE=True` |
 | `huggingface-docs` | Hugging Face Documentation | `HUGGINGFACE_DOCS_ENABLE=True` |
+| `jesus-christ-ethiopian-bible-docs` | Skill-graph of the Ethiopian Orthodox 88-book canon (83 books) and the early witnesses to Jesus, limited to texts with a clear licence — World English Bible, King James Apocrypha, Charles's Jubilees and Enoch, public-domain gospels, the Church Fathers, ancient witnesses and the Qur'an surahs on Jesus. Carries a canon registry, an exclusion ledger of what was removed and why, a per-file licence register, and five mined knowledge graphs. | `JESUS_CHRIST_ETHIOPIAN_BIBLE_DOCS_ENABLE=True` |
 | `langchain-docs` | LangChain Documentation | `LANGCHAIN_DOCS_ENABLE=True` |
 | `laravel-docs` | Laravel Documentation | `LARAVEL_DOCS_ENABLE=True` |
 | `material-ui-docs` | Material UI Documentation | `MATERIAL_UI_DOCS_ENABLE=True` |
