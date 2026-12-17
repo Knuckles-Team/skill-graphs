@@ -1,14 +1,17 @@
 ---
 title: "Paul’s Letter to the Philippians"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/11-philippians.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/11-philippians.md"
-upstream_sha256: "sha256:57bae3ea6f1c2b08a483de64867253d64cf1eafc4dbdc1ff02cc4211c45beb67"
-kind: "primary"
-words: 2399
-chars: 12854
+canon_book: "Philippians"
+canonical_section: "new-testament"
+ethiopian_canon_order: 11
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 4
+words: 2290
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/11-philippians.md"
 ---
 
 # Paul’s Letter to the Philippians

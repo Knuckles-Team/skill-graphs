@@ -1,13 +1,17 @@
 ---
 title: "The Second Book of Kings"
 collection: "scripture"
+canon_book: "2 Kings"
 canonical_section: "old-testament"
 ethiopian_canon_order: 12
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 25
-words: 22750
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 25
+words: 22011
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/old-testament/12-2-kings.md"
 ---
 
 # The Second Book of Kings

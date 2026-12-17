@@ -1,14 +1,17 @@
 ---
 title: "Peter’s First Letter"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/21-1-peter.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/21-1-peter.md"
-upstream_sha256: "sha256:f8e1b778f7fbcc51e6c66c4e4b46b6710136721e1851a2981eac5e4c4359fa98"
-kind: "primary"
-words: 2638
-chars: 14652
+canon_book: "1 Peter"
+canonical_section: "new-testament"
+ethiopian_canon_order: 21
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 5
+words: 2528
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/21-1-peter.md"
 ---
 
 # Peter’s First Letter

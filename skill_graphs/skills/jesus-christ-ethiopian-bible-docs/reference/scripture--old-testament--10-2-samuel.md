@@ -1,13 +1,17 @@
 ---
 title: "The Second Book of Samuel"
 collection: "scripture"
+canon_book: "2 Samuel"
 canonical_section: "old-testament"
 ethiopian_canon_order: 10
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 24
-words: 20073
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 24
+words: 19359
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/old-testament/10-2-samuel.md"
 ---
 
 # The Second Book of Samuel

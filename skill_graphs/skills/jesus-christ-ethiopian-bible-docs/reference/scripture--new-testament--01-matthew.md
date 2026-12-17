@@ -1,14 +1,17 @@
 ---
 title: "The Good News According to Matthew"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/01-matthew.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/01-matthew.md"
-upstream_sha256: "sha256:4a1a2b435a1486da472b5ee7b33e924aff02c0d76fbba55e6b27406d09daa344"
-kind: "primary"
-words: 25197
-chars: 136401
+canon_book: "Matthew"
+canonical_section: "new-testament"
+ethiopian_canon_order: 1
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 28
+words: 24098
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/01-matthew.md"
 ---
 
 # The Good News According to Matthew

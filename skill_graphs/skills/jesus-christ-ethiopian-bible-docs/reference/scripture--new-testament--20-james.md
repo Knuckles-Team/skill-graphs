@@ -1,14 +1,17 @@
 ---
 title: "The Letter from James"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/20-james.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/20-james.md"
-upstream_sha256: "sha256:7b19a7c1c96e8e8bbdb171a64df69dd4bce1497d6770decc60a6f7f09339129f"
-kind: "primary"
-words: 2458
-chars: 13264
+canon_book: "James"
+canonical_section: "new-testament"
+ethiopian_canon_order: 20
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 5
+words: 2344
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/20-james.md"
 ---
 
 # The Letter from James

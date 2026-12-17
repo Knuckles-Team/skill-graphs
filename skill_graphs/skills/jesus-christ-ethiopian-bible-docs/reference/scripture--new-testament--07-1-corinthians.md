@@ -1,14 +1,17 @@
 ---
 title: "Paul’s First Letter to the Corinthians"
 collection: "scripture"
-upstream_path: "collections/scripture/new-testament/07-1-corinthians.md"
-upstream_blob: "https://github.com/sybil-solutions/all-historical-evidence-of-jesus-christ/blob/00f96e5f9df5197225aa405f411ce2aad5cdd136/collections/scripture/new-testament/07-1-corinthians.md"
-upstream_sha256: "sha256:581f178a2ae75b6cce0bb23285bd3172420eff7d9d725e05451c3602e6ef28f2"
-kind: "primary"
-words: 10008
-chars: 53121
+canon_book: "1 Corinthians"
+canonical_section: "new-testament"
+ethiopian_canon_order: 7
+ethiopian_canon: "included"
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
-text_source: "World English Bible (eBible.org USFM edition; public domain; the name World English Bible is a trademark of eBible.org)"
+chapters: 16
+words: 9554
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/new-testament/07-1-corinthians.md"
 ---
 
 # Paul’s First Letter to the Corinthians

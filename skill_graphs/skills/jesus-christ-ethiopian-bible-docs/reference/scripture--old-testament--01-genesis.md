@@ -1,13 +1,17 @@
 ---
 title: "The First Book of Moses, Genesis"
 collection: "scripture"
+canon_book: "Genesis"
 canonical_section: "old-testament"
 ethiopian_canon_order: 1
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 50
-words: 37305
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 50
+words: 35728
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/old-testament/01-genesis.md"
 ---
 
 # The First Book of Moses, Genesis

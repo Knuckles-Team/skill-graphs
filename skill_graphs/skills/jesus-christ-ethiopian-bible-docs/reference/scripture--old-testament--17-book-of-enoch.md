@@ -1,14 +1,18 @@
 ---
 title: "The Book of Enoch"
 collection: "scripture"
+canon_book: "1 Enoch"
 canonical_section: "old-testament"
 ethiopian_canon_order: 17
 ethiopian_canon: "included"
-chapters: 108
-words: 39110
-note: "Ethiopic 1 Enoch; the 1917 translation is chapter-structured prose with inline verse numbers; 〚〛 marks editorial brackets and † marks doubtful readings in Charles's critical text"
+text_source: "The Book of Enoch, translated by R. H. Charles (London: Society for Promoting Christian Knowledge, 1917) — via Project Gutenberg ebook #77935 (public domain in the USA)"
 license: "Public domain"
-text_source: "The Book of Enoch, translated by R. H. Charles (London: Society for Promoting Christian Knowledge, 1917); public domain in the USA"
+chapters: 108
+words: 39006
+note: "Ethiopic 1 Enoch; the 1917 translation is chapter-structured prose with inline verse numbers; 〚〛 marks editorial brackets and † marks doubtful readings in Charles's critical text"
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/old-testament/17-book-of-enoch.md"
 ---
 
 # The Book of Enoch

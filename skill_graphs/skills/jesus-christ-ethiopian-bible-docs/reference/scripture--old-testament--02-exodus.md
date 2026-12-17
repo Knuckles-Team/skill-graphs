@@ -1,13 +1,17 @@
 ---
 title: "The Second Book of Moses, Exodus"
 collection: "scripture"
+canon_book: "Exodus"
 canonical_section: "old-testament"
 ethiopian_canon_order: 2
-text_source: "World English Bible (public domain) — via swvincent/BibleInJson dataset (Unlicense)"
 ethiopian_canon: "included"
-chapters: 40
-words: 31853
+text_source: "based on the World English Bible (public domain), via the swvincent/BibleInJson dataset (Unlicense)"
 license: "Public domain"
+chapters: 40
+words: 30606
+source_repo: "https://github.com/Knuckles-Team/open-ethiopian-bible"
+source_commit: "d832f6dd61ce4b698bed557a14a7684576510fcc"
+source_path: "books/old-testament/02-exodus.md"
 ---
 
 # The Second Book of Moses, Exodus
