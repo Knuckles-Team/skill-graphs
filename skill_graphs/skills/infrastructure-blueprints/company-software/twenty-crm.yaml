@@ -33,6 +33,7 @@ stack_file: |
       volumes:
         - db-data:/bitnami/postgresql
       environment:
+        - POSTGRES_USER=${PG_USER:?set the database user}
         - POSTGRES_PASSWORD=${PG_PASSWORD:?set the database password}
   volumes:
     db-data:
