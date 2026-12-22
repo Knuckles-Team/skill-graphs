@@ -40,9 +40,11 @@ note: "test"
 
 
 def _git(cwd: Path, *args: str) -> None:
+    # A git hook sets GIT_DIR: without this, the test would write to the real repository.
     subprocess.run(
         ["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid", *args],
         cwd=cwd,
+        env=sync.local_git_env(),
         check=True,
         capture_output=True,
     )

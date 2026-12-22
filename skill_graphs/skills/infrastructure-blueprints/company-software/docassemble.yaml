@@ -7,7 +7,7 @@ requires:
   memory_mb: 1024
   cpu_cores: 1.0
   gpu: false
-dns_rewrite: legal.knuckles.team
+dns_rewrite: legal.example.com
 mcp_server: null
 serves_departments:
   - legal
@@ -23,7 +23,7 @@ stack_file: |
       volumes:
         - da-data:/usr/share/docassemble/backup
       environment:
-        - DAHOSTNAME=legal.knuckles.team
+        - DAHOSTNAME=legal.example.com
         - DABACKUPDAYS=14
         - TIMEZONE=America/New_York
   volumes:

@@ -7,7 +7,7 @@ requires:
   memory_mb: 8192
   cpu_cores: 4.0
   gpu: true
-dns_rewrite: gpu-compute.knuckles.team
+dns_rewrite: gpu-compute.example.com
 mcp_server: data-science-mcp
 serves_departments:
   - finance

@@ -70,7 +70,7 @@ requires:
   memory_mb: 2048
   cpu_cores: 2.0
   gpu: false
-dns_rewrite: erp.knuckles.team
+dns_rewrite: erp.example.com
 mcp_server: null  # or 'erpnext-mcp' if available
 stack_file: |
   version: "3.8"

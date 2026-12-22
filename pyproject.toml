@@ -26,8 +26,8 @@ test = [
 skill-graphs = "skill_graphs"
 
 [[project.authors]]
-name = "Meristem Contributors"
-email = "maintainers@example.com"
+name = "Repository Maintainers"
+email = "maintainers@knuckles.team"
 
 [tool.uv.workspace]
 members = ["."]

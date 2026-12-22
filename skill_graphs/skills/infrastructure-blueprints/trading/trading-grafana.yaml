@@ -7,7 +7,7 @@ requires:
   memory_mb: 512
   cpu_cores: 0.5
   gpu: false
-dns_rewrite: trading-grafana.knuckles.team
+dns_rewrite: trading-grafana.example.com
 mcp_server: null
 serves_departments:
   - finance
