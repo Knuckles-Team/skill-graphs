@@ -7,7 +7,7 @@ requires:
   memory_mb: 1024
   cpu_cores: 1.0
   gpu: false
-dns_rewrite: crm.knuckles.team
+dns_rewrite: crm.example.com
 mcp_server: null
 serves_departments:
   - sales
@@ -21,9 +21,9 @@ stack_file: |
       ports:
         - "3000:3000"
       environment:
-        - PG_DATABASE_URL=postgres://twenty:twenty@db:5432/default
-        - SERVER_URL=https://crm.knuckles.team
-        - FRONT_BASE_URL=https://crm.knuckles.team
+        - PG_DATABASE_URL=postgres://${PG_USER:?set the database user}:${PG_PASSWORD:?set the database password}@db:5432/default
+        - SERVER_URL=https://crm.example.com
+        - FRONT_BASE_URL=https://crm.example.com
         - SIGN_IN_PREFILLED_=false
       depends_on:
         - db
@@ -33,6 +33,6 @@ stack_file: |
       volumes:
         - db-data:/bitnami/postgresql
       environment:
-        - POSTGRES_PASSWORD=twenty
+        - POSTGRES_PASSWORD=${PG_PASSWORD:?set the database password}
   volumes:
     db-data:
