@@ -36,6 +36,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -71,9 +72,20 @@ OWNED = (
 )
 
 
+def local_git_env() -> dict[str, str]:
+    """The environment without git's own variables: in a git hook they name another repository."""
+    return {
+        key: value for key, value in os.environ.items() if not key.startswith("GIT_")
+    }
+
+
 def git(checkout: Path, *args: str) -> str:
     return subprocess.run(  # nosec B607 - fixed git invocation on a local path
-        ["git", "-C", str(checkout), *args], check=True, capture_output=True, text=True
+        ["git", "-C", str(checkout), *args],
+        env=local_git_env(),
+        check=True,
+        capture_output=True,
+        text=True,
     ).stdout.strip()
 
 
