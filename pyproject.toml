@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "skill-graphs"
-version = "2.2.0"
+version = "3.0.0"
 description = "A collection of skill graphs for AI agents"
 readme = "README.md"
 classifiers = [ "Development Status :: 5 - Production/Stable", "License :: Public Domain", "Environment :: Console", "Operating System :: OS Independent", "Programming Language :: Python :: 3",]
@@ -48,3 +48,7 @@ addopts = "-p no:scion_sdk"
 markers = [
     "slow: exercises a heavy operation (e.g. building the wheel); excluded from the default pre-commit run via -m 'not slow'",
 ]
+
+[[tool.autoversioner.exclude]]
+glob = "skill_graphs/skills/**/*"
+reason = "Copied documentation names the versions of the projects it describes, never the version of this package."
